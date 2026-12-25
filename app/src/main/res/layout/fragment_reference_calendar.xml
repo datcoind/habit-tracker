@@ -1,1 +1,89 @@
-<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent"><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingTop="@dimen/ref_dp_10" android:paddingBottom="@dimen/ref_dp_16"><androidx.recyclerview.widget.RecyclerView android:id="@+id/stats" android:layout_width="match_parent" android:layout_height="@dimen/ref_dp_136" android:clipToPadding="false" android:orientation="horizontal" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"/><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/ref_dp_16" android:background="@drawable/ref_bg_card" android:orientation="vertical" android:padding="@dimen/ref_dp_12"><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical"><com.google.android.material.button.MaterialButton android:id="@+id/previous" style="?attr/borderlessButtonStyle" android:layout_width="@dimen/ref_dp_48" android:layout_height="@dimen/ref_dp_48" android:text="@string/ref_back_symbol" android:contentDescription="@string/habit_back"/><TextView android:id="@+id/month" style="@style/RefHeading" android:textSize="@dimen/ref_sp_16" android:layout_width="@dimen/ref_dp_0" android:layout_weight="1" android:layout_height="wrap_content" android:gravity="center"/><com.google.android.material.button.MaterialButton android:id="@+id/next" style="?attr/borderlessButtonStyle" android:layout_width="@dimen/ref_dp_48" android:layout_height="@dimen/ref_dp_48" android:text="@string/ref_next_symbol" android:contentDescription="@string/habit_next"/></LinearLayout><GridLayout android:id="@+id/calendar" android:columnCount="7" android:layout_width="match_parent" android:layout_height="wrap_content"/></LinearLayout><TextView android:id="@+id/statisticsTitle" style="@style/RefSection" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/ref_dp_16" android:text="@string/ref_statistics"/><TextView android:id="@+id/selection" style="@style/RefBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="@dimen/ref_dp_16"/><androidx.recyclerview.widget.RecyclerView android:id="@+id/records" android:layout_width="match_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"/></LinearLayout></androidx.core.widget.NestedScrollView>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingTop="@dimen/ref_dp_10"
+        android:paddingBottom="@dimen/ref_dp_16">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/stats"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/ref_dp_136"
+            android:clipToPadding="false"
+            android:orientation="horizontal"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/ref_dp_16"
+            android:background="@drawable/ref_bg_card"
+            android:orientation="vertical"
+            android:padding="@dimen/ref_dp_12">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/previous"
+                    style="?attr/borderlessButtonStyle"
+                    android:layout_width="@dimen/ref_dp_48"
+                    android:layout_height="@dimen/ref_dp_48"
+                    android:contentDescription="@string/habit_back"
+                    android:text="@string/ref_back_symbol" />
+
+                <TextView
+                    android:id="@+id/month"
+                    style="@style/RefHeading"
+                    android:layout_width="@dimen/ref_dp_0"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:textSize="@dimen/ref_sp_16" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/next"
+                    style="?attr/borderlessButtonStyle"
+                    android:layout_width="@dimen/ref_dp_48"
+                    android:layout_height="@dimen/ref_dp_48"
+                    android:contentDescription="@string/habit_next"
+                    android:text="@string/ref_next_symbol" />
+            </LinearLayout>
+
+            <GridLayout
+                android:id="@+id/calendar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="7" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/statisticsTitle"
+            style="@style/RefSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="@dimen/ref_dp_16"
+            android:text="@string/ref_statistics" />
+
+        <TextView
+            android:id="@+id/selection"
+            style="@style/RefBody"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="@dimen/ref_dp_16" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/records"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

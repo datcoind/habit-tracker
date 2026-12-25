@@ -1,5 +1,50 @@
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/ref_dp_60" android:layout_marginBottom="@dimen/ref_dp_8" android:background="@drawable/ig_card" android:foreground="?attr/selectableItemBackground" android:clickable="true" android:focusable="true" android:paddingStart="@dimen/ref_dp_20" android:paddingEnd="@dimen/ref_dp_10" android:paddingVertical="@dimen/ref_dp_10">
- <ImageView android:id="@+id/habitIcon" android:layout_width="@dimen/ig_icon_size" android:layout_height="@dimen/ig_icon_size" android:importantForAccessibility="no" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent"/>
- <TextView android:id="@+id/habitName" style="@style/RefSection" android:layout_width="0dp" android:layout_height="wrap_content" android:textAllCaps="false" android:textSize="@dimen/ref_sp_16" android:maxLines="2" android:ellipsize="end" android:layout_marginStart="@dimen/ref_dp_20" android:layout_marginEnd="@dimen/ref_dp_10" app:layout_constraintStart_toEndOf="@id/habitIcon" app:layout_constraintEnd_toStartOf="@id/habitSelected" app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent"/>
- <ImageView android:id="@+id/habitSelected" android:layout_width="@dimen/ref_dp_24" android:layout_height="@dimen/ref_dp_24" android:src="@drawable/ig_selected" android:importantForAccessibility="no" android:visibility="gone" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent"/>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/ref_dp_8"
+    android:background="@drawable/ig_card"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground"
+    android:minHeight="@dimen/ref_dp_60"
+    android:paddingVertical="@dimen/ref_dp_10"
+    android:paddingStart="@dimen/ref_dp_20"
+    android:paddingEnd="@dimen/ref_dp_10">
+
+    <ImageView
+        android:id="@+id/habitIcon"
+        android:layout_width="@dimen/ig_icon_size"
+        android:layout_height="@dimen/ig_icon_size"
+        android:importantForAccessibility="no"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/habitName"
+        style="@style/RefSection"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/ref_dp_20"
+        android:layout_marginEnd="@dimen/ref_dp_10"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:textAllCaps="false"
+        android:textSize="@dimen/ref_sp_16"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/habitSelected"
+        app:layout_constraintStart_toEndOf="@id/habitIcon"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/habitSelected"
+        android:layout_width="@dimen/ref_dp_24"
+        android:layout_height="@dimen/ref_dp_24"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ig_selected"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
 </androidx.constraintlayout.widget.ConstraintLayout>

@@ -7,7 +7,12 @@ interface InitializationCompleteCallback {
     fun onInitializationSucceeded()
     fun onInitializationFailed(message: String)
 }
-interface MediationAdLoadCallback<A, C> { fun onSuccess(ad: A): C?; fun onFailure(error: AdError) }
+
+interface MediationAdLoadCallback<A, C> {
+    fun onSuccess(ad: A): C?;
+    fun onFailure(error: AdError)
+}
+
 interface MediationAdCallback {
     fun onAdClosed() {}
     fun onAdOpened() {}
@@ -15,12 +20,20 @@ interface MediationAdCallback {
     fun reportAdImpression() {}
     fun onPaidEvent(currencyCode: String, precisionType: Int, valueMicros: Long) {}
 }
+
 interface MediationInterstitialAdCallback : MediationAdCallback {
     fun onAdFailedToShow(error: AdError)
     fun onAdLeftApplication() {}
 }
-interface MediationAppOpenAdCallback : MediationAdCallback { fun onAdFailedToShow(error: AdError) }
-interface MediationBannerAdCallback : MediationAdCallback { fun onAdLeftApplication() {} }
+
+interface MediationAppOpenAdCallback : MediationAdCallback {
+    fun onAdFailedToShow(error: AdError)
+}
+
+interface MediationBannerAdCallback : MediationAdCallback {
+    fun onAdLeftApplication() {}
+}
+
 interface MediationNativeAdCallback : MediationAdCallback {
     fun onAdLeftApplication() {}
     fun onVideoComplete() {}
@@ -29,6 +42,7 @@ interface MediationNativeAdCallback : MediationAdCallback {
     fun onVideoPlay() {}
     fun onVideoUnmute() {}
 }
+
 interface MediationRewardedAdCallback : MediationAdCallback {
     fun onAdFailedToShow(error: AdError)
     fun onUserEarnedReward(item: RewardItem)

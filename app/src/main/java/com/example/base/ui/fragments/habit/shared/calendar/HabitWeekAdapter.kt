@@ -22,11 +22,18 @@ internal class HabitWeekAdapter(
     private val choose: (LocalDate) -> Unit
 ) : RecyclerView.Adapter<HabitWeekAdapter.Holder>() {
     class Holder(val row: LinearLayout) : RecyclerView.ViewHolder(row)
+
     override fun getItemCount() = calendar.pageCount
-    override fun onCreateViewHolder(parent: ViewGroup, viewType: Int) = Holder(LinearLayout(parent.context).apply {
-        orientation = LinearLayout.HORIZONTAL
-        layoutParams = ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT)
-    })
+
+    override fun onCreateViewHolder(parent: ViewGroup, viewType: Int) =
+        Holder(LinearLayout(parent.context).apply {
+            orientation = LinearLayout.HORIZONTAL
+            layoutParams = ViewGroup.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT,
+                ViewGroup.LayoutParams.MATCH_PARENT
+            )
+        })
+
     override fun onBindViewHolder(holder: Holder, position: Int) {
         val row = holder.row
         val context = row.context
@@ -43,7 +50,8 @@ internal class HabitWeekAdapter(
                 isFocusable = true
                 setOnClickListener { choose(day) }
                 addView(TextView(context).apply {
-                    text = day.format(DateTimeFormatter.ofPattern("EEE", Locale.getDefault())).uppercase(Locale.getDefault())
+                    text = day.format(DateTimeFormatter.ofPattern("EEE", Locale.getDefault()))
+                        .uppercase(Locale.getDefault())
                     gravity = Gravity.CENTER
                     textSize = 12f
                     setTextColor(context.getColor(if (active) R.color.habit_text else R.color.ch_icon_muted))
@@ -55,14 +63,16 @@ internal class HabitWeekAdapter(
                     textSize = 20f
                     typeface = ResourcesCompat.getFont(context, R.font.ref_montserrat_extra_bold)
                     setTextColor(context.getColor(if (active) R.color.habit_text else R.color.ch_icon_muted))
-                    layoutParams = LinearLayout.LayoutParams(context.dp(42), context.dp(42)).apply { topMargin = context.dp(8) }
+                    layoutParams = LinearLayout.LayoutParams(context.dp(42), context.dp(42))
+                        .apply { topMargin = context.dp(8) }
                     if (active) background = GradientDrawable().apply {
                         shape = GradientDrawable.OVAL
                         setColor(context.getColor(R.color.habit_border))
                     }
                 })
                 addView(android.view.View(context).apply {
-                    layoutParams = LinearLayout.LayoutParams(context.dp(24), context.dp(4)).apply { topMargin = context.dp(6) }
+                    layoutParams = LinearLayout.LayoutParams(context.dp(24), context.dp(4))
+                        .apply { topMargin = context.dp(6) }
                     if (active) setBackgroundResource(R.drawable.ch_pill_blue)
                 })
             })

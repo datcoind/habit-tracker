@@ -1,1 +1,18 @@
-<menu xmlns:android="http://schemas.android.com/apk/res/android"><item android:id="@+id/habit_tab_today" android:title="@string/ref_today_title" android:icon="@drawable/ref_ic_icon_botbar_today_on"/><item android:id="@+id/habit_tab_journey" android:title="@string/ref_journey_title" android:icon="@drawable/ref_ic_icon_botbar_journey_on"/><item android:id="@+id/habit_tab_history" android:title="@string/ref_history_title" android:icon="@drawable/ref_ic_icon_botbar_report_on"/><item android:id="@+id/habit_tab_me" android:title="@string/ref_profile_title" android:icon="@drawable/ref_ic_icon_botbar_me_on"/></menu>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/habit_tab_today"
+        android:icon="@drawable/ref_ic_icon_botbar_today_on"
+        android:title="@string/ref_today_title" />
+    <item
+        android:id="@+id/habit_tab_journey"
+        android:icon="@drawable/ref_ic_icon_botbar_journey_on"
+        android:title="@string/ref_journey_title" />
+    <item
+        android:id="@+id/habit_tab_history"
+        android:icon="@drawable/ref_ic_icon_botbar_report_on"
+        android:title="@string/ref_history_title" />
+    <item
+        android:id="@+id/habit_tab_me"
+        android:icon="@drawable/ref_ic_icon_botbar_me_on"
+        android:title="@string/ref_profile_title" />
+</menu>

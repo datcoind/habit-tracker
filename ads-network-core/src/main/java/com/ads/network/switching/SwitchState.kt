@@ -17,12 +17,19 @@ internal class SwitchState {
         }
         return true
     }
-    fun invalidate() { generation++ }
+
+    fun invalidate() {
+        generation++
+    }
+
     fun accepts(generation: Long) = this.generation == generation
     fun reserve(owner: Any): Boolean {
         if (busy) return false
         fullscreen = owner
         return true
     }
-    fun release(owner: Any) { if (fullscreen === owner) fullscreen = null }
+
+    fun release(owner: Any) {
+        if (fullscreen === owner) fullscreen = null
+    }
 }

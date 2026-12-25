@@ -1,31 +1,162 @@
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/habit_background" android:orientation="vertical">
- <LinearLayout android:layout_width="match_parent" android:layout_height="@dimen/hs_toolbar_height" android:gravity="center_vertical">
-  <ImageButton android:id="@+id/back" style="@style/FlowToolbarIcon" android:src="@drawable/ref_ic_icon_general_back" android:contentDescription="@string/habit_back"/>
-  <Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1"/>
-  <ImageButton android:id="@+id/edit" style="@style/FlowToolbarIcon" android:src="@drawable/ref_ic_icon_general_edit_lined" android:contentDescription="@string/ch_edit"/>
-  <ImageButton android:id="@+id/share" style="@style/FlowToolbarIcon" android:src="@drawable/ref_ic_icon_general_share" android:contentDescription="@string/ref_share"/>
-  <ImageButton android:id="@+id/more" style="@style/FlowToolbarIcon" android:src="@drawable/ri_more_vertical" android:contentDescription="@string/ref_habit_detail"/>
- </LinearLayout>
- <TextView android:id="@+id/title" style="@style/RefHeading" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/hs_screen_inset" android:paddingBottom="5dp" android:textSize="21sp"/>
- <androidx.core.widget.NestedScrollView android:id="@+id/scroll" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true" android:scrollbars="none">
-  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingBottom="@dimen/hs_screen_inset">
-   <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollbars="none">
-    <LinearLayout android:id="@+id/tags" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingHorizontal="15dp" android:paddingTop="5dp">
-     <TextView android:id="@+id/dayPartTag" style="@style/RefSection" android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@drawable/ri_tag" android:paddingHorizontal="10dp" android:paddingVertical="5dp" android:textSize="12sp"/>
-     <TextView android:id="@+id/repeatTag" style="@style/RefSection" android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@drawable/ri_tag" android:paddingHorizontal="10dp" android:paddingVertical="5dp" android:layout_marginStart="5dp" android:textSize="12sp"/>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/habit_background"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/hs_toolbar_height"
+        android:gravity="center_vertical">
+
+        <ImageButton
+            android:id="@+id/back"
+            style="@style/FlowToolbarIcon"
+            android:contentDescription="@string/habit_back"
+            android:src="@drawable/ref_ic_icon_general_back" />
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <ImageButton
+            android:id="@+id/edit"
+            style="@style/FlowToolbarIcon"
+            android:contentDescription="@string/ch_edit"
+            android:src="@drawable/ref_ic_icon_general_edit_lined" />
+
+        <ImageButton
+            android:id="@+id/share"
+            style="@style/FlowToolbarIcon"
+            android:contentDescription="@string/ref_share"
+            android:src="@drawable/ref_ic_icon_general_share" />
+
+        <ImageButton
+            android:id="@+id/more"
+            style="@style/FlowToolbarIcon"
+            android:contentDescription="@string/ref_habit_detail"
+            android:src="@drawable/ri_more_vertical" />
     </LinearLayout>
-   </HorizontalScrollView>
-   <HorizontalScrollView android:id="@+id/statsScroll" android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollbars="none" android:layout_marginTop="15dp">
-    <LinearLayout android:id="@+id/stats" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="15dp" android:paddingEnd="3dp" android:orientation="horizontal"/>
-   </HorizontalScrollView>
-   <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="15dp" android:background="@drawable/ref_bg_card" android:orientation="vertical" android:padding="10dp">
-    <LinearLayout android:layout_width="match_parent" android:layout_height="@dimen/hs_toolbar_height" android:gravity="center_vertical">
-     <ImageButton android:id="@+id/previous" style="@style/FlowToolbarIcon" android:src="@drawable/ref_ic_icon_general_back" android:contentDescription="@string/habit_back"/>
-     <TextView android:id="@+id/month" style="@style/RefHeading" android:textSize="16sp" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:gravity="center"/>
-     <ImageButton android:id="@+id/next" style="@style/FlowToolbarIcon" android:src="@drawable/ref_ic_icon_general_back" android:rotation="180" android:contentDescription="@string/habit_next"/>
-    </LinearLayout>
-    <GridLayout android:id="@+id/calendar" android:columnCount="7" android:layout_width="match_parent" android:layout_height="wrap_content"/>
-   </LinearLayout>
-  </LinearLayout>
- </androidx.core.widget.NestedScrollView>
+
+    <TextView
+        android:id="@+id/title"
+        style="@style/RefHeading"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="@dimen/hs_screen_inset"
+        android:paddingBottom="5dp"
+        android:textSize="21sp" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="@dimen/hs_screen_inset">
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:id="@+id/tags"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="15dp"
+                    android:paddingTop="5dp">
+
+                    <TextView
+                        android:id="@+id/dayPartTag"
+                        style="@style/RefSection"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/ri_tag"
+                        android:paddingHorizontal="10dp"
+                        android:paddingVertical="5dp"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/repeatTag"
+                        style="@style/RefSection"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="5dp"
+                        android:background="@drawable/ri_tag"
+                        android:paddingHorizontal="10dp"
+                        android:paddingVertical="5dp"
+                        android:textSize="12sp" />
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <HorizontalScrollView
+                android:id="@+id/statsScroll"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:id="@+id/stats"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingStart="15dp"
+                    android:paddingEnd="3dp" />
+            </HorizontalScrollView>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="15dp"
+                android:background="@drawable/ref_bg_card"
+                android:orientation="vertical"
+                android:padding="10dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/hs_toolbar_height"
+                    android:gravity="center_vertical">
+
+                    <ImageButton
+                        android:id="@+id/previous"
+                        style="@style/FlowToolbarIcon"
+                        android:contentDescription="@string/habit_back"
+                        android:src="@drawable/ref_ic_icon_general_back" />
+
+                    <TextView
+                        android:id="@+id/month"
+                        style="@style/RefHeading"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:textSize="16sp" />
+
+                    <ImageButton
+                        android:id="@+id/next"
+                        style="@style/FlowToolbarIcon"
+                        android:contentDescription="@string/habit_next"
+                        android:rotation="180"
+                        android:src="@drawable/ref_ic_icon_general_back" />
+                </LinearLayout>
+
+                <GridLayout
+                    android:id="@+id/calendar"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:columnCount="7" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
 </LinearLayout>

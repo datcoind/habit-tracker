@@ -6,8 +6,9 @@ import java.util.Locale
 fun String.habitNameKey(): String = trim().replace(Regex("\\s+"), " ").lowercase(Locale.ROOT)
 
 fun Iterable<Habit>.existingHabit(name: String, excludingId: String? = null): Habit? {
-    val key=name.habitNameKey()
-    return firstOrNull { it.id!=excludingId && it.archivedAt==null && it.name.habitNameKey()==key }
+    val key = name.habitNameKey()
+    return firstOrNull { it.id != excludingId && it.archivedAt == null && it.name.habitNameKey() == key }
 }
 
-class DuplicateHabitException(val existingId: String): IllegalArgumentException("Habit already exists")
+class DuplicateHabitException(val existingId: String) :
+    IllegalArgumentException("Habit already exists")

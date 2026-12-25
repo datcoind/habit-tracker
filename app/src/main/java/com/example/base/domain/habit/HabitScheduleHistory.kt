@@ -20,10 +20,13 @@ fun Habit.scheduleVersion(effective: String) = HabitScheduleVersion(
 )
 
 fun Habit.forDate(date: LocalDate): Habit {
-    val schedule = scheduleHistory.lastOrNull { !LocalDate.parse(it.effective).isAfter(date) } ?: return this
-    return copy(type = schedule.type, days = schedule.days, period = schedule.period,
+    val schedule =
+        scheduleHistory.lastOrNull { !LocalDate.parse(it.effective).isAfter(date) } ?: return this
+    return copy(
+        type = schedule.type, days = schedule.days, period = schedule.period,
         frequency = schedule.frequency, dayPart = schedule.dayPart, goalType = schedule.goalType,
-        goal = schedule.goal, endDate = schedule.endDate, scheduleHistory = emptyList())
+        goal = schedule.goal, endDate = schedule.endDate, scheduleHistory = emptyList()
+    )
 }
 
 fun Habit.preservingScheduleHistory(previous: Habit?, today: LocalDate): Habit {
@@ -32,6 +35,9 @@ fun Habit.preservingScheduleHistory(previous: Habit?, today: LocalDate): Habit {
     if (scheduleVersion(effective) == previous.scheduleVersion(effective)) {
         return copy(scheduleHistory = previous.scheduleHistory)
     }
-    val old = previous.scheduleHistory.ifEmpty { listOf(previous.scheduleVersion(previous.created)) }
-    return copy(scheduleHistory = (old.filter { it.effective != effective } + scheduleVersion(effective)).sortedBy { it.effective })
+    val old =
+        previous.scheduleHistory.ifEmpty { listOf(previous.scheduleVersion(previous.created)) }
+    return copy(scheduleHistory = (old.filter { it.effective != effective } + scheduleVersion(
+        effective
+    )).sortedBy { it.effective })
 }

@@ -1,20 +1,120 @@
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/habit_background" android:orientation="vertical">
- <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
-  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
-   <FrameLayout android:layout_width="match_parent" android:layout_height="174dp">
-    <ImageView android:id="@+id/cover" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:importantForAccessibility="no"/>
-    <View android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/ref_gradient_cover"/>
-    <ImageButton android:id="@+id/back" style="@style/FlowToolbarIcon" android:layout_margin="4dp" android:src="@drawable/ref_ic_icon_general_back" android:contentDescription="@string/habit_back"/>
-    <TextView android:id="@+id/coverTitle" style="@style/RefHeading" android:textAllCaps="true" android:textSize="27sp" android:layout_width="280dp" android:layout_height="wrap_content" android:layout_gravity="center_vertical" android:layout_marginHorizontal="@dimen/hs_screen_inset" android:layout_marginTop="@dimen/hs_section_gap"/>
-   </FrameLayout>
-   <TextView android:id="@+id/description" style="@style/RefBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/hs_screen_inset" android:paddingVertical="8dp" android:lineSpacingExtra="3dp"/>
-   <TextView style="@style/RefSection" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="@dimen/hs_screen_inset" android:text="@string/flow_key_results"/>
-   <GridLayout android:id="@+id/keys" android:columnCount="2" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/hs_screen_inset"/>
-   <TextView style="@style/RefSection" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="@dimen/hs_screen_inset" android:layout_marginTop="12dp" android:text="@string/flow_more_expect"/>
-   <LinearLayout android:id="@+id/expectations" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="@dimen/hs_screen_inset"/>
-   <TextView style="@style/RefSection" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="@dimen/hs_screen_inset" android:layout_marginTop="12dp" android:text="@string/flow_personalized"/>
-   <LinearLayout android:id="@+id/stages" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_margin="@dimen/hs_screen_inset" android:padding="@dimen/hs_screen_inset" android:background="@drawable/ref_bg_card"/>
-  </LinearLayout>
- </androidx.core.widget.NestedScrollView>
- <com.google.android.material.button.MaterialButton android:id="@+id/join" style="@style/HabitButton" android:layout_width="match_parent" android:layout_height="64dp" android:layout_margin="@dimen/hs_screen_inset" android:text="@string/ref_start_journey" android:textAllCaps="true" android:fontFamily="@font/ref_montserrat_extra_bold"/>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/habit_background"
+    android:orientation="vertical">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="174dp">
+
+                <ImageView
+                    android:id="@+id/cover"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:importantForAccessibility="no"
+                    android:scaleType="centerCrop" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/ref_gradient_cover" />
+
+                <ImageButton
+                    android:id="@+id/back"
+                    style="@style/FlowToolbarIcon"
+                    android:layout_margin="4dp"
+                    android:contentDescription="@string/habit_back"
+                    android:src="@drawable/ref_ic_icon_general_back" />
+
+                <TextView
+                    android:id="@+id/coverTitle"
+                    style="@style/RefHeading"
+                    android:layout_width="280dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginHorizontal="@dimen/hs_screen_inset"
+                    android:layout_marginTop="@dimen/hs_section_gap"
+                    android:textAllCaps="true"
+                    android:textSize="27sp" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/description"
+                style="@style/RefBody"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:lineSpacingExtra="3dp"
+                android:paddingHorizontal="@dimen/hs_screen_inset"
+                android:paddingVertical="8dp" />
+
+            <TextView
+                style="@style/RefSection"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/hs_screen_inset"
+                android:text="@string/flow_key_results" />
+
+            <GridLayout
+                android:id="@+id/keys"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="2"
+                android:paddingHorizontal="@dimen/hs_screen_inset" />
+
+            <TextView
+                style="@style/RefSection"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:padding="@dimen/hs_screen_inset"
+                android:text="@string/flow_more_expect" />
+
+            <LinearLayout
+                android:id="@+id/expectations"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingHorizontal="@dimen/hs_screen_inset" />
+
+            <TextView
+                style="@style/RefSection"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:padding="@dimen/hs_screen_inset"
+                android:text="@string/flow_personalized" />
+
+            <LinearLayout
+                android:id="@+id/stages"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/hs_screen_inset"
+                android:background="@drawable/ref_bg_card"
+                android:orientation="vertical"
+                android:padding="@dimen/hs_screen_inset" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/join"
+        style="@style/HabitButton"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:layout_margin="@dimen/hs_screen_inset"
+        android:fontFamily="@font/ref_montserrat_extra_bold"
+        android:text="@string/ref_start_journey"
+        android:textAllCaps="true" />
 </LinearLayout>

@@ -1,1 +1,11 @@
-<resources><color name="habit_background">#21242B</color><color name="habit_home_background">#121316</color><color name="habit_surface">#313746</color><color name="habit_accent">#4180FF</color><color name="habit_text">#FFFFFF</color><color name="habit_muted">#B1B3BB</color><color name="habit_border">#42495A</color><color name="habit_card">#5757E7</color><color name="habit_success">#71D3AE</color></resources>
+<resources>
+    <color name="habit_background">#21242B</color>
+    <color name="habit_home_background">#121316</color>
+    <color name="habit_surface">#313746</color>
+    <color name="habit_accent">#4180FF</color>
+    <color name="habit_text">#FFFFFF</color>
+    <color name="habit_muted">#B1B3BB</color>
+    <color name="habit_border">#42495A</color>
+    <color name="habit_card">#5757E7</color>
+    <color name="habit_success">#71D3AE</color>
+</resources>

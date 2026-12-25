@@ -9,9 +9,13 @@ import org.junit.runner.RunWith
 
 @RunWith(AndroidJUnit4::class)
 class InstalledNetworksTest {
-    @Test fun everyNextGenStackNetworkHasAnInstantiableAdapter() {
+    @Test
+    fun everyNextGenStackNetworkHasAnInstantiableAdapter() {
         AdNetwork.entries.forEach { network ->
-            assertNotNull("Missing adapter for ${network.key}", AdapterFactory.INSTALLED.create(network))
+            assertNotNull(
+                "Missing adapter for ${network.key}",
+                AdapterFactory.INSTALLED.create(network)
+            )
         }
     }
 }

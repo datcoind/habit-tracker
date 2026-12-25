@@ -1,1 +1,450 @@
-[{"id": 1, "title": "에너지를 충전하는 아침 루틴", "description": "아침은 나머지 하루의 기분을 정할 수 있는 좋은 시간입니다. 다음의 과학적 설계 일정을 따라 신체 에너지를 활성화하고 모든 것을 적절히 구성할 수 있는 올바른 경로를 유지할 수 있습니다.", "image": "ref_img_journey_s1_morning", "days": 30, "tasks": [{"title": "일어나자 마자 물 마시기", "description": "기상 직후 몸에 수분을 공급하세요", "icon": "ref_habit_icon_59"}, {"title": "건강한 아침식사 준비하기", "description": "몸과 뇌에 연료를 공급하세요", "icon": "ref_habit_icon_50"}, {"title": "빠른 운동/스트레칭", "description": "또는 에너지를 충전하기 위해 간편하게 팔을 스트레칭 하세요", "icon": "ref_habit_icon_12"}, {"title": "오늘의 할 일 목록 작성하기", "description": "생산적인 하루를 위해 할 일을 정리하세요", "icon": "ref_habit_icon_76"}, {"title": "자신에게 미소 짓기", "description": "기분이나 자신감을 고양시키세요", "icon": "ref_habit_icon_39"}]}, {"id": 2, "title": "숙면을 위한 잠자리 의식", "description": "수면 이완 의식이 수면 장애와 스트레스 과부하를 극복하는 데에 매우 중요하다는 것이 입증되었습니다. 또한 가족 간 상호 소통을 더욱 공고히 해주기도 합니다. 잠자리에 들기 전에 몸과 마음 모두 완전히 이완된 수면을 할 수 있도록 준비해보세요.", "image": "ref_img_journey_s3_sleep", "days": 30, "tasks": [{"title": "카페인 섭취 제한", "description": "하루에 카페인을 400mg 이상 섭취하면 불안과 불면증을 일으킬 수 있어요", "icon": "ref_habit_icon_49"}, {"title": "잠자기 전 정신 노동 줄이기", "description": "잠자기 전 30분 이내에는 복잡한 생각이나 게임 등을 하지 마세요", "icon": "ref_habit_icon_18"}, {"title": "잠자리에서 화면 시간 제한하기", "description": "더 쉽게 잠들고 수면의 질은 개선하고!", "icon": "ref_habit_icon_6"}, {"title": "내일 복장 준비하기", "description": "내일 하루를 좀 더 여유 있게 준비하세요", "icon": "ref_habit_icon_171"}, {"title": "호흡법/명상 연습하기", "description": "잠자기 전 복식 호흡이나 명상을 실행하세요", "icon": "ref_habit_icon_17"}, {"title": "자기 전 인사 나누기", "description": "자기 자신이나 가족에게 자기 전 인사를 나누세요", "icon": "ref_habit_icon_95"}, {"title": "수면 패턴 추적하기", "description": "수면 추적기 앱으로 수면 패턴을 파악하세요", "icon": "ref_habit_icon_55"}]}, {"id": 3, "title": "건강을 위해 매일 걷기", "description": "모든 운동 수준에서 충격이 적은 이상적인 운동으로 걷기 운동은 심장과 근육 강화 모두를 위해 상당한 이점이 있습니다. 다음의 여정을 시작으로 평범했던 걷기를 운동 강화 걷기로 전환하세요.", "image": "ref_img_journey_s4_walk", "days": 30, "tasks": [{"title": "물 충분히 마시기", "description": "근육이 효율적으로 작동하도록 물을 충분히 마시세요", "icon": "ref_habit_icon_59"}, {"title": "걷기", "description": "자신만의 속도를 유지하세요!", "icon": "ref_habit_icon_4"}, {"title": "준비 운동", "description": "관절 및 근육이 다치지 않도록 하세요", "icon": "ref_habit_icon_12"}, {"title": "스트레칭", "description": "근육통을 유발하지 않도록 하세요", "icon": "ref_habit_icon_2"}, {"title": "음악이나 팟캐스트 준비", "description": "들을 것을 찾아보세요", "icon": "ref_habit_icon_30"}, {"title": "사진 찍기", "description": "사진으로 오늘의 장면을 남기세요", "icon": "ref_habit_icon_24"}, {"title": "휴식", "description": "몸을 충분히 이완하여 기운을 회복하세요", "icon": "ref_habit_icon_18"}]}, {"id": 4, "title": "사무실에서도 운동하기", "description": "앉아 있는 대신 움직이면 실제로 뇌를 깨우고 좀 더 창의적인 사람이 되어 다시 생산적으로 일할 수 있게 됩니다. 틈새 시간을 활용하여 움직이세요!", "image": "ref_img_journey_s2_office", "days": 30, "tasks": [{"title": "오래 앉아 있지 않기", "description": "매 시간마다 일어나 몸에 활력을 주세요", "icon": "ref_habit_icon_51"}, {"title": "어깨와 등 자주 스트레칭 하기", "description": "근육의 긴장을 풀어주고 자세를 교정하세요", "icon": "ref_habit_icon_12"}, {"title": "물 충분히 마시기", "description": "하루에 8컵 이상 물을 마시세요", "icon": "ref_habit_icon_59"}, {"title": "규칙적으로 눈 휴식하기", "description": "안압을 낮추고 시력을 보호하세요", "icon": "ref_habit_icon_1"}, {"title": "카페인 섭취 제한", "description": "커피가 두 잔째라면 차로 대체하세요", "icon": "ref_habit_icon_49"}, {"title": "한동안은 서서 일하기", "description": "집중력에 도움이 될 수 있어요", "icon": "ref_habit_icon_19"}]}, {"id": 5, "title": "폰을 내려 놓고 발전의 시간 갖기", "description": "과학적으로 휴대폰 사용 시간을 제한하면 기술에 중독되는 일을 멈출 수 있어요. 휴대폰의 노예가 되지 마세요. 스스로 실생활 대화에 집중하고 이를 지켜나가세요.", "image": "ref_img_journey_s9_phone", "days": 30, "tasks": [{"title": "일하는 동안 휴대폰 잠그기", "description": "생산성을 위해 일에만 집중하세요", "icon": "ref_habit_icon_173"}, {"title": "불필요한 알림 끄기", "description": "정신 사납지 않도록 말이죠", "icon": "ref_habit_icon_174"}, {"title": "혼란스럽게 하는 앱 삭제하기", "description": "시간 낭비하게 되는 앱은 사용을 중지하세요", "icon": "ref_habit_icon_180"}, {"title": "하루 일정 계획하기", "description": "하루 동안 시간을 효율적으로 사용하세요", "icon": "ref_habit_icon_73"}, {"title": "아무 생각 없이 스크롤링 하지 않기", "description": "휴대폰 사용 시간을 줄이세요", "icon": "ref_habit_icon_6"}, {"title": "잠자리에서 휴대폰 멀리 두기", "description": "잠자리에서 휴대폰을 사용하지 마세요", "icon": "ref_habit_icon_18"}, {"title": "오프라인 소통 늘리기", "description": "대면 소통 시간을 늘리세요", "icon": "ref_habit_icon_164"}]}, {"id": 6, "title": "설탕에 안녕을 고하다", "description": "설탕 섭취를 왜 중단해야 할까? 설탕 섭취 습관만 줄여도 더 젊은 피부를 유지하는 것에서부터 전반적인 신체 건강에 이르기까지 건강에 엄청 도움이 됩니다. 30일 동안 설탕 없는 생활에 도전해보면서 몸의 변화를 관찰해보세요!", "image": "ref_img_journey_s8_sugar", "days": 30, "tasks": [{"title": "단 음식을 포장하여 잠가 놓기", "description": "설탕 없는 하루를 위해 단 음식을 멀리하세요", "icon": "ref_habit_icon_62"}, {"title": "설탕 없는 식이 조절", "description": "설탕 없이도 맛있는 조리법을 찾으세요", "icon": "ref_habit_icon_71"}, {"title": "건강한 간식으로 디저트 대체하기", "description": "추가 당분 없는 음식에도 만족해보세요", "icon": "ref_habit_icon_64"}, {"title": "설탕 없이 하루 보내기", "description": "추가 당분을 섭취하지 마세요", "icon": "ref_habit_icon_110"}, {"title": "설탕 폭식 피하기", "description": "설탕 중독을 관리하세요", "icon": "ref_habit_icon_111"}]}, {"id": 7, "title": "마음의 평화를 위한 명상", "description": "명상은 비밀이 보장되는 안전한 링크를 통해 내 안의 세상과 밖의 세상을 연결해줍니다. 이 안전하고 간편한 루틴으로 명상을 일상에 접목하여 내 안의 느낌들에 집중하며 치유의 시간을 가져보세요.", "image": "ref_img_journey_s5_meditation", "days": 30, "tasks": [{"title": "명상", "description": "평화와 행복을 위한 여행을 즐기세요", "icon": "ref_habit_icon_17"}, {"title": "명상 일기 작성하기", "description": "내 경험에 대해 선명하게 떠올리세요", "icon": "ref_habit_icon_73"}, {"title": "몸 전체 스트레칭", "description": "몸과 마음을 연결해보세요", "icon": "ref_habit_icon_2"}]}, {"id": 8, "title": "쉽게 살을 빼기 위한 금식", "description": "간헐적 단식은 체중 감소를 위한 가장 효율적인 방법입니다. 글리코겐이 고갈되면 신체는 지방 연소 모드인 케토시스로 전환됩니다. 바로 지금 시작하여 가장 자연스럽고 안전한 라이프스타일을 구축하여 30일 안에 몸무게를 줄이세요.", "image": "ref_img_journey_s10_fasting", "days": 30, "tasks": [{"title": "먹는 시간", "description": "평균적으로 먹되 과식을 피하세요", "icon": "ref_habit_icon_52"}, {"title": "단식 시간", "description": "설탕이나 우유 없이 물과 커피, 차만 마시세요", "icon": "ref_habit_icon_50"}, {"title": "물을 충분히 마시기", "description": "포만감을 느끼세요", "icon": "ref_habit_icon_57"}]}, {"id": 9, "title": "털복숭이 친구와의 행복한 삶", "description": "늘 조건 없이 정서적 지원을 제공하고 사회적으로 고립되지 않도록 바쁜 삶 속에서도 우리에게 가장 충성스런 동료가 되어 주는 털복숭이 친구가 있습니다. 이 친구를 행복하고 건강하게 해주는 올바른 방법을 배워보세요. 그에게는 당신이 삶의 전부니까요.", "image": "ref_img_journey_s7_furry", "days": 30, "tasks": [{"title": "반려 강아지 산책시키기", "description": "나와 반려 강아지 모두의 건강을 위해 좋아요", "icon": "ref_habit_icon_74"}, {"title": "규칙적인 횟수로 먹이 주기", "description": "반려 동물이 규칙적으로 소화를 시킬 수 있도록 말이죠", "icon": "ref_habit_icon_178"}, {"title": "배설물 청소하기", "description": "배설물은 반려 강아지의 건강을 확인할 수 있는 요소입니다", "icon": "ref_habit_icon_70"}, {"title": "보상 간식 주기", "description": "훈련 시 집중하도록 도와줍니다", "icon": "ref_habit_icon_181"}, {"title": "반려 강아지 목욕시키기", "description": "강아지의 피부 건강을 지켜주세요", "icon": "ref_habit_icon_179"}]}, {"id": 10, "title": "직장에서 생산성 향상", "description": "누구에게나 하루는 24시간이지만 무엇을 '선택'하느냐에 따라 삶은 달라집니다. 이러한 스마트한 습관을 우선적으로 작업 일정에 효과적으로 통합하여 자신의 시간을 가장 효율적으로 사용해보세요!", "image": "ref_img_journey_s6_work", "days": 30, "tasks": [{"title": "할 일 목록 작성하기", "description": "중요한 할 일을 잊지 않도록 하세요", "icon": "ref_habit_icon_73"}, {"title": "할 일 우선순위 정하기", "description": "중요도에 따라 할 일을 완료하세요", "icon": "ref_habit_icon_86"}, {"title": "일하는 동안 휴대폰 잠그기", "description": "생산성을 위해 일에만 집중하세요", "icon": "ref_habit_icon_6"}, {"title": "규칙적으로 눈 휴식하기", "description": "안압을 낮추고 시력을 보호하세요", "icon": "ref_habit_icon_1"}, {"title": "할 일 목록 지우기", "description": "하루를 마감하기 전에 수신함과 할 일 목록을 지우세요", "icon": "ref_habit_icon_71"}]}, {"id": 11, "title": "자신감 충만", "description": "자신감은 개인 및 전문적 삶의 성공에서도 중요한 요소이지만 신체적 및 정신적 건강의 토대가 됩니다. 이곳에서 간단하면서도 결정적인 활동을 통해 자신감을 빠르게 회복할 수 있는 방법을 찾을 수 있을 거예요.", "image": "ref_img_journey_s11_confidence", "days": 30, "tasks": [{"title": "적절한 복장을 갖추기", "description": "자기 자신에 대해 긍정적이고 호의적으로 느껴지도록 입으세요", "icon": "ref_habit_icon_171"}, {"title": "외출 전 준비하기", "description": "할 일 목록에 대해 생각해보고 예상되는 상황에 대비하세요", "icon": "ref_habit_icon_71"}, {"title": "스스로 칭찬하기", "description": "자기 전에 오늘 잘 한 일 세가지를 적어보세요", "icon": "ref_habit_icon_80"}, {"title": "등을 곧게 펴세요", "description": "등을 곧게 펴고 서면 더 매력적으로 보일 수 있어요", "icon": "ref_habit_icon_61"}, {"title": "천천히 말하기", "description": "느리지만 분명하고 일정하고 자신감 있게 말하세요", "icon": "ref_habit_icon_189"}, {"title": "낯선 사람에게 미소 짓기", "description": "세상에 더 친절한 사람이 되면 세상도 나에게 더 친절해져요", "icon": "ref_habit_icon_96"}, {"title": "다른 사람과 나를 비교하지 않기", "description": "대신 동일한 일에서 지난 번 나와 비교해보세요", "icon": "ref_habit_icon_128"}]}, {"id": 12, "title": "혹독한 상황에서 스트레스 줄이기", "description": "자신에 대해 더 잘 파악하기 위해 스트레스 요소를 찾으세요. 힘든 상황을 실생활의 일부로 받아들이세요. 계속해서 이런 상황을 부인할 것이 아니라 잠재적인 솔루션으로 이들에 맞서세요. 불안을 해소하기 위해 이렇게 쉬운 방법도 있을 수 있음을 알게 되실 거예요.", "image": "ref_img_journey_s12_stress", "days": 30, "tasks": [{"title": "스트레스 요소 기록하기", "description": "불안을 느끼게 되는 내적, 외적 요소 모두를 적어보세요", "icon": "ref_habit_icon_78"}, {"title": "최악의 상황 생각해보기", "description": "그런 일이 일어나더라도 태양은 늘 떠오릅니다", "icon": "ref_habit_icon_16"}, {"title": "솔루션 브레인스토밍", "description": "살면서 겪게 되는 몇 가지 방식이 있을 수 있어요", "icon": "ref_habit_icon_191"}, {"title": "스트레스에 대해 생각 멈추기", "description": "'스트레스 목록'을 잠가보세요", "icon": "ref_habit_icon_39"}, {"title": "카페인 섭취 제한", "description": "하루에 카페인을 400mg 이상 섭취하면 불안과 불면증을 일으킬 수 있어요", "icon": "ref_habit_icon_49"}, {"title": "신체 활성화하기", "description": "빠르게 운동하거나 걷거나 뛰거나 간단하게 스트레칭을 하세요", "icon": "ref_habit_icon_12"}, {"title": "호흡법/명상 연습하기", "description": "잠자기 전 복식 호흡이나 명상을 실행하세요", "icon": "ref_habit_icon_198"}, {"title": "목록 다시 확인하기", "description": "더 이상 걱정되지 않은 요소들을 선을 그어 지우세요", "icon": "ref_habit_icon_195"}]}]
+[
+  {
+    "id": 1,
+    "title": "에너지를 충전하는 아침 루틴",
+    "description": "아침은 나머지 하루의 기분을 정할 수 있는 좋은 시간입니다. 다음의 과학적 설계 일정을 따라 신체 에너지를 활성화하고 모든 것을 적절히 구성할 수 있는 올바른 경로를 유지할 수 있습니다.",
+    "image": "ref_img_journey_s1_morning",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "일어나자 마자 물 마시기",
+        "description": "기상 직후 몸에 수분을 공급하세요",
+        "icon": "ref_habit_icon_59"
+      },
+      {
+        "title": "건강한 아침식사 준비하기",
+        "description": "몸과 뇌에 연료를 공급하세요",
+        "icon": "ref_habit_icon_50"
+      },
+      {
+        "title": "빠른 운동/스트레칭",
+        "description": "또는 에너지를 충전하기 위해 간편하게 팔을 스트레칭 하세요",
+        "icon": "ref_habit_icon_12"
+      },
+      {
+        "title": "오늘의 할 일 목록 작성하기",
+        "description": "생산적인 하루를 위해 할 일을 정리하세요",
+        "icon": "ref_habit_icon_76"
+      },
+      {
+        "title": "자신에게 미소 짓기",
+        "description": "기분이나 자신감을 고양시키세요",
+        "icon": "ref_habit_icon_39"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "숙면을 위한 잠자리 의식",
+    "description": "수면 이완 의식이 수면 장애와 스트레스 과부하를 극복하는 데에 매우 중요하다는 것이 입증되었습니다. 또한 가족 간 상호 소통을 더욱 공고히 해주기도 합니다. 잠자리에 들기 전에 몸과 마음 모두 완전히 이완된 수면을 할 수 있도록 준비해보세요.",
+    "image": "ref_img_journey_s3_sleep",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "카페인 섭취 제한",
+        "description": "하루에 카페인을 400mg 이상 섭취하면 불안과 불면증을 일으킬 수 있어요",
+        "icon": "ref_habit_icon_49"
+      },
+      {
+        "title": "잠자기 전 정신 노동 줄이기",
+        "description": "잠자기 전 30분 이내에는 복잡한 생각이나 게임 등을 하지 마세요",
+        "icon": "ref_habit_icon_18"
+      },
+      {
+        "title": "잠자리에서 화면 시간 제한하기",
+        "description": "더 쉽게 잠들고 수면의 질은 개선하고!",
+        "icon": "ref_habit_icon_6"
+      },
+      {
+        "title": "내일 복장 준비하기",
+        "description": "내일 하루를 좀 더 여유 있게 준비하세요",
+        "icon": "ref_habit_icon_171"
+      },
+      {
+        "title": "호흡법/명상 연습하기",
+        "description": "잠자기 전 복식 호흡이나 명상을 실행하세요",
+        "icon": "ref_habit_icon_17"
+      },
+      {
+        "title": "자기 전 인사 나누기",
+        "description": "자기 자신이나 가족에게 자기 전 인사를 나누세요",
+        "icon": "ref_habit_icon_95"
+      },
+      {
+        "title": "수면 패턴 추적하기",
+        "description": "수면 추적기 앱으로 수면 패턴을 파악하세요",
+        "icon": "ref_habit_icon_55"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "건강을 위해 매일 걷기",
+    "description": "모든 운동 수준에서 충격이 적은 이상적인 운동으로 걷기 운동은 심장과 근육 강화 모두를 위해 상당한 이점이 있습니다. 다음의 여정을 시작으로 평범했던 걷기를 운동 강화 걷기로 전환하세요.",
+    "image": "ref_img_journey_s4_walk",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "물 충분히 마시기",
+        "description": "근육이 효율적으로 작동하도록 물을 충분히 마시세요",
+        "icon": "ref_habit_icon_59"
+      },
+      {
+        "title": "걷기",
+        "description": "자신만의 속도를 유지하세요!",
+        "icon": "ref_habit_icon_4"
+      },
+      {
+        "title": "준비 운동",
+        "description": "관절 및 근육이 다치지 않도록 하세요",
+        "icon": "ref_habit_icon_12"
+      },
+      {
+        "title": "스트레칭",
+        "description": "근육통을 유발하지 않도록 하세요",
+        "icon": "ref_habit_icon_2"
+      },
+      {
+        "title": "음악이나 팟캐스트 준비",
+        "description": "들을 것을 찾아보세요",
+        "icon": "ref_habit_icon_30"
+      },
+      {
+        "title": "사진 찍기",
+        "description": "사진으로 오늘의 장면을 남기세요",
+        "icon": "ref_habit_icon_24"
+      },
+      {
+        "title": "휴식",
+        "description": "몸을 충분히 이완하여 기운을 회복하세요",
+        "icon": "ref_habit_icon_18"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "사무실에서도 운동하기",
+    "description": "앉아 있는 대신 움직이면 실제로 뇌를 깨우고 좀 더 창의적인 사람이 되어 다시 생산적으로 일할 수 있게 됩니다. 틈새 시간을 활용하여 움직이세요!",
+    "image": "ref_img_journey_s2_office",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "오래 앉아 있지 않기",
+        "description": "매 시간마다 일어나 몸에 활력을 주세요",
+        "icon": "ref_habit_icon_51"
+      },
+      {
+        "title": "어깨와 등 자주 스트레칭 하기",
+        "description": "근육의 긴장을 풀어주고 자세를 교정하세요",
+        "icon": "ref_habit_icon_12"
+      },
+      {
+        "title": "물 충분히 마시기",
+        "description": "하루에 8컵 이상 물을 마시세요",
+        "icon": "ref_habit_icon_59"
+      },
+      {
+        "title": "규칙적으로 눈 휴식하기",
+        "description": "안압을 낮추고 시력을 보호하세요",
+        "icon": "ref_habit_icon_1"
+      },
+      {
+        "title": "카페인 섭취 제한",
+        "description": "커피가 두 잔째라면 차로 대체하세요",
+        "icon": "ref_habit_icon_49"
+      },
+      {
+        "title": "한동안은 서서 일하기",
+        "description": "집중력에 도움이 될 수 있어요",
+        "icon": "ref_habit_icon_19"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "폰을 내려 놓고 발전의 시간 갖기",
+    "description": "과학적으로 휴대폰 사용 시간을 제한하면 기술에 중독되는 일을 멈출 수 있어요. 휴대폰의 노예가 되지 마세요. 스스로 실생활 대화에 집중하고 이를 지켜나가세요.",
+    "image": "ref_img_journey_s9_phone",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "일하는 동안 휴대폰 잠그기",
+        "description": "생산성을 위해 일에만 집중하세요",
+        "icon": "ref_habit_icon_173"
+      },
+      {
+        "title": "불필요한 알림 끄기",
+        "description": "정신 사납지 않도록 말이죠",
+        "icon": "ref_habit_icon_174"
+      },
+      {
+        "title": "혼란스럽게 하는 앱 삭제하기",
+        "description": "시간 낭비하게 되는 앱은 사용을 중지하세요",
+        "icon": "ref_habit_icon_180"
+      },
+      {
+        "title": "하루 일정 계획하기",
+        "description": "하루 동안 시간을 효율적으로 사용하세요",
+        "icon": "ref_habit_icon_73"
+      },
+      {
+        "title": "아무 생각 없이 스크롤링 하지 않기",
+        "description": "휴대폰 사용 시간을 줄이세요",
+        "icon": "ref_habit_icon_6"
+      },
+      {
+        "title": "잠자리에서 휴대폰 멀리 두기",
+        "description": "잠자리에서 휴대폰을 사용하지 마세요",
+        "icon": "ref_habit_icon_18"
+      },
+      {
+        "title": "오프라인 소통 늘리기",
+        "description": "대면 소통 시간을 늘리세요",
+        "icon": "ref_habit_icon_164"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "설탕에 안녕을 고하다",
+    "description": "설탕 섭취를 왜 중단해야 할까? 설탕 섭취 습관만 줄여도 더 젊은 피부를 유지하는 것에서부터 전반적인 신체 건강에 이르기까지 건강에 엄청 도움이 됩니다. 30일 동안 설탕 없는 생활에 도전해보면서 몸의 변화를 관찰해보세요!",
+    "image": "ref_img_journey_s8_sugar",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "단 음식을 포장하여 잠가 놓기",
+        "description": "설탕 없는 하루를 위해 단 음식을 멀리하세요",
+        "icon": "ref_habit_icon_62"
+      },
+      {
+        "title": "설탕 없는 식이 조절",
+        "description": "설탕 없이도 맛있는 조리법을 찾으세요",
+        "icon": "ref_habit_icon_71"
+      },
+      {
+        "title": "건강한 간식으로 디저트 대체하기",
+        "description": "추가 당분 없는 음식에도 만족해보세요",
+        "icon": "ref_habit_icon_64"
+      },
+      {
+        "title": "설탕 없이 하루 보내기",
+        "description": "추가 당분을 섭취하지 마세요",
+        "icon": "ref_habit_icon_110"
+      },
+      {
+        "title": "설탕 폭식 피하기",
+        "description": "설탕 중독을 관리하세요",
+        "icon": "ref_habit_icon_111"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "마음의 평화를 위한 명상",
+    "description": "명상은 비밀이 보장되는 안전한 링크를 통해 내 안의 세상과 밖의 세상을 연결해줍니다. 이 안전하고 간편한 루틴으로 명상을 일상에 접목하여 내 안의 느낌들에 집중하며 치유의 시간을 가져보세요.",
+    "image": "ref_img_journey_s5_meditation",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "명상",
+        "description": "평화와 행복을 위한 여행을 즐기세요",
+        "icon": "ref_habit_icon_17"
+      },
+      {
+        "title": "명상 일기 작성하기",
+        "description": "내 경험에 대해 선명하게 떠올리세요",
+        "icon": "ref_habit_icon_73"
+      },
+      {
+        "title": "몸 전체 스트레칭",
+        "description": "몸과 마음을 연결해보세요",
+        "icon": "ref_habit_icon_2"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "쉽게 살을 빼기 위한 금식",
+    "description": "간헐적 단식은 체중 감소를 위한 가장 효율적인 방법입니다. 글리코겐이 고갈되면 신체는 지방 연소 모드인 케토시스로 전환됩니다. 바로 지금 시작하여 가장 자연스럽고 안전한 라이프스타일을 구축하여 30일 안에 몸무게를 줄이세요.",
+    "image": "ref_img_journey_s10_fasting",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "먹는 시간",
+        "description": "평균적으로 먹되 과식을 피하세요",
+        "icon": "ref_habit_icon_52"
+      },
+      {
+        "title": "단식 시간",
+        "description": "설탕이나 우유 없이 물과 커피, 차만 마시세요",
+        "icon": "ref_habit_icon_50"
+      },
+      {
+        "title": "물을 충분히 마시기",
+        "description": "포만감을 느끼세요",
+        "icon": "ref_habit_icon_57"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "털복숭이 친구와의 행복한 삶",
+    "description": "늘 조건 없이 정서적 지원을 제공하고 사회적으로 고립되지 않도록 바쁜 삶 속에서도 우리에게 가장 충성스런 동료가 되어 주는 털복숭이 친구가 있습니다. 이 친구를 행복하고 건강하게 해주는 올바른 방법을 배워보세요. 그에게는 당신이 삶의 전부니까요.",
+    "image": "ref_img_journey_s7_furry",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "반려 강아지 산책시키기",
+        "description": "나와 반려 강아지 모두의 건강을 위해 좋아요",
+        "icon": "ref_habit_icon_74"
+      },
+      {
+        "title": "규칙적인 횟수로 먹이 주기",
+        "description": "반려 동물이 규칙적으로 소화를 시킬 수 있도록 말이죠",
+        "icon": "ref_habit_icon_178"
+      },
+      {
+        "title": "배설물 청소하기",
+        "description": "배설물은 반려 강아지의 건강을 확인할 수 있는 요소입니다",
+        "icon": "ref_habit_icon_70"
+      },
+      {
+        "title": "보상 간식 주기",
+        "description": "훈련 시 집중하도록 도와줍니다",
+        "icon": "ref_habit_icon_181"
+      },
+      {
+        "title": "반려 강아지 목욕시키기",
+        "description": "강아지의 피부 건강을 지켜주세요",
+        "icon": "ref_habit_icon_179"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "직장에서 생산성 향상",
+    "description": "누구에게나 하루는 24시간이지만 무엇을 '선택'하느냐에 따라 삶은 달라집니다. 이러한 스마트한 습관을 우선적으로 작업 일정에 효과적으로 통합하여 자신의 시간을 가장 효율적으로 사용해보세요!",
+    "image": "ref_img_journey_s6_work",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "할 일 목록 작성하기",
+        "description": "중요한 할 일을 잊지 않도록 하세요",
+        "icon": "ref_habit_icon_73"
+      },
+      {
+        "title": "할 일 우선순위 정하기",
+        "description": "중요도에 따라 할 일을 완료하세요",
+        "icon": "ref_habit_icon_86"
+      },
+      {
+        "title": "일하는 동안 휴대폰 잠그기",
+        "description": "생산성을 위해 일에만 집중하세요",
+        "icon": "ref_habit_icon_6"
+      },
+      {
+        "title": "규칙적으로 눈 휴식하기",
+        "description": "안압을 낮추고 시력을 보호하세요",
+        "icon": "ref_habit_icon_1"
+      },
+      {
+        "title": "할 일 목록 지우기",
+        "description": "하루를 마감하기 전에 수신함과 할 일 목록을 지우세요",
+        "icon": "ref_habit_icon_71"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "자신감 충만",
+    "description": "자신감은 개인 및 전문적 삶의 성공에서도 중요한 요소이지만 신체적 및 정신적 건강의 토대가 됩니다. 이곳에서 간단하면서도 결정적인 활동을 통해 자신감을 빠르게 회복할 수 있는 방법을 찾을 수 있을 거예요.",
+    "image": "ref_img_journey_s11_confidence",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "적절한 복장을 갖추기",
+        "description": "자기 자신에 대해 긍정적이고 호의적으로 느껴지도록 입으세요",
+        "icon": "ref_habit_icon_171"
+      },
+      {
+        "title": "외출 전 준비하기",
+        "description": "할 일 목록에 대해 생각해보고 예상되는 상황에 대비하세요",
+        "icon": "ref_habit_icon_71"
+      },
+      {
+        "title": "스스로 칭찬하기",
+        "description": "자기 전에 오늘 잘 한 일 세가지를 적어보세요",
+        "icon": "ref_habit_icon_80"
+      },
+      {
+        "title": "등을 곧게 펴세요",
+        "description": "등을 곧게 펴고 서면 더 매력적으로 보일 수 있어요",
+        "icon": "ref_habit_icon_61"
+      },
+      {
+        "title": "천천히 말하기",
+        "description": "느리지만 분명하고 일정하고 자신감 있게 말하세요",
+        "icon": "ref_habit_icon_189"
+      },
+      {
+        "title": "낯선 사람에게 미소 짓기",
+        "description": "세상에 더 친절한 사람이 되면 세상도 나에게 더 친절해져요",
+        "icon": "ref_habit_icon_96"
+      },
+      {
+        "title": "다른 사람과 나를 비교하지 않기",
+        "description": "대신 동일한 일에서 지난 번 나와 비교해보세요",
+        "icon": "ref_habit_icon_128"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "혹독한 상황에서 스트레스 줄이기",
+    "description": "자신에 대해 더 잘 파악하기 위해 스트레스 요소를 찾으세요. 힘든 상황을 실생활의 일부로 받아들이세요. 계속해서 이런 상황을 부인할 것이 아니라 잠재적인 솔루션으로 이들에 맞서세요. 불안을 해소하기 위해 이렇게 쉬운 방법도 있을 수 있음을 알게 되실 거예요.",
+    "image": "ref_img_journey_s12_stress",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "스트레스 요소 기록하기",
+        "description": "불안을 느끼게 되는 내적, 외적 요소 모두를 적어보세요",
+        "icon": "ref_habit_icon_78"
+      },
+      {
+        "title": "최악의 상황 생각해보기",
+        "description": "그런 일이 일어나더라도 태양은 늘 떠오릅니다",
+        "icon": "ref_habit_icon_16"
+      },
+      {
+        "title": "솔루션 브레인스토밍",
+        "description": "살면서 겪게 되는 몇 가지 방식이 있을 수 있어요",
+        "icon": "ref_habit_icon_191"
+      },
+      {
+        "title": "스트레스에 대해 생각 멈추기",
+        "description": "'스트레스 목록'을 잠가보세요",
+        "icon": "ref_habit_icon_39"
+      },
+      {
+        "title": "카페인 섭취 제한",
+        "description": "하루에 카페인을 400mg 이상 섭취하면 불안과 불면증을 일으킬 수 있어요",
+        "icon": "ref_habit_icon_49"
+      },
+      {
+        "title": "신체 활성화하기",
+        "description": "빠르게 운동하거나 걷거나 뛰거나 간단하게 스트레칭을 하세요",
+        "icon": "ref_habit_icon_12"
+      },
+      {
+        "title": "호흡법/명상 연습하기",
+        "description": "잠자기 전 복식 호흡이나 명상을 실행하세요",
+        "icon": "ref_habit_icon_198"
+      },
+      {
+        "title": "목록 다시 확인하기",
+        "description": "더 이상 걱정되지 않은 요소들을 선을 그어 지우세요",
+        "icon": "ref_habit_icon_195"
+      }
+    ]
+  }
+]

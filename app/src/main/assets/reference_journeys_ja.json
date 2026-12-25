@@ -1,1 +1,450 @@
-[{"id": 1, "title": "活力を高める朝のルーチン", "description": "朝は、その日一日の調子を決めるのに最適な時間です。この科学的にデザインされたスケジュールに従えば、正しい方法で身体の活力を活性化させ、すべてを適切に整えることができます。", "image": "ref_img_journey_s1_morning", "days": 30, "tasks": [{"title": "最初に水を飲む", "description": "起きたら直ぐに体に水分を補給しましょう", "icon": "ref_habit_icon_59"}, {"title": "健康的な朝食を準備する", "description": "身体と脳に燃料を供給しましょう", "icon": "ref_habit_icon_50"}, {"title": "簡単なエクササイズ/ストレッチ", "description": "または、単に腕を伸ばしてエネルギーを高めましょう", "icon": "ref_habit_icon_12"}, {"title": "今日のやることリストを作成する", "description": "生産的な一日のために頭や身の回りを整理しましょう", "icon": "ref_habit_icon_76"}, {"title": "自分自身に微笑む", "description": "気分を高め、自信をつけましょう", "icon": "ref_habit_icon_39"}]}, {"id": 2, "title": "ぐっすり眠るための就寝時の習慣", "description": "睡眠時の習慣でリラックスすることによって、睡眠障害や過剰なストレスを大幅に解消できることが証明されています。また、この時間を活用して家族で交流を深めることができます。ぐっすり夜眠るために心と身体を準備してから寝るようにしてみましょう。", "image": "ref_img_journey_s3_sleep", "days": 30, "tasks": [{"title": "カフェイン摂取を制限", "description": "1日400mgを超えるカフェイン摂取は不安や不眠症につながる可能性があります", "icon": "ref_habit_icon_49"}, {"title": "就寝前は頭を使わないようにする", "description": "寝る前の30分以内に複雑な思考やゲームはしないようにしましょう", "icon": "ref_habit_icon_18"}, {"title": "就寝時のスクリーンタイムを制限する", "description": "より早く眠りに落ち、睡眠の質を高めます", "icon": "ref_habit_icon_6"}, {"title": "次の日に着る服を用意しておく", "description": "明日のスタートをよりスムーズにしましょう", "icon": "ref_habit_icon_171"}, {"title": "呼吸方法/瞑想の練習", "description": "寝る前に深呼吸運動や瞑想をしてみましょう", "icon": "ref_habit_icon_17"}, {"title": "おやすみなさい", "description": "自分自身または家族に「おやすみなさい」を言いましょう", "icon": "ref_habit_icon_95"}, {"title": "睡眠を追跡する", "description": "睡眠トラッカーアプリを使用して睡眠パターンを知りましょう", "icon": "ref_habit_icon_55"}]}, {"id": 3, "title": "健康のために毎日のウォーキング", "description": "あらゆるフィットネスレベルの方に適した負担の少ない理想的なエクササイズ、ウォーキングは心臓と筋力の両方にたくさんの良い影響を与えます。この習慣を始めて、ただのウォーキングをフィットネスストライドに変身させましょう。", "image": "ref_img_journey_s4_walk", "days": 30, "tasks": [{"title": "十分な水を飲む", "description": "筋肉が効率的に働くのに役立ちます", "icon": "ref_habit_icon_59"}, {"title": "歩く", "description": "ペース速度を保ちましょう！", "icon": "ref_habit_icon_4"}, {"title": "ウォームアップ", "description": "関節や筋肉の怪我を避けます", "icon": "ref_habit_icon_12"}, {"title": "ストレッチ", "description": "筋肉痛が起きる可能性を低くします", "icon": "ref_habit_icon_2"}, {"title": "音楽やポッドキャストを準備する", "description": "聴くものを見つけましょう", "icon": "ref_habit_icon_30"}, {"title": "写真を撮る", "description": "今日のシーンを写真に残しておきましょう", "icon": "ref_habit_icon_24"}, {"title": "休憩", "description": "身体を休ませて体力を回復させましょう", "icon": "ref_habit_icon_18"}]}, {"id": 4, "title": "オフィスで健康維持", "description": "座っているよりも動いた方が、脳が活性化して、創造性と生産性を回復させることができます。隙間時間を活用して、体を動かしましょう！", "image": "ref_img_journey_s2_office", "days": 30, "tasks": [{"title": "長時間座った状態でいることを回避する", "description": "下半身を活性化するために1時間ごとに立ちましょう", "icon": "ref_habit_icon_51"}, {"title": "肩と背骨を頻繁にストレッチする", "description": "筋肉の緊張を和らげ、姿勢を整えます", "icon": "ref_habit_icon_12"}, {"title": "十分な水を飲む", "description": "ほとんどの人は1日8杯の水を飲みます", "icon": "ref_habit_icon_59"}, {"title": "定期的に目をリラックスさせる", "description": "目の疲れを和らげ、視力を保護します", "icon": "ref_habit_icon_1"}, {"title": "カフェイン摂取を制限", "description": "2杯目のコーヒーをお茶に置き換えましょう", "icon": "ref_habit_icon_49"}, {"title": "しばらくの間、立って仕事をする", "description": "集中力を高め、フォーカスするのに役立ちます", "icon": "ref_habit_icon_19"}]}, {"id": 5, "title": "携帯電話の使用時間を減らして、もっと進歩を", "description": "科学的にスクリーンタイムを制限すれば、テクノロジー中毒の電源ボタンをオフにできます。携帯電話の奴隷にならないようにしましょう。自制して、集中力を維持し、実生活での会話を大切にしましょう。", "image": "ref_img_journey_s9_phone", "days": 30, "tasks": [{"title": "仕事中は携帯電話をロックする", "description": "集中力を維持して生産性を高めます", "icon": "ref_habit_icon_173"}, {"title": "不要な通知をオフにする", "description": "気が散らないようにします", "icon": "ref_habit_icon_174"}, {"title": "気が散るアプリを削除する", "description": "気が散るアプリがあなたの時間を乗っ取るのをストップします", "icon": "ref_habit_icon_180"}, {"title": "1日の予定を立てる", "description": "一日を通して、時間を効率的に使いましょう", "icon": "ref_habit_icon_73"}, {"title": "何も考えずにスクロールすることをやめる", "description": "携帯電話の使用時間を短縮しましょう", "icon": "ref_habit_icon_6"}, {"title": "ベッドに携帯電話を持ち込まない", "description": "携帯電話で遊んで夜更かしすることが絶対にないようにしましょう", "icon": "ref_habit_icon_18"}, {"title": "オフラインコミュニケーションを増やす", "description": "対面での交流を増やしましょう", "icon": "ref_habit_icon_164"}]}, {"id": 6, "title": "砂糖にさよならしましょう", "description": "砂糖をやめるべき理由は何でしょうか？砂糖を摂取する習慣を断つことにより、肌が若く見える、または身体の健康が全般的に改善されるなど、驚くべき健康上の利点を得られることが証明されています。30日間砂糖無摂取に挑戦し、身体にどのような変化が起きるか見てみましょう！", "image": "ref_img_journey_s8_sugar", "days": 30, "tasks": [{"title": "砂糖が添加された食品をまとめてしまう", "description": "砂糖禁止の日のために、手が届きづらくしましょう", "icon": "ref_habit_icon_62"}, {"title": "砂糖なしのダイエットを準備する", "description": "砂糖を含まない、美味しいレシピを見つけましょう", "icon": "ref_habit_icon_71"}, {"title": "デザートを健康的なスナックに置き換える", "description": "砂糖を加えることなく、甘い物への欲求を満たしましょう", "icon": "ref_habit_icon_64"}, {"title": "砂糖禁止の日", "description": "添加された砂糖は摂取しません", "icon": "ref_habit_icon_110"}, {"title": "砂糖の過食を回避する", "description": "砂糖への欲求をコントロールしましょう", "icon": "ref_habit_icon_111"}]}, {"id": 7, "title": "心の安らぎのための瞑想", "description": "瞑想はあなたの内部空間と外部世界をプライベートでセキュアなリンクでつなぎます。この安全でシンプルなルーチンで、瞑想をあなたの日常生活に取り入れることを容易にし、あなたの心の最も深い部分にある感情に働きかけ、それを癒します。", "image": "ref_img_journey_s5_meditation", "days": 30, "tasks": [{"title": "メディテーション", "description": "安らぎ感と幸福感への旅", "icon": "ref_habit_icon_17"}, {"title": "瞑想ジャーナルをつける", "description": "瞑想の経験を明確さをもたらせます", "icon": "ref_habit_icon_73"}, {"title": "全身ストレッチ", "description": "心と頭をつなげましょう", "icon": "ref_habit_icon_2"}]}, {"id": 8, "title": "簡単に体重を減らすための断食", "description": "断続的断食は、最も効率的な減量につながります。グリコーゲンが枯渇すると、身体はケトーシス、つまり体の脂肪燃焼モードに切り替わります。断食を今すぐ始めて、体重を減らすための最も自然で安全なライフスタイルを30日で構築しましょう。", "image": "ref_img_journey_s10_fasting", "days": 30, "tasks": [{"title": "摂食期間", "description": "普通に食べますが、食べ過ぎは避けます", "icon": "ref_habit_icon_52"}, {"title": "断食期間", "description": "水、コーヒー、お茶のみ（砂糖やミルクは加えません）", "icon": "ref_habit_icon_50"}, {"title": "十分な水を飲む", "description": "満腹感を促進します", "icon": "ref_habit_icon_57"}]}, {"id": 9, "title": "ペットとの幸せな生活", "description": "最も忠実な仲間であるペットは、私たちの忙しい生活の中で常に無条件の感情的サポートを与えてくれ、私たちが社会的に孤立してしまうのを防いでくれます。ペットにとってはあなたはすべてです。ペットを幸せで健康に保つ正しい方法を学びましょう。", "image": "ref_img_journey_s7_furry", "days": 30, "tasks": [{"title": "犬の散歩", "description": "あなたの健康にも、犬の健康にも最適です", "icon": "ref_habit_icon_74"}, {"title": "定期的な給餌", "description": "消化器系を規則正しく保ちます", "icon": "ref_habit_icon_178"}, {"title": "糞を片付ける", "description": "糞はあなたの犬の健康の指標です", "icon": "ref_habit_icon_70"}, {"title": "ご褒美のおやつをあげる", "description": "犬を訓練に集中させます", "icon": "ref_habit_icon_181"}, {"title": "犬を洗う", "description": "犬の毛並みと肌を健康に保ちます", "icon": "ref_habit_icon_179"}]}, {"id": 10, "title": "職場での生産性を向上させる", "description": "1日は誰にとっても等しく24時間ですが、あなたが何を「選択」するかで違いが生まれます。これらのスマートな習慣を取り入れて、優先順位に従ってタスクを効率的にスケジュールし、時間を最大限に活用してみましょう！", "image": "ref_img_journey_s6_work", "days": 30, "tasks": [{"title": "やることリストを作成する", "description": "重要なタスクを忘れないようにします", "icon": "ref_habit_icon_73"}, {"title": "タスクに優先順位を付ける", "description": "重要度の高い順にタスクを完了させましょう", "icon": "ref_habit_icon_86"}, {"title": "仕事中は携帯電話をロックする", "description": "集中力を維持して生産性を高めます", "icon": "ref_habit_icon_6"}, {"title": "定期的に目をリラックスさせる", "description": "目の疲れを和らげ、視力を保護します", "icon": "ref_habit_icon_1"}, {"title": "やることリストをゼロにする", "description": "1日が終わる前に受信トレイとやることリストをクリアしましょう", "icon": "ref_habit_icon_71"}]}, {"id": 11, "title": "自分に対する自信を高める", "description": "自分に対して自信を持つことは、個人的および職業的に成功するための鍵であるだけでなく、身体的および心理的健康の基盤でもあります。この旅の中のシンプルなのに効果絶大のアクションは、自信の近道を見つけるのに役立ちます。", "image": "ref_img_journey_s11_confidence", "days": 30, "tasks": [{"title": "ふさわしい服装", "description": "見苦しくない身なりで、自分自身について肯定的な気持ちを持ちましょう", "icon": "ref_habit_icon_171"}, {"title": "外出前の準備", "description": "やることリストについて考えて、遭遇するであろうことに備えましょう", "icon": "ref_habit_icon_71"}, {"title": "自分自身を褒める", "description": "寝る前に今日自分がよくやったこと思うことを3つ書き留めましょう", "icon": "ref_habit_icon_80"}, {"title": "背中をまっすぐに姿勢良くする", "description": "背筋を伸ばして立ち、魅力的になりましょう", "icon": "ref_habit_icon_61"}, {"title": "ゆっくり話す", "description": "ゆっくりと、ただし明瞭に、落ち着いて、自信を持って", "icon": "ref_habit_icon_189"}, {"title": "知らない人に微笑む", "description": "世界にもっと優しくすれば、世界がもっと優しくしてくれます", "icon": "ref_habit_icon_96"}, {"title": "自分を他人と比較するのをやめる", "description": "他人との比較をやめ、前回同じタスクを行ったときとの自分自身と比較してみましょう", "icon": "ref_habit_icon_128"}]}, {"id": 12, "title": "困難な状況でストレスを和らげる", "description": "ストレス源を見つけて、自分自身をよりよく知りましょう。困難な状況が実生活の一部であることを認めましょう。困難な状況から目を背けず、潜在的な解決策を持って困難な状況に立ち向かいましょう。不安を取り除くことが、これまでになく簡単であることに気付くでしょう。", "image": "ref_img_journey_s12_stress", "days": 30, "tasks": [{"title": "ストレスの要因を書き出す", "description": "あなたを不安にさせる内的要因と外的要因の両方を書き出しましょう", "icon": "ref_habit_icon_78"}, {"title": "最悪の状況について考える", "description": "例え最悪な状況に陥っても、必ず陽はまた昇ります", "icon": "ref_habit_icon_16"}, {"title": "解決策のブレーンストーミング", "description": "打開方法が何かあるはずです", "icon": "ref_habit_icon_191"}, {"title": "ストレスについて考えるのをやめる", "description": "「ストレスリスト」に鍵をかけましょう", "icon": "ref_habit_icon_39"}, {"title": "カフェイン摂取を制限", "description": "1日400mgを超えるカフェイン摂取は不安や不眠症につながる可能性があります", "icon": "ref_habit_icon_49"}, {"title": "身体を活動的に保つ", "description": "クイックエクササイズ、ウォーキング、ランニング、または単純なストレッチ", "icon": "ref_habit_icon_12"}, {"title": "呼吸方法/瞑想の練習", "description": "寝る前に深呼吸運動や瞑想をしてみましょう", "icon": "ref_habit_icon_198"}, {"title": "リストをもう一度確認する", "description": "心配のなくなった要因に線を引いて消しましょう", "icon": "ref_habit_icon_195"}]}]
+[
+  {
+    "id": 1,
+    "title": "活力を高める朝のルーチン",
+    "description": "朝は、その日一日の調子を決めるのに最適な時間です。この科学的にデザインされたスケジュールに従えば、正しい方法で身体の活力を活性化させ、すべてを適切に整えることができます。",
+    "image": "ref_img_journey_s1_morning",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "最初に水を飲む",
+        "description": "起きたら直ぐに体に水分を補給しましょう",
+        "icon": "ref_habit_icon_59"
+      },
+      {
+        "title": "健康的な朝食を準備する",
+        "description": "身体と脳に燃料を供給しましょう",
+        "icon": "ref_habit_icon_50"
+      },
+      {
+        "title": "簡単なエクササイズ/ストレッチ",
+        "description": "または、単に腕を伸ばしてエネルギーを高めましょう",
+        "icon": "ref_habit_icon_12"
+      },
+      {
+        "title": "今日のやることリストを作成する",
+        "description": "生産的な一日のために頭や身の回りを整理しましょう",
+        "icon": "ref_habit_icon_76"
+      },
+      {
+        "title": "自分自身に微笑む",
+        "description": "気分を高め、自信をつけましょう",
+        "icon": "ref_habit_icon_39"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "ぐっすり眠るための就寝時の習慣",
+    "description": "睡眠時の習慣でリラックスすることによって、睡眠障害や過剰なストレスを大幅に解消できることが証明されています。また、この時間を活用して家族で交流を深めることができます。ぐっすり夜眠るために心と身体を準備してから寝るようにしてみましょう。",
+    "image": "ref_img_journey_s3_sleep",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "カフェイン摂取を制限",
+        "description": "1日400mgを超えるカフェイン摂取は不安や不眠症につながる可能性があります",
+        "icon": "ref_habit_icon_49"
+      },
+      {
+        "title": "就寝前は頭を使わないようにする",
+        "description": "寝る前の30分以内に複雑な思考やゲームはしないようにしましょう",
+        "icon": "ref_habit_icon_18"
+      },
+      {
+        "title": "就寝時のスクリーンタイムを制限する",
+        "description": "より早く眠りに落ち、睡眠の質を高めます",
+        "icon": "ref_habit_icon_6"
+      },
+      {
+        "title": "次の日に着る服を用意しておく",
+        "description": "明日のスタートをよりスムーズにしましょう",
+        "icon": "ref_habit_icon_171"
+      },
+      {
+        "title": "呼吸方法/瞑想の練習",
+        "description": "寝る前に深呼吸運動や瞑想をしてみましょう",
+        "icon": "ref_habit_icon_17"
+      },
+      {
+        "title": "おやすみなさい",
+        "description": "自分自身または家族に「おやすみなさい」を言いましょう",
+        "icon": "ref_habit_icon_95"
+      },
+      {
+        "title": "睡眠を追跡する",
+        "description": "睡眠トラッカーアプリを使用して睡眠パターンを知りましょう",
+        "icon": "ref_habit_icon_55"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "健康のために毎日のウォーキング",
+    "description": "あらゆるフィットネスレベルの方に適した負担の少ない理想的なエクササイズ、ウォーキングは心臓と筋力の両方にたくさんの良い影響を与えます。この習慣を始めて、ただのウォーキングをフィットネスストライドに変身させましょう。",
+    "image": "ref_img_journey_s4_walk",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "十分な水を飲む",
+        "description": "筋肉が効率的に働くのに役立ちます",
+        "icon": "ref_habit_icon_59"
+      },
+      {
+        "title": "歩く",
+        "description": "ペース速度を保ちましょう！",
+        "icon": "ref_habit_icon_4"
+      },
+      {
+        "title": "ウォームアップ",
+        "description": "関節や筋肉の怪我を避けます",
+        "icon": "ref_habit_icon_12"
+      },
+      {
+        "title": "ストレッチ",
+        "description": "筋肉痛が起きる可能性を低くします",
+        "icon": "ref_habit_icon_2"
+      },
+      {
+        "title": "音楽やポッドキャストを準備する",
+        "description": "聴くものを見つけましょう",
+        "icon": "ref_habit_icon_30"
+      },
+      {
+        "title": "写真を撮る",
+        "description": "今日のシーンを写真に残しておきましょう",
+        "icon": "ref_habit_icon_24"
+      },
+      {
+        "title": "休憩",
+        "description": "身体を休ませて体力を回復させましょう",
+        "icon": "ref_habit_icon_18"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "オフィスで健康維持",
+    "description": "座っているよりも動いた方が、脳が活性化して、創造性と生産性を回復させることができます。隙間時間を活用して、体を動かしましょう！",
+    "image": "ref_img_journey_s2_office",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "長時間座った状態でいることを回避する",
+        "description": "下半身を活性化するために1時間ごとに立ちましょう",
+        "icon": "ref_habit_icon_51"
+      },
+      {
+        "title": "肩と背骨を頻繁にストレッチする",
+        "description": "筋肉の緊張を和らげ、姿勢を整えます",
+        "icon": "ref_habit_icon_12"
+      },
+      {
+        "title": "十分な水を飲む",
+        "description": "ほとんどの人は1日8杯の水を飲みます",
+        "icon": "ref_habit_icon_59"
+      },
+      {
+        "title": "定期的に目をリラックスさせる",
+        "description": "目の疲れを和らげ、視力を保護します",
+        "icon": "ref_habit_icon_1"
+      },
+      {
+        "title": "カフェイン摂取を制限",
+        "description": "2杯目のコーヒーをお茶に置き換えましょう",
+        "icon": "ref_habit_icon_49"
+      },
+      {
+        "title": "しばらくの間、立って仕事をする",
+        "description": "集中力を高め、フォーカスするのに役立ちます",
+        "icon": "ref_habit_icon_19"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "携帯電話の使用時間を減らして、もっと進歩を",
+    "description": "科学的にスクリーンタイムを制限すれば、テクノロジー中毒の電源ボタンをオフにできます。携帯電話の奴隷にならないようにしましょう。自制して、集中力を維持し、実生活での会話を大切にしましょう。",
+    "image": "ref_img_journey_s9_phone",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "仕事中は携帯電話をロックする",
+        "description": "集中力を維持して生産性を高めます",
+        "icon": "ref_habit_icon_173"
+      },
+      {
+        "title": "不要な通知をオフにする",
+        "description": "気が散らないようにします",
+        "icon": "ref_habit_icon_174"
+      },
+      {
+        "title": "気が散るアプリを削除する",
+        "description": "気が散るアプリがあなたの時間を乗っ取るのをストップします",
+        "icon": "ref_habit_icon_180"
+      },
+      {
+        "title": "1日の予定を立てる",
+        "description": "一日を通して、時間を効率的に使いましょう",
+        "icon": "ref_habit_icon_73"
+      },
+      {
+        "title": "何も考えずにスクロールすることをやめる",
+        "description": "携帯電話の使用時間を短縮しましょう",
+        "icon": "ref_habit_icon_6"
+      },
+      {
+        "title": "ベッドに携帯電話を持ち込まない",
+        "description": "携帯電話で遊んで夜更かしすることが絶対にないようにしましょう",
+        "icon": "ref_habit_icon_18"
+      },
+      {
+        "title": "オフラインコミュニケーションを増やす",
+        "description": "対面での交流を増やしましょう",
+        "icon": "ref_habit_icon_164"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "砂糖にさよならしましょう",
+    "description": "砂糖をやめるべき理由は何でしょうか？砂糖を摂取する習慣を断つことにより、肌が若く見える、または身体の健康が全般的に改善されるなど、驚くべき健康上の利点を得られることが証明されています。30日間砂糖無摂取に挑戦し、身体にどのような変化が起きるか見てみましょう！",
+    "image": "ref_img_journey_s8_sugar",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "砂糖が添加された食品をまとめてしまう",
+        "description": "砂糖禁止の日のために、手が届きづらくしましょう",
+        "icon": "ref_habit_icon_62"
+      },
+      {
+        "title": "砂糖なしのダイエットを準備する",
+        "description": "砂糖を含まない、美味しいレシピを見つけましょう",
+        "icon": "ref_habit_icon_71"
+      },
+      {
+        "title": "デザートを健康的なスナックに置き換える",
+        "description": "砂糖を加えることなく、甘い物への欲求を満たしましょう",
+        "icon": "ref_habit_icon_64"
+      },
+      {
+        "title": "砂糖禁止の日",
+        "description": "添加された砂糖は摂取しません",
+        "icon": "ref_habit_icon_110"
+      },
+      {
+        "title": "砂糖の過食を回避する",
+        "description": "砂糖への欲求をコントロールしましょう",
+        "icon": "ref_habit_icon_111"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "心の安らぎのための瞑想",
+    "description": "瞑想はあなたの内部空間と外部世界をプライベートでセキュアなリンクでつなぎます。この安全でシンプルなルーチンで、瞑想をあなたの日常生活に取り入れることを容易にし、あなたの心の最も深い部分にある感情に働きかけ、それを癒します。",
+    "image": "ref_img_journey_s5_meditation",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "メディテーション",
+        "description": "安らぎ感と幸福感への旅",
+        "icon": "ref_habit_icon_17"
+      },
+      {
+        "title": "瞑想ジャーナルをつける",
+        "description": "瞑想の経験を明確さをもたらせます",
+        "icon": "ref_habit_icon_73"
+      },
+      {
+        "title": "全身ストレッチ",
+        "description": "心と頭をつなげましょう",
+        "icon": "ref_habit_icon_2"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "簡単に体重を減らすための断食",
+    "description": "断続的断食は、最も効率的な減量につながります。グリコーゲンが枯渇すると、身体はケトーシス、つまり体の脂肪燃焼モードに切り替わります。断食を今すぐ始めて、体重を減らすための最も自然で安全なライフスタイルを30日で構築しましょう。",
+    "image": "ref_img_journey_s10_fasting",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "摂食期間",
+        "description": "普通に食べますが、食べ過ぎは避けます",
+        "icon": "ref_habit_icon_52"
+      },
+      {
+        "title": "断食期間",
+        "description": "水、コーヒー、お茶のみ（砂糖やミルクは加えません）",
+        "icon": "ref_habit_icon_50"
+      },
+      {
+        "title": "十分な水を飲む",
+        "description": "満腹感を促進します",
+        "icon": "ref_habit_icon_57"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "ペットとの幸せな生活",
+    "description": "最も忠実な仲間であるペットは、私たちの忙しい生活の中で常に無条件の感情的サポートを与えてくれ、私たちが社会的に孤立してしまうのを防いでくれます。ペットにとってはあなたはすべてです。ペットを幸せで健康に保つ正しい方法を学びましょう。",
+    "image": "ref_img_journey_s7_furry",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "犬の散歩",
+        "description": "あなたの健康にも、犬の健康にも最適です",
+        "icon": "ref_habit_icon_74"
+      },
+      {
+        "title": "定期的な給餌",
+        "description": "消化器系を規則正しく保ちます",
+        "icon": "ref_habit_icon_178"
+      },
+      {
+        "title": "糞を片付ける",
+        "description": "糞はあなたの犬の健康の指標です",
+        "icon": "ref_habit_icon_70"
+      },
+      {
+        "title": "ご褒美のおやつをあげる",
+        "description": "犬を訓練に集中させます",
+        "icon": "ref_habit_icon_181"
+      },
+      {
+        "title": "犬を洗う",
+        "description": "犬の毛並みと肌を健康に保ちます",
+        "icon": "ref_habit_icon_179"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "職場での生産性を向上させる",
+    "description": "1日は誰にとっても等しく24時間ですが、あなたが何を「選択」するかで違いが生まれます。これらのスマートな習慣を取り入れて、優先順位に従ってタスクを効率的にスケジュールし、時間を最大限に活用してみましょう！",
+    "image": "ref_img_journey_s6_work",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "やることリストを作成する",
+        "description": "重要なタスクを忘れないようにします",
+        "icon": "ref_habit_icon_73"
+      },
+      {
+        "title": "タスクに優先順位を付ける",
+        "description": "重要度の高い順にタスクを完了させましょう",
+        "icon": "ref_habit_icon_86"
+      },
+      {
+        "title": "仕事中は携帯電話をロックする",
+        "description": "集中力を維持して生産性を高めます",
+        "icon": "ref_habit_icon_6"
+      },
+      {
+        "title": "定期的に目をリラックスさせる",
+        "description": "目の疲れを和らげ、視力を保護します",
+        "icon": "ref_habit_icon_1"
+      },
+      {
+        "title": "やることリストをゼロにする",
+        "description": "1日が終わる前に受信トレイとやることリストをクリアしましょう",
+        "icon": "ref_habit_icon_71"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "自分に対する自信を高める",
+    "description": "自分に対して自信を持つことは、個人的および職業的に成功するための鍵であるだけでなく、身体的および心理的健康の基盤でもあります。この旅の中のシンプルなのに効果絶大のアクションは、自信の近道を見つけるのに役立ちます。",
+    "image": "ref_img_journey_s11_confidence",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "ふさわしい服装",
+        "description": "見苦しくない身なりで、自分自身について肯定的な気持ちを持ちましょう",
+        "icon": "ref_habit_icon_171"
+      },
+      {
+        "title": "外出前の準備",
+        "description": "やることリストについて考えて、遭遇するであろうことに備えましょう",
+        "icon": "ref_habit_icon_71"
+      },
+      {
+        "title": "自分自身を褒める",
+        "description": "寝る前に今日自分がよくやったこと思うことを3つ書き留めましょう",
+        "icon": "ref_habit_icon_80"
+      },
+      {
+        "title": "背中をまっすぐに姿勢良くする",
+        "description": "背筋を伸ばして立ち、魅力的になりましょう",
+        "icon": "ref_habit_icon_61"
+      },
+      {
+        "title": "ゆっくり話す",
+        "description": "ゆっくりと、ただし明瞭に、落ち着いて、自信を持って",
+        "icon": "ref_habit_icon_189"
+      },
+      {
+        "title": "知らない人に微笑む",
+        "description": "世界にもっと優しくすれば、世界がもっと優しくしてくれます",
+        "icon": "ref_habit_icon_96"
+      },
+      {
+        "title": "自分を他人と比較するのをやめる",
+        "description": "他人との比較をやめ、前回同じタスクを行ったときとの自分自身と比較してみましょう",
+        "icon": "ref_habit_icon_128"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "困難な状況でストレスを和らげる",
+    "description": "ストレス源を見つけて、自分自身をよりよく知りましょう。困難な状況が実生活の一部であることを認めましょう。困難な状況から目を背けず、潜在的な解決策を持って困難な状況に立ち向かいましょう。不安を取り除くことが、これまでになく簡単であることに気付くでしょう。",
+    "image": "ref_img_journey_s12_stress",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "ストレスの要因を書き出す",
+        "description": "あなたを不安にさせる内的要因と外的要因の両方を書き出しましょう",
+        "icon": "ref_habit_icon_78"
+      },
+      {
+        "title": "最悪の状況について考える",
+        "description": "例え最悪な状況に陥っても、必ず陽はまた昇ります",
+        "icon": "ref_habit_icon_16"
+      },
+      {
+        "title": "解決策のブレーンストーミング",
+        "description": "打開方法が何かあるはずです",
+        "icon": "ref_habit_icon_191"
+      },
+      {
+        "title": "ストレスについて考えるのをやめる",
+        "description": "「ストレスリスト」に鍵をかけましょう",
+        "icon": "ref_habit_icon_39"
+      },
+      {
+        "title": "カフェイン摂取を制限",
+        "description": "1日400mgを超えるカフェイン摂取は不安や不眠症につながる可能性があります",
+        "icon": "ref_habit_icon_49"
+      },
+      {
+        "title": "身体を活動的に保つ",
+        "description": "クイックエクササイズ、ウォーキング、ランニング、または単純なストレッチ",
+        "icon": "ref_habit_icon_12"
+      },
+      {
+        "title": "呼吸方法/瞑想の練習",
+        "description": "寝る前に深呼吸運動や瞑想をしてみましょう",
+        "icon": "ref_habit_icon_198"
+      },
+      {
+        "title": "リストをもう一度確認する",
+        "description": "心配のなくなった要因に線を引いて消しましょう",
+        "icon": "ref_habit_icon_195"
+      }
+    ]
+  }
+]

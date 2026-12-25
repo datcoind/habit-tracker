@@ -1,17 +1,76 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent" android:layout_height="match_parent"
-    android:orientation="vertical" android:background="@color/habit_background" android:padding="@dimen/hd_content_inset">
-    <TextView android:id="@+id/back" android:layout_width="wrap_content" android:layout_height="48dp" android:gravity="center_vertical" android:text="@string/ads_back" android:textColor="@color/habit_accent"/>
-    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ads_network_title" style="@style/HabitDialogTitle"/>
-    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="@string/ads_network_help" style="@style/HabitDialogBody"/>
-    <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/enableNetworkAds" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ads_enable"/>
-    <Spinner android:id="@+id/networkSelector" android:layout_width="match_parent" android:layout_height="48dp"/>
-    <Spinner android:id="@+id/formatSelector" android:layout_width="match_parent" android:layout_height="48dp"/>
-    <Button android:id="@+id/loadAdButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ads_load"/>
-    <Button android:id="@+id/privacyButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ads_privacy"/>
-    <TextView android:id="@+id/networkStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:accessibilityLiveRegion="polite" style="@style/HabitDialogBody"/>
-    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
-        <FrameLayout android:id="@+id/previewAds" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/habit_background"
+    android:orientation="vertical"
+    android:padding="@dimen/hd_content_inset">
+
+    <TextView
+        android:id="@+id/back"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:gravity="center_vertical"
+        android:text="@string/ads_back"
+        android:textColor="@color/habit_accent" />
+
+    <TextView
+        style="@style/HabitDialogTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/ads_network_title" />
+
+    <TextView
+        style="@style/HabitDialogBody"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/ads_network_help" />
+
+    <com.google.android.material.materialswitch.MaterialSwitch
+        android:id="@+id/enableNetworkAds"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/ads_enable" />
+
+    <Spinner
+        android:id="@+id/networkSelector"
+        android:layout_width="match_parent"
+        android:layout_height="48dp" />
+
+    <Spinner
+        android:id="@+id/formatSelector"
+        android:layout_width="match_parent"
+        android:layout_height="48dp" />
+
+    <Button
+        android:id="@+id/loadAdButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/ads_load" />
+
+    <Button
+        android:id="@+id/privacyButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/ads_privacy" />
+
+    <TextView
+        android:id="@+id/networkStatus"
+        style="@style/HabitDialogBody"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:accessibilityLiveRegion="polite" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <FrameLayout
+            android:id="@+id/previewAds"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
     </ScrollView>
 </LinearLayout>

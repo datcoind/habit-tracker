@@ -1,1 +1,450 @@
-[{"id": 1, "title": "Routine matinale énergisante", "description": "Le matin est le moment idéal pour donner le ton pour le reste de votre journée. En suivant ce programme conçu scientifiquement, vous serez sur la bonne voie pour activer votre énergie corporelle et tout organiser correctement.", "image": "ref_img_journey_s1_morning", "days": 30, "tasks": [{"title": "Buvez l'eau dès que vous ouvrez les yeux", "description": "Réhydratez votre corps directement après vous être levé", "icon": "ref_habit_icon_59"}, {"title": "Préparez-vous un petit-déjeuner sain", "description": "Offrez du carburant à votre corps et votre cerveau", "icon": "ref_habit_icon_50"}, {"title": "Un exercice rapide ou un étirement", "description": "Ou étirez-vous tout simplement les bras pour booster votre énergie", "icon": "ref_habit_icon_12"}, {"title": "Faites la liste de tâches du jour", "description": "Organisez-vous pour une journée productive", "icon": "ref_habit_icon_76"}, {"title": "Souriez à vous-même", "description": "Boostez votre humeur et gagnez en confiance", "icon": "ref_habit_icon_39"}]}, {"id": 2, "title": "Un rituel d'heure du coucher pour un meilleur sommeil", "description": "Il est prouvé que les rituels de sommeil relaxants aident énormément à surmonter les troubles du sommeil et la surcharge de stress. Ils donnent aussi lieu à des interactions familiales profondes. Avant de vous coucher, essayez de vous préparer mentalement et physiquement pour une nuit de sommeil réparateur.", "image": "ref_img_journey_s3_sleep", "days": 30, "tasks": [{"title": "Limitez la consommation de caféine", "description": "Plus de 400 mg de caféine par jour peut provoquer l'anxiété et l'insomnie", "icon": "ref_habit_icon_49"}, {"title": "Une charge cognitive faible avant de s'endormir", "description": "Ne vous adonnez pas à des pensées compliquées ou aux jeux vidéo dans les 30 minutes précédant le sommeil", "icon": "ref_habit_icon_18"}, {"title": "Limitez le temps d'écran à l'heure du coucher", "description": "Endormez-vous plus vite et améliorez la qualité du sommeil", "icon": "ref_habit_icon_6"}, {"title": "Préparez vos vêtements pour demain", "description": "Pour que votre lendemain commence en douceur", "icon": "ref_habit_icon_171"}, {"title": "Pratiquez la respiration ou la méditation", "description": "Essayez de faire des exercices de respiration profonde ou de la méditation avant de dormir", "icon": "ref_habit_icon_17"}, {"title": "Dites bonne nuit", "description": "Dites bonne nuit à vous-même ou à votre famille", "icon": "ref_habit_icon_95"}, {"title": "Suivez votre sommeil", "description": "Découvrez vos habitudes de sommeil grâce aux applications de suivi du sommeil", "icon": "ref_habit_icon_55"}]}, {"id": 3, "title": "Marchez chaque jour pour votre santé", "description": "Un exercice de faible impact idéal pour tous les niveaux de forme physique, la marche offre de nombreux avantages à la fois pour le force cardiaque et musculaire. Entamez ce voyage, transformez votre marche normale en une foulée de forme physique.", "image": "ref_img_journey_s4_walk", "days": 30, "tasks": [{"title": "Buvez suffisamment d'eau", "description": "Aidez vos muscles à travailler efficacement", "icon": "ref_habit_icon_59"}, {"title": "Marchez", "description": "Gardez votre rythme !", "icon": "ref_habit_icon_4"}, {"title": "Échauffez-vous", "description": "Évitez les blessures articulaires et musculaires", "icon": "ref_habit_icon_12"}, {"title": "Étirez-vous", "description": "Réduire les risques de douleurs musculaires", "icon": "ref_habit_icon_2"}, {"title": "Préparez de la musique ou un podcast", "description": "Trouvez quelque chose à écouter", "icon": "ref_habit_icon_30"}, {"title": "Prenez une photo", "description": "Enregistrez une scène d'aujourd'hui avec une photo", "icon": "ref_habit_icon_24"}, {"title": "Reposez-vous", "description": "Reposez votre corps et récupérez vos forces", "icon": "ref_habit_icon_18"}]}, {"id": 4, "title": "Restez en forme au bureau", "description": "Bouger au lieu de s'asseoir fait vraiment la différence, car cela réveille votre cerveau et fait couler ces jus créatifs et productifs de nouveau. Tirez profit du temps fragmenté et bougez tout simplement !", "image": "ref_img_journey_s2_office", "days": 30, "tasks": [{"title": "Évitez de vous asseoir pendant longtemps", "description": "Levez-vous toutes les heures pour activer le bas du corps", "icon": "ref_habit_icon_51"}, {"title": "Étirez souvent les épaules et la colonne vertébrale", "description": "Soulagez les tensions musculaires et corrigez votre posture", "icon": "ref_habit_icon_12"}, {"title": "Buvez suffisamment d'eau", "description": "La plupart des gens boivent 8 verres par jour", "icon": "ref_habit_icon_59"}, {"title": "Détendez vos yeux régulièrement", "description": "Soulagez la fatigue oculaire et protégez votre vue", "icon": "ref_habit_icon_1"}, {"title": "Limitez la consommation de caféine", "description": "Remplacez votre seconde tasse de café par du thé", "icon": "ref_habit_icon_49"}, {"title": "Tenez-vous debout pendant quelque temps au travail", "description": "Cela vous aide à mieux vous concentrer", "icon": "ref_habit_icon_19"}]}, {"id": 5, "title": "Moins de téléphone, plus de progrès", "description": "La dépendance à la technologie a un bouton d'arrêt si vous limitez scientifiquement votre temps d'écran. Ne soyez pas l'esclave de votre téléphone. Prenez vos distances avec celui-ci pour être concentré et engagé dans les conversations de la vraie vie.", "image": "ref_img_journey_s9_phone", "days": 30, "tasks": [{"title": "Verrouillez votre téléphone pendant le travail", "description": "Restez concentré pour être productif", "icon": "ref_habit_icon_173"}, {"title": "Désactivez les notifications inutiles", "description": "Ne vous laissez pas distraire", "icon": "ref_habit_icon_174"}, {"title": "Supprimer les applications distrayantes", "description": "Empêchez-les d'accaparer votre temps", "icon": "ref_habit_icon_180"}, {"title": "Planifiez votre journée", "description": "Utilisez votre temps efficacement tout au long de la journée", "icon": "ref_habit_icon_73"}, {"title": "Cessez le défilement irréfléchi", "description": "Réduisez le temps que vous passez sur votre téléphone", "icon": "ref_habit_icon_6"}, {"title": "Gardez votre téléphone loin du lit", "description": "Ne restez pas éveillé à jouer au téléphone", "icon": "ref_habit_icon_18"}, {"title": "Entreprenez plus de communication hors-ligne", "description": "Ayez plus d'interactions en face à face", "icon": "ref_habit_icon_164"}]}, {"id": 6, "title": "Dites adieu au sucre", "description": "Pourquoi arrêter le sucre ? Il est prouvé qu'arrêter la consommation du sucre confère des bienfaits étonnants pour la santé, qu'il s'agisse d'une peau visiblement plus jeune ou de la santé générale du corps. Relevez le défi de vous libérer du sucre dans 30 jours et voyez comment répondra votre corps !", "image": "ref_img_journey_s8_sugar", "days": 30, "tasks": [{"title": "Empaquetez et cachez les aliments sucrés", "description": "Rendez-les moins accessibles pour des journées sans sucre", "icon": "ref_habit_icon_62"}, {"title": "Préparez un régime alimentaire sans sucre", "description": "Trouvez des recettes succulentes sans sucre", "icon": "ref_habit_icon_71"}, {"title": "Remplacez le dessert par des en-cas sains", "description": "Comblez une envie de sucre sans sucre ajouté", "icon": "ref_habit_icon_64"}, {"title": "Une journée sans sucre", "description": "Ne consommez pas de sucres ajoutés", "icon": "ref_habit_icon_110"}, {"title": "Ne vous gavez pas de sucre", "description": "Gérez vos envies de sucre", "icon": "ref_habit_icon_111"}]}, {"id": 7, "title": "La méditation pour la paix de l'esprit", "description": "La méditation relie votre espace intérieur et votre monde extérieur à travers un lien intime et sûr. Introduisez doucement la méditation dans votre quotidien grâce à cette routine simple et sûre, pour atteindre vos sentiments les plus intimes et leur apporter la guérison.", "image": "ref_img_journey_s5_meditation", "days": 30, "tasks": [{"title": "Méditation", "description": "Un voyage vers la paix et le bonheur", "icon": "ref_habit_icon_17"}, {"title": "Tenez un journal de méditation", "description": "Ayez de la clarté concernant votre expérience", "icon": "ref_habit_icon_73"}, {"title": "Étirement complet du corps", "description": "Connectez votre corps et votre esprit", "icon": "ref_habit_icon_2"}]}, {"id": 8, "title": "Le jeûne pour perdre facilement du poids", "description": "Le jeûne intermittent mène à une perte de poids efficace. À mesure que le glycogène s'épuise, l'organisme passe en cétose, le mode de combustion de graisse de votre corps. Commencez dès maintenant à adopter le mode de vie le plus naturel et le plus sûr pour perdre du poids en 30 jours.", "image": "ref_img_journey_s10_fasting", "days": 30, "tasks": [{"title": "Période d'alimentation", "description": "Mangez normalement, mais évitez les excès de nourriture", "icon": "ref_habit_icon_52"}, {"title": "Période de jeûne", "description": "Seulement de l'eau, du café ou du thé sans sucre ni lait", "icon": "ref_habit_icon_50"}, {"title": "Buvez beaucoup d'eau", "description": "Promouvez un sentiment de satiété", "icon": "ref_habit_icon_57"}]}, {"id": 9, "title": "Une vie heureuse avec des amis à poils", "description": "Les amis à poils, nos compagnons les plus fidèles dans une vie mouvementée, ils nous apportent toujours un soutien émotionnel inconditionnel et brisent notre isolement social. Apprenez la bonne façon de les garder heureux et en bonne santé, car vous êtes le monde à leurs yeux.", "image": "ref_img_journey_s7_furry", "days": 30, "tasks": [{"title": "Promenez votre chien", "description": "C'est bénéfique pour votre santé et celle de votre chien", "icon": "ref_habit_icon_74"}, {"title": "Nourrissez-le à des heures régulières", "description": "Gardez la régularité de son système digestif", "icon": "ref_habit_icon_178"}, {"title": "Ramassez les crottes", "description": "Les crottes sont un indicateur de la santé de votre chien", "icon": "ref_habit_icon_70"}, {"title": "Donnez-lui des friandises en guise de récompense", "description": "Gardez votre chien scotché à son entraînement", "icon": "ref_habit_icon_181"}, {"title": "Donnez un bain à votre chien", "description": "Gardez son pelage et sa peau en bonne santé", "icon": "ref_habit_icon_179"}]}, {"id": 10, "title": "Augmentez la productivité au travail", "description": "Tout le monde dispose des mêmes 24 heures, mais ce que vous « choisissez » de faire fait la différence. Essayez d'intégrer ces habitudes intelligentes pour planifier efficacement vos tâches par ordre priorité et tirer le meilleur parti de votre temps !", "image": "ref_img_journey_s6_work", "days": 30, "tasks": [{"title": "Créez une liste des tâches", "description": "Veillez à ne pas oublier les tâches importantes", "icon": "ref_habit_icon_73"}, {"title": "Définissez vos tâches prioritaires", "description": "Terminez les tâches par ordre d'importance", "icon": "ref_habit_icon_86"}, {"title": "Verrouillez votre téléphone pendant le travail", "description": "Restez concentré pour être productif", "icon": "ref_habit_icon_6"}, {"title": "Détendez vos yeux régulièrement", "description": "Soulagez la fatigue oculaire et protégez votre vue", "icon": "ref_habit_icon_1"}, {"title": "Liste de tâches zéro", "description": "Nettoyez votre boîte de réception et votre liste de tâches avant la fin de la journée", "icon": "ref_habit_icon_71"}]}, {"id": 11, "title": "Boost de la confiance en soi", "description": "La confiance en soi est non seulement la clé du succès dans la vie personnelle et professionnelle, mais aussi le fondement de la santé physique et psychologique. Des actions simples, mais redoutables d'efficacité dans ce voyage vous aideront à trouver des raccourcis de confiance en soi.", "image": "ref_img_journey_s11_confidence", "days": 30, "tasks": [{"title": "Habillez-vous correctement", "description": "Sentez-vous bien et présentable", "icon": "ref_habit_icon_171"}, {"title": "Préparez-vous avant de sortir", "description": "Réfléchissez à la liste des tâches et préparez-vous à ce que vous allez rencontrer", "icon": "ref_habit_icon_71"}, {"title": "Félicitez-vous", "description": "Avant de vous coucher, écrivez trois choses que vous avez menées à bien aujourd'hui", "icon": "ref_habit_icon_80"}, {"title": "Gardez le dos bien droit", "description": "Gardez la tête haute pour gagner en charme", "icon": "ref_habit_icon_61"}, {"title": "Parlez lentement", "description": "Un ton lent, mais clair, régulier et confiant", "icon": "ref_habit_icon_189"}, {"title": "Souriez à un inconnu", "description": "Soyez plus gentil envers le monde, le monde sera plus gentil envers vous", "icon": "ref_habit_icon_96"}, {"title": "Cessez de vous comparer aux autres", "description": "Essayez plutôt de vous comparer avec la dernière fois où vous avez été confronté à la même tâche", "icon": "ref_habit_icon_128"}]}, {"id": 12, "title": "Soulagez le stress lors des situations difficiles", "description": "Découvrez vos sources de stress pour mieux vous connaître. Reconnaissez que la situation difficile fait partie de la vie réelle. N'essayez pas de rester dans le déni et essayez d'affronter la situation avec des solutions potentielles. Vous constaterez qu'il n'a jamais été aussi facile de se défaire de votre anxiété.", "image": "ref_img_journey_s12_stress", "days": 30, "tasks": [{"title": "Notez les facteurs de stress", "description": "Les facteurs internes et externes qui vous rendent anxieux", "icon": "ref_habit_icon_78"}, {"title": "Pensez au pire des cas", "description": "Même si cela arrive, le soleil se lève toujours", "icon": "ref_habit_icon_16"}, {"title": "Réfléchissez à des solutions", "description": "Vous trouverez certainement un moyen de surmonter une telle situation", "icon": "ref_habit_icon_191"}, {"title": "Ne pensez plus aux facteurs de stress", "description": "Verrouillez la « liste des facteurs de stress »", "icon": "ref_habit_icon_39"}, {"title": "Limitez la consommation de caféine", "description": "Plus de 400 mg de caféine par jour peut provoquer l'anxiété et l'insomnie", "icon": "ref_habit_icon_49"}, {"title": "Gardez votre corps actif", "description": "Exercice rapide, marche, course ou même un simple étirement", "icon": "ref_habit_icon_12"}, {"title": "Pratiquez la respiration ou la méditation", "description": "Essayez de faire des exercices de respiration profonde ou de la méditation avant de dormir", "icon": "ref_habit_icon_198"}, {"title": "Consultez la liste de nouveau", "description": "Rayez les facteurs qui ne vous inquiètent plus", "icon": "ref_habit_icon_195"}]}]
+[
+  {
+    "id": 1,
+    "title": "Routine matinale énergisante",
+    "description": "Le matin est le moment idéal pour donner le ton pour le reste de votre journée. En suivant ce programme conçu scientifiquement, vous serez sur la bonne voie pour activer votre énergie corporelle et tout organiser correctement.",
+    "image": "ref_img_journey_s1_morning",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Buvez l'eau dès que vous ouvrez les yeux",
+        "description": "Réhydratez votre corps directement après vous être levé",
+        "icon": "ref_habit_icon_59"
+      },
+      {
+        "title": "Préparez-vous un petit-déjeuner sain",
+        "description": "Offrez du carburant à votre corps et votre cerveau",
+        "icon": "ref_habit_icon_50"
+      },
+      {
+        "title": "Un exercice rapide ou un étirement",
+        "description": "Ou étirez-vous tout simplement les bras pour booster votre énergie",
+        "icon": "ref_habit_icon_12"
+      },
+      {
+        "title": "Faites la liste de tâches du jour",
+        "description": "Organisez-vous pour une journée productive",
+        "icon": "ref_habit_icon_76"
+      },
+      {
+        "title": "Souriez à vous-même",
+        "description": "Boostez votre humeur et gagnez en confiance",
+        "icon": "ref_habit_icon_39"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Un rituel d'heure du coucher pour un meilleur sommeil",
+    "description": "Il est prouvé que les rituels de sommeil relaxants aident énormément à surmonter les troubles du sommeil et la surcharge de stress. Ils donnent aussi lieu à des interactions familiales profondes. Avant de vous coucher, essayez de vous préparer mentalement et physiquement pour une nuit de sommeil réparateur.",
+    "image": "ref_img_journey_s3_sleep",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Limitez la consommation de caféine",
+        "description": "Plus de 400 mg de caféine par jour peut provoquer l'anxiété et l'insomnie",
+        "icon": "ref_habit_icon_49"
+      },
+      {
+        "title": "Une charge cognitive faible avant de s'endormir",
+        "description": "Ne vous adonnez pas à des pensées compliquées ou aux jeux vidéo dans les 30 minutes précédant le sommeil",
+        "icon": "ref_habit_icon_18"
+      },
+      {
+        "title": "Limitez le temps d'écran à l'heure du coucher",
+        "description": "Endormez-vous plus vite et améliorez la qualité du sommeil",
+        "icon": "ref_habit_icon_6"
+      },
+      {
+        "title": "Préparez vos vêtements pour demain",
+        "description": "Pour que votre lendemain commence en douceur",
+        "icon": "ref_habit_icon_171"
+      },
+      {
+        "title": "Pratiquez la respiration ou la méditation",
+        "description": "Essayez de faire des exercices de respiration profonde ou de la méditation avant de dormir",
+        "icon": "ref_habit_icon_17"
+      },
+      {
+        "title": "Dites bonne nuit",
+        "description": "Dites bonne nuit à vous-même ou à votre famille",
+        "icon": "ref_habit_icon_95"
+      },
+      {
+        "title": "Suivez votre sommeil",
+        "description": "Découvrez vos habitudes de sommeil grâce aux applications de suivi du sommeil",
+        "icon": "ref_habit_icon_55"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Marchez chaque jour pour votre santé",
+    "description": "Un exercice de faible impact idéal pour tous les niveaux de forme physique, la marche offre de nombreux avantages à la fois pour le force cardiaque et musculaire. Entamez ce voyage, transformez votre marche normale en une foulée de forme physique.",
+    "image": "ref_img_journey_s4_walk",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Buvez suffisamment d'eau",
+        "description": "Aidez vos muscles à travailler efficacement",
+        "icon": "ref_habit_icon_59"
+      },
+      {
+        "title": "Marchez",
+        "description": "Gardez votre rythme !",
+        "icon": "ref_habit_icon_4"
+      },
+      {
+        "title": "Échauffez-vous",
+        "description": "Évitez les blessures articulaires et musculaires",
+        "icon": "ref_habit_icon_12"
+      },
+      {
+        "title": "Étirez-vous",
+        "description": "Réduire les risques de douleurs musculaires",
+        "icon": "ref_habit_icon_2"
+      },
+      {
+        "title": "Préparez de la musique ou un podcast",
+        "description": "Trouvez quelque chose à écouter",
+        "icon": "ref_habit_icon_30"
+      },
+      {
+        "title": "Prenez une photo",
+        "description": "Enregistrez une scène d'aujourd'hui avec une photo",
+        "icon": "ref_habit_icon_24"
+      },
+      {
+        "title": "Reposez-vous",
+        "description": "Reposez votre corps et récupérez vos forces",
+        "icon": "ref_habit_icon_18"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Restez en forme au bureau",
+    "description": "Bouger au lieu de s'asseoir fait vraiment la différence, car cela réveille votre cerveau et fait couler ces jus créatifs et productifs de nouveau. Tirez profit du temps fragmenté et bougez tout simplement !",
+    "image": "ref_img_journey_s2_office",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Évitez de vous asseoir pendant longtemps",
+        "description": "Levez-vous toutes les heures pour activer le bas du corps",
+        "icon": "ref_habit_icon_51"
+      },
+      {
+        "title": "Étirez souvent les épaules et la colonne vertébrale",
+        "description": "Soulagez les tensions musculaires et corrigez votre posture",
+        "icon": "ref_habit_icon_12"
+      },
+      {
+        "title": "Buvez suffisamment d'eau",
+        "description": "La plupart des gens boivent 8 verres par jour",
+        "icon": "ref_habit_icon_59"
+      },
+      {
+        "title": "Détendez vos yeux régulièrement",
+        "description": "Soulagez la fatigue oculaire et protégez votre vue",
+        "icon": "ref_habit_icon_1"
+      },
+      {
+        "title": "Limitez la consommation de caféine",
+        "description": "Remplacez votre seconde tasse de café par du thé",
+        "icon": "ref_habit_icon_49"
+      },
+      {
+        "title": "Tenez-vous debout pendant quelque temps au travail",
+        "description": "Cela vous aide à mieux vous concentrer",
+        "icon": "ref_habit_icon_19"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Moins de téléphone, plus de progrès",
+    "description": "La dépendance à la technologie a un bouton d'arrêt si vous limitez scientifiquement votre temps d'écran. Ne soyez pas l'esclave de votre téléphone. Prenez vos distances avec celui-ci pour être concentré et engagé dans les conversations de la vraie vie.",
+    "image": "ref_img_journey_s9_phone",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Verrouillez votre téléphone pendant le travail",
+        "description": "Restez concentré pour être productif",
+        "icon": "ref_habit_icon_173"
+      },
+      {
+        "title": "Désactivez les notifications inutiles",
+        "description": "Ne vous laissez pas distraire",
+        "icon": "ref_habit_icon_174"
+      },
+      {
+        "title": "Supprimer les applications distrayantes",
+        "description": "Empêchez-les d'accaparer votre temps",
+        "icon": "ref_habit_icon_180"
+      },
+      {
+        "title": "Planifiez votre journée",
+        "description": "Utilisez votre temps efficacement tout au long de la journée",
+        "icon": "ref_habit_icon_73"
+      },
+      {
+        "title": "Cessez le défilement irréfléchi",
+        "description": "Réduisez le temps que vous passez sur votre téléphone",
+        "icon": "ref_habit_icon_6"
+      },
+      {
+        "title": "Gardez votre téléphone loin du lit",
+        "description": "Ne restez pas éveillé à jouer au téléphone",
+        "icon": "ref_habit_icon_18"
+      },
+      {
+        "title": "Entreprenez plus de communication hors-ligne",
+        "description": "Ayez plus d'interactions en face à face",
+        "icon": "ref_habit_icon_164"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Dites adieu au sucre",
+    "description": "Pourquoi arrêter le sucre ? Il est prouvé qu'arrêter la consommation du sucre confère des bienfaits étonnants pour la santé, qu'il s'agisse d'une peau visiblement plus jeune ou de la santé générale du corps. Relevez le défi de vous libérer du sucre dans 30 jours et voyez comment répondra votre corps !",
+    "image": "ref_img_journey_s8_sugar",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Empaquetez et cachez les aliments sucrés",
+        "description": "Rendez-les moins accessibles pour des journées sans sucre",
+        "icon": "ref_habit_icon_62"
+      },
+      {
+        "title": "Préparez un régime alimentaire sans sucre",
+        "description": "Trouvez des recettes succulentes sans sucre",
+        "icon": "ref_habit_icon_71"
+      },
+      {
+        "title": "Remplacez le dessert par des en-cas sains",
+        "description": "Comblez une envie de sucre sans sucre ajouté",
+        "icon": "ref_habit_icon_64"
+      },
+      {
+        "title": "Une journée sans sucre",
+        "description": "Ne consommez pas de sucres ajoutés",
+        "icon": "ref_habit_icon_110"
+      },
+      {
+        "title": "Ne vous gavez pas de sucre",
+        "description": "Gérez vos envies de sucre",
+        "icon": "ref_habit_icon_111"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "La méditation pour la paix de l'esprit",
+    "description": "La méditation relie votre espace intérieur et votre monde extérieur à travers un lien intime et sûr. Introduisez doucement la méditation dans votre quotidien grâce à cette routine simple et sûre, pour atteindre vos sentiments les plus intimes et leur apporter la guérison.",
+    "image": "ref_img_journey_s5_meditation",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Méditation",
+        "description": "Un voyage vers la paix et le bonheur",
+        "icon": "ref_habit_icon_17"
+      },
+      {
+        "title": "Tenez un journal de méditation",
+        "description": "Ayez de la clarté concernant votre expérience",
+        "icon": "ref_habit_icon_73"
+      },
+      {
+        "title": "Étirement complet du corps",
+        "description": "Connectez votre corps et votre esprit",
+        "icon": "ref_habit_icon_2"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Le jeûne pour perdre facilement du poids",
+    "description": "Le jeûne intermittent mène à une perte de poids efficace. À mesure que le glycogène s'épuise, l'organisme passe en cétose, le mode de combustion de graisse de votre corps. Commencez dès maintenant à adopter le mode de vie le plus naturel et le plus sûr pour perdre du poids en 30 jours.",
+    "image": "ref_img_journey_s10_fasting",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Période d'alimentation",
+        "description": "Mangez normalement, mais évitez les excès de nourriture",
+        "icon": "ref_habit_icon_52"
+      },
+      {
+        "title": "Période de jeûne",
+        "description": "Seulement de l'eau, du café ou du thé sans sucre ni lait",
+        "icon": "ref_habit_icon_50"
+      },
+      {
+        "title": "Buvez beaucoup d'eau",
+        "description": "Promouvez un sentiment de satiété",
+        "icon": "ref_habit_icon_57"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Une vie heureuse avec des amis à poils",
+    "description": "Les amis à poils, nos compagnons les plus fidèles dans une vie mouvementée, ils nous apportent toujours un soutien émotionnel inconditionnel et brisent notre isolement social. Apprenez la bonne façon de les garder heureux et en bonne santé, car vous êtes le monde à leurs yeux.",
+    "image": "ref_img_journey_s7_furry",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Promenez votre chien",
+        "description": "C'est bénéfique pour votre santé et celle de votre chien",
+        "icon": "ref_habit_icon_74"
+      },
+      {
+        "title": "Nourrissez-le à des heures régulières",
+        "description": "Gardez la régularité de son système digestif",
+        "icon": "ref_habit_icon_178"
+      },
+      {
+        "title": "Ramassez les crottes",
+        "description": "Les crottes sont un indicateur de la santé de votre chien",
+        "icon": "ref_habit_icon_70"
+      },
+      {
+        "title": "Donnez-lui des friandises en guise de récompense",
+        "description": "Gardez votre chien scotché à son entraînement",
+        "icon": "ref_habit_icon_181"
+      },
+      {
+        "title": "Donnez un bain à votre chien",
+        "description": "Gardez son pelage et sa peau en bonne santé",
+        "icon": "ref_habit_icon_179"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Augmentez la productivité au travail",
+    "description": "Tout le monde dispose des mêmes 24 heures, mais ce que vous « choisissez » de faire fait la différence. Essayez d'intégrer ces habitudes intelligentes pour planifier efficacement vos tâches par ordre priorité et tirer le meilleur parti de votre temps !",
+    "image": "ref_img_journey_s6_work",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Créez une liste des tâches",
+        "description": "Veillez à ne pas oublier les tâches importantes",
+        "icon": "ref_habit_icon_73"
+      },
+      {
+        "title": "Définissez vos tâches prioritaires",
+        "description": "Terminez les tâches par ordre d'importance",
+        "icon": "ref_habit_icon_86"
+      },
+      {
+        "title": "Verrouillez votre téléphone pendant le travail",
+        "description": "Restez concentré pour être productif",
+        "icon": "ref_habit_icon_6"
+      },
+      {
+        "title": "Détendez vos yeux régulièrement",
+        "description": "Soulagez la fatigue oculaire et protégez votre vue",
+        "icon": "ref_habit_icon_1"
+      },
+      {
+        "title": "Liste de tâches zéro",
+        "description": "Nettoyez votre boîte de réception et votre liste de tâches avant la fin de la journée",
+        "icon": "ref_habit_icon_71"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Boost de la confiance en soi",
+    "description": "La confiance en soi est non seulement la clé du succès dans la vie personnelle et professionnelle, mais aussi le fondement de la santé physique et psychologique. Des actions simples, mais redoutables d'efficacité dans ce voyage vous aideront à trouver des raccourcis de confiance en soi.",
+    "image": "ref_img_journey_s11_confidence",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Habillez-vous correctement",
+        "description": "Sentez-vous bien et présentable",
+        "icon": "ref_habit_icon_171"
+      },
+      {
+        "title": "Préparez-vous avant de sortir",
+        "description": "Réfléchissez à la liste des tâches et préparez-vous à ce que vous allez rencontrer",
+        "icon": "ref_habit_icon_71"
+      },
+      {
+        "title": "Félicitez-vous",
+        "description": "Avant de vous coucher, écrivez trois choses que vous avez menées à bien aujourd'hui",
+        "icon": "ref_habit_icon_80"
+      },
+      {
+        "title": "Gardez le dos bien droit",
+        "description": "Gardez la tête haute pour gagner en charme",
+        "icon": "ref_habit_icon_61"
+      },
+      {
+        "title": "Parlez lentement",
+        "description": "Un ton lent, mais clair, régulier et confiant",
+        "icon": "ref_habit_icon_189"
+      },
+      {
+        "title": "Souriez à un inconnu",
+        "description": "Soyez plus gentil envers le monde, le monde sera plus gentil envers vous",
+        "icon": "ref_habit_icon_96"
+      },
+      {
+        "title": "Cessez de vous comparer aux autres",
+        "description": "Essayez plutôt de vous comparer avec la dernière fois où vous avez été confronté à la même tâche",
+        "icon": "ref_habit_icon_128"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Soulagez le stress lors des situations difficiles",
+    "description": "Découvrez vos sources de stress pour mieux vous connaître. Reconnaissez que la situation difficile fait partie de la vie réelle. N'essayez pas de rester dans le déni et essayez d'affronter la situation avec des solutions potentielles. Vous constaterez qu'il n'a jamais été aussi facile de se défaire de votre anxiété.",
+    "image": "ref_img_journey_s12_stress",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Notez les facteurs de stress",
+        "description": "Les facteurs internes et externes qui vous rendent anxieux",
+        "icon": "ref_habit_icon_78"
+      },
+      {
+        "title": "Pensez au pire des cas",
+        "description": "Même si cela arrive, le soleil se lève toujours",
+        "icon": "ref_habit_icon_16"
+      },
+      {
+        "title": "Réfléchissez à des solutions",
+        "description": "Vous trouverez certainement un moyen de surmonter une telle situation",
+        "icon": "ref_habit_icon_191"
+      },
+      {
+        "title": "Ne pensez plus aux facteurs de stress",
+        "description": "Verrouillez la « liste des facteurs de stress »",
+        "icon": "ref_habit_icon_39"
+      },
+      {
+        "title": "Limitez la consommation de caféine",
+        "description": "Plus de 400 mg de caféine par jour peut provoquer l'anxiété et l'insomnie",
+        "icon": "ref_habit_icon_49"
+      },
+      {
+        "title": "Gardez votre corps actif",
+        "description": "Exercice rapide, marche, course ou même un simple étirement",
+        "icon": "ref_habit_icon_12"
+      },
+      {
+        "title": "Pratiquez la respiration ou la méditation",
+        "description": "Essayez de faire des exercices de respiration profonde ou de la méditation avant de dormir",
+        "icon": "ref_habit_icon_198"
+      },
+      {
+        "title": "Consultez la liste de nouveau",
+        "description": "Rayez les facteurs qui ne vous inquiètent plus",
+        "icon": "ref_habit_icon_195"
+      }
+    ]
+  }
+]

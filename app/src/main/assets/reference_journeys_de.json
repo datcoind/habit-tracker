@@ -1,1 +1,450 @@
-[{"id": 1, "title": "Belebende Morgenroutine", "description": "Der Morgen ist die beste Zeit, um den Ton für den Rest des Tages vorzugeben. Wenn Sie diesen wissenschaftlich ermittelten Zeitplan befolgen, sind Sie auf dem richtigen Weg, um Ihre Körperenergie zu aktivieren und geregelt in den Tag zu starten.", "image": "ref_img_journey_s1_morning", "days": 30, "tasks": [{"title": "Als Erstes Wasser trinken", "description": "Nach dem Aufstehen den Körper beleben", "icon": "ref_habit_icon_59"}, {"title": "Gesundes Frühstück", "description": "Neue Kraft für Körper und Geist tanken", "icon": "ref_habit_icon_50"}, {"title": "Kurze Dehnübung", "description": "Beispiel: Arme strecken für mehr Energie", "icon": "ref_habit_icon_12"}, {"title": "Heutige Aufgaben auflisten", "description": "Gut organisiert in einen produktiven Tag starten", "icon": "ref_habit_icon_76"}, {"title": "Spiegelbild anlächeln", "description": "Stimmung heben und Selbstsicherheit gewinnen", "icon": "ref_habit_icon_39"}]}, {"id": 2, "title": "Abendroutine für einen gesunden Schlaf", "description": "Entspannende Schlafrituale helfen nachweislich bei Schlafstörungen und Überanstrengungen. Sie ermöglichen auch Momente der tiefen familiären Interaktionen. Versuchen Sie vor dem Schlafengehen, sich geistig und körperlich auf eine erholsame Nacht vorzubereiten.", "image": "ref_img_journey_s3_sleep", "days": 30, "tasks": [{"title": "Weniger Koffein", "description": "Über 400 mg Koffein pro Tag können Angst & Schlafproblemen verursachen", "icon": "ref_habit_icon_49"}, {"title": "Abends nicht grübeln", "description": "Keine komplizierten Gedanken oder Spiele in den 30 Min. vorm Einschlafen", "icon": "ref_habit_icon_18"}, {"title": "Keine Bildschirme vorm Einschlafen", "description": "Schneller einschlafen und besser schlafen", "icon": "ref_habit_icon_6"}, {"title": "Kleidung für früh bereitlegen", "description": "Reibungsloserer Ablauf am nächsten Morgen", "icon": "ref_habit_icon_171"}, {"title": "Atemübungen/Meditieren", "description": "Tiefenatmung oder Meditation vor Bettruhe", "icon": "ref_habit_icon_17"}, {"title": "Gute Nacht wünschen", "description": "Wünsche der Familie oder sich selbst sagen", "icon": "ref_habit_icon_95"}, {"title": "Schlaf analysieren", "description": "Schlafmuster mit Schlaftracker-Apps erkennen", "icon": "ref_habit_icon_55"}]}, {"id": 3, "title": "Täglich spazieren", "description": "Als ideale Übung, die für alle Fitnessstufen geeignet ist, bietet das Spazieren zahlreiche Vorteile für das Herz und die Muskelkraft. Beginnen Sie mit dieser Übung und gehen Sie vom normalen Spazierschritt in einen Fitnessschritt über.", "image": "ref_img_journey_s4_walk", "days": 30, "tasks": [{"title": "Wasser trinken", "description": "Ausreichend Wasser für mehr Muskeleffizienz", "icon": "ref_habit_icon_59"}, {"title": "Spazieren", "description": "Tempo beibehalten!", "icon": "ref_habit_icon_4"}, {"title": "Aufwärmen", "description": "Gelenk- und Muskelverletzungen vermeiden", "icon": "ref_habit_icon_12"}, {"title": "Dehnen", "description": "Weniger Muskelschmerzen/Muskelkater", "icon": "ref_habit_icon_2"}, {"title": "Musik vorbereiten", "description": "Schöne Musik oder Podcasts suchen", "icon": "ref_habit_icon_30"}, {"title": "Foto aufnehmen", "description": "Heutigen Tag im Bild festhalten", "icon": "ref_habit_icon_24"}, {"title": "Ausruhen", "description": "Körperliche Entspannung für neue Kraft", "icon": "ref_habit_icon_18"}]}, {"id": 4, "title": "Fitness im Büro", "description": "Bewegung statt Sitzen macht wirklich einen Unterschied, da es Ihr Gehirn aktiviert und diese kreativen, produktiven Synapsen wieder verknüpft. Nutzen Sie ruhige Augenblicke und bewegen Sie sich.", "image": "ref_img_journey_s2_office", "days": 30, "tasks": [{"title": "Langes Sitzen vermeiden", "description": "Für gesunde Beine jede Stunde aufstehen", "icon": "ref_habit_icon_51"}, {"title": "Schultern & Rücken strecken", "description": "Muskelverspannungen lösen und Körper aufrichten", "icon": "ref_habit_icon_12"}, {"title": "Wasser trinken", "description": "Im Durchschnitt 8 Gläser Wasser pro Tag trinken", "icon": "ref_habit_icon_59"}, {"title": "Augen entspannen", "description": "Regelmäßig Augen schonen für gute Sehkraft", "icon": "ref_habit_icon_1"}, {"title": "Weniger Koffein", "description": "Statt zweitem Kaffee lieber Tee trinken", "icon": "ref_habit_icon_49"}, {"title": "Zeitweise im Stehen arbeiten", "description": "Für mehr Konzentration bei der Arbeit", "icon": "ref_habit_icon_19"}]}, {"id": 5, "title": "Weniger Handyzeit, mehr Fortschritt", "description": "Technologiesucht hat eine Ausschalttaste. Beschränken Sie Ihre Bildschirmzeit nach wissenschaftlichen Maßstäben. Seien Sie nicht der Sklave Ihres Handys. Schalten Sie es aus, um sich besser zu konzentrieren und an echten Gesprächen teilzunehmen.", "image": "ref_img_journey_s9_phone", "days": 30, "tasks": [{"title": "Handy auf Arbeit ausschalten", "description": "Für mehr Konzentration und höhere Produktivität", "icon": "ref_habit_icon_173"}, {"title": "Weniger Benachrichtigungen", "description": "Keine unnötigen Ablenkungen zulassen", "icon": "ref_habit_icon_174"}, {"title": "Ablenkende Apps löschen", "description": "Weniger Zeitverschwendung durch Apps", "icon": "ref_habit_icon_180"}, {"title": "Tag planen", "description": "Für einen effizienten Tagesablauf", "icon": "ref_habit_icon_73"}, {"title": "Kein unnötiges Scrollen", "description": "Weniger Zeitverschwendung auf dem Handy", "icon": "ref_habit_icon_6"}, {"title": "Handy nicht ans Bett legen", "description": "Niemals wegen dem Handy zu spät einschlafen", "icon": "ref_habit_icon_18"}, {"title": "Mehr Offline-Kommunikationen", "description": "Für mehr Direktkontakt mit Menschen", "icon": "ref_habit_icon_164"}]}, {"id": 6, "title": "Nie wieder Zucker", "description": "Warum mit Zucker aufhören? Studien haben gezeigt, dass ein Leben ohne Zucker einige erstaunliche gesundheitliche Vorteile mit sich bringt. Beispielsweise sieht die Haut jünger aus und die allgemeine Körpergesundheit verbessert sich. Ernähren Sie sich einfach mal 30 Tage zuckerfrei und sehen Sie, was in Ihrem Körper passiert.", "image": "ref_img_journey_s8_sugar", "days": 30, "tasks": [{"title": "Süßigkeiten wegräumen", "description": "Süßes schwer erreichbar machen", "icon": "ref_habit_icon_62"}, {"title": "Zuckerverzicht erleichtern", "description": "Leckere Rezepte ohne Zucker finden", "icon": "ref_habit_icon_71"}, {"title": "Gesunde Snacks statt Dessert", "description": "Ohne Zucker trotzdem naschen", "icon": "ref_habit_icon_64"}, {"title": "Zuckerfreier Tag", "description": "Einen Tag kein Zucker essen", "icon": "ref_habit_icon_110"}, {"title": "Keine Süßigkeitenanfälle", "description": "Zuckerprodukte in Maßen genießen", "icon": "ref_habit_icon_111"}]}, {"id": 7, "title": "Meditation für Seelenfrieden", "description": "Meditation verbindet Ihren inneren Raum und Ihre äußere Welt auf vertrauliche und sichere Weise. Integrieren Sie mit dieser sicheren und einfachen Routine Meditationen in Ihren Alltag, um Ihre innersten Gefühle zu erreichen und zu heilen.", "image": "ref_img_journey_s5_meditation", "days": 30, "tasks": [{"title": "Meditation", "description": "Mehr innerer Frieden und Freude", "icon": "ref_habit_icon_17"}, {"title": "Meditationstagebuch", "description": "Mehr Klarheit durch Aufschreiben", "icon": "ref_habit_icon_73"}, {"title": "Körper strecken", "description": "Geist und Körper verbinden", "icon": "ref_habit_icon_2"}]}, {"id": 8, "title": "Fasten zur Gewichtsabnahme", "description": "Intervallfasten führt zu einer möglichst effizienten Gewichtsabnahme. Wenn Ihr Glykogen aufgebraucht ist, wechselt Ihr Körper zu Ketose, dem Fettverbrennungsmodus Ihres Körpers. Entwickeln Sie jetzt die natürlichste und zuverlässigste Gewohnheit, um in 30 Tagen Gewicht zu verlieren.", "image": "ref_img_journey_s10_fasting", "days": 30, "tasks": [{"title": "Esszeiten", "description": "Normal essen, nicht überessen", "icon": "ref_habit_icon_52"}, {"title": "Fastenzeiten einhalten", "description": "Nur Wasser, Kaffee und Tee ohne Zucker & Milch", "icon": "ref_habit_icon_50"}, {"title": "Viel Wasser trinken", "description": "Sättigung durch Wasser", "icon": "ref_habit_icon_57"}]}, {"id": 9, "title": "Glückliches Leben mit Haustieren", "description": "Pelzige Freunde, unsere treuesten Begleiter im modernen Alltag, geben uns immer bedingungslose emotionale Unterstützung und brechen unsere soziale Isolation. Lernen Sie, wie Sie zu deren Glück und Gesundheit beitragen können. Denn schließlich sind Sie der Mittelpunkt ihres Lebens!", "image": "ref_img_journey_s7_furry", "days": 30, "tasks": [{"title": "Gassi gehen", "description": "Gesund für Herrchen und Hund", "icon": "ref_habit_icon_74"}, {"title": "Regelmäßig füttern", "description": "Für ein gutes Verdauungssystem", "icon": "ref_habit_icon_178"}, {"title": "Hundekot aufsammeln", "description": "Als Indikator für die Gesundheit Ihres Hunds", "icon": "ref_habit_icon_70"}, {"title": "Hundeleckerlis geben", "description": "Für die volle Aufmerksamkeit Ihres Hunds", "icon": "ref_habit_icon_181"}, {"title": "Hund baden", "description": "Für ein schönes Fell und gesunde Haut", "icon": "ref_habit_icon_179"}]}, {"id": 10, "title": "Mehr Produktivität auf Arbeit", "description": "Jeder Mensch hat die gleichen 24 Stunden, aber jeder nutzt sie anders. Versuchen Sie, diese intelligenten Gewohnheiten in Ihren Berufsalltag zu integrieren, um Ihre Aufgaben nach Priorität zu planen und Ihre Zeit optimal zu nutzen.", "image": "ref_img_journey_s6_work", "days": 30, "tasks": [{"title": "Aufgabenliste erstellen", "description": "Keine wichtigen Aufgaben mehr vergessen", "icon": "ref_habit_icon_73"}, {"title": "Aufgaben einstufen", "description": "Nach Dringlichkeit abarbeiten", "icon": "ref_habit_icon_86"}, {"title": "Handy auf Arbeit ausschalten", "description": "Für mehr Konzentration und höhere Produktivität", "icon": "ref_habit_icon_6"}, {"title": "Augen entspannen", "description": "Regelmäßig Augen schonen für gute Sehkraft", "icon": "ref_habit_icon_1"}, {"title": "Alles erledigen", "description": "Keine ungelesenen E-Mails/Aufgaben am Ende des Tages", "icon": "ref_habit_icon_71"}]}, {"id": 11, "title": "Mehr Selbstvertrauen", "description": "Selbstvertrauen ist nicht nur der Schlüssel zum Erfolg im privaten und beruflichen Leben, sondern auch die Grundlage für die körperliche und geistige Gesundheit. Einfache Schritte helfen Ihnen dabei, auf dem schnellsten Weg mehr Selbstvertrauen zu erlangen.", "image": "ref_img_journey_s11_confidence", "days": 30, "tasks": [{"title": "Angemessen kleiden", "description": "Um sich gut und salonfähig zu fühlen", "icon": "ref_habit_icon_171"}, {"title": "Erledigungen vorbereiten", "description": "Aufgaben durchgehen und Vorbereitungen treffen", "icon": "ref_habit_icon_71"}, {"title": "Eigenlob üben", "description": "Vorm Einschlafen 3 Erfolge des Tages notieren", "icon": "ref_habit_icon_80"}, {"title": "Rücken aufrichten", "description": "Für mehr Größe und Attraktivität", "icon": "ref_habit_icon_61"}, {"title": "Langsam sprechen", "description": "Stark, deutlich und selbstsicher sprechen", "icon": "ref_habit_icon_189"}, {"title": "Fremde anlächeln", "description": "Für mehr Freundlichkeit auf der Welt", "icon": "ref_habit_icon_96"}, {"title": "Nicht mit anderen vergleichen", "description": "Lieber mit sich selbst in einer ähnlichen Situation vergleichen", "icon": "ref_habit_icon_128"}]}, {"id": 12, "title": "Stressabbau in schwierigen Situationen", "description": "Finden Sie Ihre Stressfaktoren heraus, um sich selbst besser kennenzulernen. Erkennen Sie eine schwierige Situation als Teil des wahren Lebens an. Versuchen Sie nicht, die Situation abzulehnen. Finden Sie mögliche Lösungen. Sie werden feststellen, dass es noch nie so einfach war, Ängste loszuwerden.", "image": "ref_img_journey_s12_stress", "days": 30, "tasks": [{"title": "Stressfaktoren aufschreiben", "description": "Innere und äußere Stressfaktoren von der Seele schreiben", "icon": "ref_habit_icon_78"}, {"title": "Schlimmsten Fall annehmen", "description": "Und selbst dann geht die Sonne wieder auf", "icon": "ref_habit_icon_16"}, {"title": "Brainstorming bei Problemen", "description": "Es gibt für alles eine Lösung!", "icon": "ref_habit_icon_191"}, {"title": "Keine Stressgedanken", "description": "„Stressliste“ blockieren und ausblenden", "icon": "ref_habit_icon_39"}, {"title": "Weniger Koffein", "description": "Über 400 mg Koffein pro Tag können Angst & Schlafproblemen verursachen", "icon": "ref_habit_icon_49"}, {"title": "Körper bewegen", "description": "Kurze Übungen, Spazieren, Laufen oder einfach Dehnen", "icon": "ref_habit_icon_12"}, {"title": "Atemübungen/Meditieren", "description": "Tiefenatmung oder Meditation vor Bettruhe", "icon": "ref_habit_icon_198"}, {"title": "Liste überprüfen", "description": "Abstreichen, was keinen Stress mehr verursacht", "icon": "ref_habit_icon_195"}]}]
+[
+  {
+    "id": 1,
+    "title": "Belebende Morgenroutine",
+    "description": "Der Morgen ist die beste Zeit, um den Ton für den Rest des Tages vorzugeben. Wenn Sie diesen wissenschaftlich ermittelten Zeitplan befolgen, sind Sie auf dem richtigen Weg, um Ihre Körperenergie zu aktivieren und geregelt in den Tag zu starten.",
+    "image": "ref_img_journey_s1_morning",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Als Erstes Wasser trinken",
+        "description": "Nach dem Aufstehen den Körper beleben",
+        "icon": "ref_habit_icon_59"
+      },
+      {
+        "title": "Gesundes Frühstück",
+        "description": "Neue Kraft für Körper und Geist tanken",
+        "icon": "ref_habit_icon_50"
+      },
+      {
+        "title": "Kurze Dehnübung",
+        "description": "Beispiel: Arme strecken für mehr Energie",
+        "icon": "ref_habit_icon_12"
+      },
+      {
+        "title": "Heutige Aufgaben auflisten",
+        "description": "Gut organisiert in einen produktiven Tag starten",
+        "icon": "ref_habit_icon_76"
+      },
+      {
+        "title": "Spiegelbild anlächeln",
+        "description": "Stimmung heben und Selbstsicherheit gewinnen",
+        "icon": "ref_habit_icon_39"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Abendroutine für einen gesunden Schlaf",
+    "description": "Entspannende Schlafrituale helfen nachweislich bei Schlafstörungen und Überanstrengungen. Sie ermöglichen auch Momente der tiefen familiären Interaktionen. Versuchen Sie vor dem Schlafengehen, sich geistig und körperlich auf eine erholsame Nacht vorzubereiten.",
+    "image": "ref_img_journey_s3_sleep",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Weniger Koffein",
+        "description": "Über 400 mg Koffein pro Tag können Angst & Schlafproblemen verursachen",
+        "icon": "ref_habit_icon_49"
+      },
+      {
+        "title": "Abends nicht grübeln",
+        "description": "Keine komplizierten Gedanken oder Spiele in den 30 Min. vorm Einschlafen",
+        "icon": "ref_habit_icon_18"
+      },
+      {
+        "title": "Keine Bildschirme vorm Einschlafen",
+        "description": "Schneller einschlafen und besser schlafen",
+        "icon": "ref_habit_icon_6"
+      },
+      {
+        "title": "Kleidung für früh bereitlegen",
+        "description": "Reibungsloserer Ablauf am nächsten Morgen",
+        "icon": "ref_habit_icon_171"
+      },
+      {
+        "title": "Atemübungen/Meditieren",
+        "description": "Tiefenatmung oder Meditation vor Bettruhe",
+        "icon": "ref_habit_icon_17"
+      },
+      {
+        "title": "Gute Nacht wünschen",
+        "description": "Wünsche der Familie oder sich selbst sagen",
+        "icon": "ref_habit_icon_95"
+      },
+      {
+        "title": "Schlaf analysieren",
+        "description": "Schlafmuster mit Schlaftracker-Apps erkennen",
+        "icon": "ref_habit_icon_55"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Täglich spazieren",
+    "description": "Als ideale Übung, die für alle Fitnessstufen geeignet ist, bietet das Spazieren zahlreiche Vorteile für das Herz und die Muskelkraft. Beginnen Sie mit dieser Übung und gehen Sie vom normalen Spazierschritt in einen Fitnessschritt über.",
+    "image": "ref_img_journey_s4_walk",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Wasser trinken",
+        "description": "Ausreichend Wasser für mehr Muskeleffizienz",
+        "icon": "ref_habit_icon_59"
+      },
+      {
+        "title": "Spazieren",
+        "description": "Tempo beibehalten!",
+        "icon": "ref_habit_icon_4"
+      },
+      {
+        "title": "Aufwärmen",
+        "description": "Gelenk- und Muskelverletzungen vermeiden",
+        "icon": "ref_habit_icon_12"
+      },
+      {
+        "title": "Dehnen",
+        "description": "Weniger Muskelschmerzen/Muskelkater",
+        "icon": "ref_habit_icon_2"
+      },
+      {
+        "title": "Musik vorbereiten",
+        "description": "Schöne Musik oder Podcasts suchen",
+        "icon": "ref_habit_icon_30"
+      },
+      {
+        "title": "Foto aufnehmen",
+        "description": "Heutigen Tag im Bild festhalten",
+        "icon": "ref_habit_icon_24"
+      },
+      {
+        "title": "Ausruhen",
+        "description": "Körperliche Entspannung für neue Kraft",
+        "icon": "ref_habit_icon_18"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Fitness im Büro",
+    "description": "Bewegung statt Sitzen macht wirklich einen Unterschied, da es Ihr Gehirn aktiviert und diese kreativen, produktiven Synapsen wieder verknüpft. Nutzen Sie ruhige Augenblicke und bewegen Sie sich.",
+    "image": "ref_img_journey_s2_office",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Langes Sitzen vermeiden",
+        "description": "Für gesunde Beine jede Stunde aufstehen",
+        "icon": "ref_habit_icon_51"
+      },
+      {
+        "title": "Schultern & Rücken strecken",
+        "description": "Muskelverspannungen lösen und Körper aufrichten",
+        "icon": "ref_habit_icon_12"
+      },
+      {
+        "title": "Wasser trinken",
+        "description": "Im Durchschnitt 8 Gläser Wasser pro Tag trinken",
+        "icon": "ref_habit_icon_59"
+      },
+      {
+        "title": "Augen entspannen",
+        "description": "Regelmäßig Augen schonen für gute Sehkraft",
+        "icon": "ref_habit_icon_1"
+      },
+      {
+        "title": "Weniger Koffein",
+        "description": "Statt zweitem Kaffee lieber Tee trinken",
+        "icon": "ref_habit_icon_49"
+      },
+      {
+        "title": "Zeitweise im Stehen arbeiten",
+        "description": "Für mehr Konzentration bei der Arbeit",
+        "icon": "ref_habit_icon_19"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Weniger Handyzeit, mehr Fortschritt",
+    "description": "Technologiesucht hat eine Ausschalttaste. Beschränken Sie Ihre Bildschirmzeit nach wissenschaftlichen Maßstäben. Seien Sie nicht der Sklave Ihres Handys. Schalten Sie es aus, um sich besser zu konzentrieren und an echten Gesprächen teilzunehmen.",
+    "image": "ref_img_journey_s9_phone",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Handy auf Arbeit ausschalten",
+        "description": "Für mehr Konzentration und höhere Produktivität",
+        "icon": "ref_habit_icon_173"
+      },
+      {
+        "title": "Weniger Benachrichtigungen",
+        "description": "Keine unnötigen Ablenkungen zulassen",
+        "icon": "ref_habit_icon_174"
+      },
+      {
+        "title": "Ablenkende Apps löschen",
+        "description": "Weniger Zeitverschwendung durch Apps",
+        "icon": "ref_habit_icon_180"
+      },
+      {
+        "title": "Tag planen",
+        "description": "Für einen effizienten Tagesablauf",
+        "icon": "ref_habit_icon_73"
+      },
+      {
+        "title": "Kein unnötiges Scrollen",
+        "description": "Weniger Zeitverschwendung auf dem Handy",
+        "icon": "ref_habit_icon_6"
+      },
+      {
+        "title": "Handy nicht ans Bett legen",
+        "description": "Niemals wegen dem Handy zu spät einschlafen",
+        "icon": "ref_habit_icon_18"
+      },
+      {
+        "title": "Mehr Offline-Kommunikationen",
+        "description": "Für mehr Direktkontakt mit Menschen",
+        "icon": "ref_habit_icon_164"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Nie wieder Zucker",
+    "description": "Warum mit Zucker aufhören? Studien haben gezeigt, dass ein Leben ohne Zucker einige erstaunliche gesundheitliche Vorteile mit sich bringt. Beispielsweise sieht die Haut jünger aus und die allgemeine Körpergesundheit verbessert sich. Ernähren Sie sich einfach mal 30 Tage zuckerfrei und sehen Sie, was in Ihrem Körper passiert.",
+    "image": "ref_img_journey_s8_sugar",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Süßigkeiten wegräumen",
+        "description": "Süßes schwer erreichbar machen",
+        "icon": "ref_habit_icon_62"
+      },
+      {
+        "title": "Zuckerverzicht erleichtern",
+        "description": "Leckere Rezepte ohne Zucker finden",
+        "icon": "ref_habit_icon_71"
+      },
+      {
+        "title": "Gesunde Snacks statt Dessert",
+        "description": "Ohne Zucker trotzdem naschen",
+        "icon": "ref_habit_icon_64"
+      },
+      {
+        "title": "Zuckerfreier Tag",
+        "description": "Einen Tag kein Zucker essen",
+        "icon": "ref_habit_icon_110"
+      },
+      {
+        "title": "Keine Süßigkeitenanfälle",
+        "description": "Zuckerprodukte in Maßen genießen",
+        "icon": "ref_habit_icon_111"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Meditation für Seelenfrieden",
+    "description": "Meditation verbindet Ihren inneren Raum und Ihre äußere Welt auf vertrauliche und sichere Weise. Integrieren Sie mit dieser sicheren und einfachen Routine Meditationen in Ihren Alltag, um Ihre innersten Gefühle zu erreichen und zu heilen.",
+    "image": "ref_img_journey_s5_meditation",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Meditation",
+        "description": "Mehr innerer Frieden und Freude",
+        "icon": "ref_habit_icon_17"
+      },
+      {
+        "title": "Meditationstagebuch",
+        "description": "Mehr Klarheit durch Aufschreiben",
+        "icon": "ref_habit_icon_73"
+      },
+      {
+        "title": "Körper strecken",
+        "description": "Geist und Körper verbinden",
+        "icon": "ref_habit_icon_2"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Fasten zur Gewichtsabnahme",
+    "description": "Intervallfasten führt zu einer möglichst effizienten Gewichtsabnahme. Wenn Ihr Glykogen aufgebraucht ist, wechselt Ihr Körper zu Ketose, dem Fettverbrennungsmodus Ihres Körpers. Entwickeln Sie jetzt die natürlichste und zuverlässigste Gewohnheit, um in 30 Tagen Gewicht zu verlieren.",
+    "image": "ref_img_journey_s10_fasting",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Esszeiten",
+        "description": "Normal essen, nicht überessen",
+        "icon": "ref_habit_icon_52"
+      },
+      {
+        "title": "Fastenzeiten einhalten",
+        "description": "Nur Wasser, Kaffee und Tee ohne Zucker & Milch",
+        "icon": "ref_habit_icon_50"
+      },
+      {
+        "title": "Viel Wasser trinken",
+        "description": "Sättigung durch Wasser",
+        "icon": "ref_habit_icon_57"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Glückliches Leben mit Haustieren",
+    "description": "Pelzige Freunde, unsere treuesten Begleiter im modernen Alltag, geben uns immer bedingungslose emotionale Unterstützung und brechen unsere soziale Isolation. Lernen Sie, wie Sie zu deren Glück und Gesundheit beitragen können. Denn schließlich sind Sie der Mittelpunkt ihres Lebens!",
+    "image": "ref_img_journey_s7_furry",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Gassi gehen",
+        "description": "Gesund für Herrchen und Hund",
+        "icon": "ref_habit_icon_74"
+      },
+      {
+        "title": "Regelmäßig füttern",
+        "description": "Für ein gutes Verdauungssystem",
+        "icon": "ref_habit_icon_178"
+      },
+      {
+        "title": "Hundekot aufsammeln",
+        "description": "Als Indikator für die Gesundheit Ihres Hunds",
+        "icon": "ref_habit_icon_70"
+      },
+      {
+        "title": "Hundeleckerlis geben",
+        "description": "Für die volle Aufmerksamkeit Ihres Hunds",
+        "icon": "ref_habit_icon_181"
+      },
+      {
+        "title": "Hund baden",
+        "description": "Für ein schönes Fell und gesunde Haut",
+        "icon": "ref_habit_icon_179"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Mehr Produktivität auf Arbeit",
+    "description": "Jeder Mensch hat die gleichen 24 Stunden, aber jeder nutzt sie anders. Versuchen Sie, diese intelligenten Gewohnheiten in Ihren Berufsalltag zu integrieren, um Ihre Aufgaben nach Priorität zu planen und Ihre Zeit optimal zu nutzen.",
+    "image": "ref_img_journey_s6_work",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Aufgabenliste erstellen",
+        "description": "Keine wichtigen Aufgaben mehr vergessen",
+        "icon": "ref_habit_icon_73"
+      },
+      {
+        "title": "Aufgaben einstufen",
+        "description": "Nach Dringlichkeit abarbeiten",
+        "icon": "ref_habit_icon_86"
+      },
+      {
+        "title": "Handy auf Arbeit ausschalten",
+        "description": "Für mehr Konzentration und höhere Produktivität",
+        "icon": "ref_habit_icon_6"
+      },
+      {
+        "title": "Augen entspannen",
+        "description": "Regelmäßig Augen schonen für gute Sehkraft",
+        "icon": "ref_habit_icon_1"
+      },
+      {
+        "title": "Alles erledigen",
+        "description": "Keine ungelesenen E-Mails/Aufgaben am Ende des Tages",
+        "icon": "ref_habit_icon_71"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Mehr Selbstvertrauen",
+    "description": "Selbstvertrauen ist nicht nur der Schlüssel zum Erfolg im privaten und beruflichen Leben, sondern auch die Grundlage für die körperliche und geistige Gesundheit. Einfache Schritte helfen Ihnen dabei, auf dem schnellsten Weg mehr Selbstvertrauen zu erlangen.",
+    "image": "ref_img_journey_s11_confidence",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Angemessen kleiden",
+        "description": "Um sich gut und salonfähig zu fühlen",
+        "icon": "ref_habit_icon_171"
+      },
+      {
+        "title": "Erledigungen vorbereiten",
+        "description": "Aufgaben durchgehen und Vorbereitungen treffen",
+        "icon": "ref_habit_icon_71"
+      },
+      {
+        "title": "Eigenlob üben",
+        "description": "Vorm Einschlafen 3 Erfolge des Tages notieren",
+        "icon": "ref_habit_icon_80"
+      },
+      {
+        "title": "Rücken aufrichten",
+        "description": "Für mehr Größe und Attraktivität",
+        "icon": "ref_habit_icon_61"
+      },
+      {
+        "title": "Langsam sprechen",
+        "description": "Stark, deutlich und selbstsicher sprechen",
+        "icon": "ref_habit_icon_189"
+      },
+      {
+        "title": "Fremde anlächeln",
+        "description": "Für mehr Freundlichkeit auf der Welt",
+        "icon": "ref_habit_icon_96"
+      },
+      {
+        "title": "Nicht mit anderen vergleichen",
+        "description": "Lieber mit sich selbst in einer ähnlichen Situation vergleichen",
+        "icon": "ref_habit_icon_128"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Stressabbau in schwierigen Situationen",
+    "description": "Finden Sie Ihre Stressfaktoren heraus, um sich selbst besser kennenzulernen. Erkennen Sie eine schwierige Situation als Teil des wahren Lebens an. Versuchen Sie nicht, die Situation abzulehnen. Finden Sie mögliche Lösungen. Sie werden feststellen, dass es noch nie so einfach war, Ängste loszuwerden.",
+    "image": "ref_img_journey_s12_stress",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Stressfaktoren aufschreiben",
+        "description": "Innere und äußere Stressfaktoren von der Seele schreiben",
+        "icon": "ref_habit_icon_78"
+      },
+      {
+        "title": "Schlimmsten Fall annehmen",
+        "description": "Und selbst dann geht die Sonne wieder auf",
+        "icon": "ref_habit_icon_16"
+      },
+      {
+        "title": "Brainstorming bei Problemen",
+        "description": "Es gibt für alles eine Lösung!",
+        "icon": "ref_habit_icon_191"
+      },
+      {
+        "title": "Keine Stressgedanken",
+        "description": "„Stressliste“ blockieren und ausblenden",
+        "icon": "ref_habit_icon_39"
+      },
+      {
+        "title": "Weniger Koffein",
+        "description": "Über 400 mg Koffein pro Tag können Angst & Schlafproblemen verursachen",
+        "icon": "ref_habit_icon_49"
+      },
+      {
+        "title": "Körper bewegen",
+        "description": "Kurze Übungen, Spazieren, Laufen oder einfach Dehnen",
+        "icon": "ref_habit_icon_12"
+      },
+      {
+        "title": "Atemübungen/Meditieren",
+        "description": "Tiefenatmung oder Meditation vor Bettruhe",
+        "icon": "ref_habit_icon_198"
+      },
+      {
+        "title": "Liste überprüfen",
+        "description": "Abstreichen, was keinen Stress mehr verursacht",
+        "icon": "ref_habit_icon_195"
+      }
+    ]
+  }
+]

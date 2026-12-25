@@ -20,7 +20,13 @@ data class HistorySummary(
 class CalculateHistoryUseCase {
     operator fun invoke(habits: List<Habit>, today: LocalDate, firstDay: Int = 1): HistorySummary {
         require(firstDay in 1..7)
-        val first = habits.minOfOrNull { LocalDate.parse(it.created) } ?: return HistorySummary(0, 0, 0, 0, 0)
+        val first = habits.minOfOrNull { LocalDate.parse(it.created) } ?: return HistorySummary(
+            0,
+            0,
+            0,
+            0,
+            0
+        )
         val monday = today.minusDays(((today.dayOfWeek.value - firstDay + 7) % 7).toLong())
         val settled = habits.map { it.completedDates + it.skippedDates }
         // A check-in belongs to its chosen local calendar date permanently. Travel or a
@@ -50,21 +56,31 @@ class CalculateHistoryUseCase {
         var current = 0
         // Current streak ends at the current local day (or yesterday while today is open).
         day = if (today in perfect) today else today.minusDays(1)
-        while (day in perfect) { current++; day = day.minusDays(1) }
+        while (day in perfect) {
+            current++; day = day.minusDays(1)
+        }
         val records = settled.flatMap { dates -> dates.map(LocalDate::parse) }
-        return HistorySummary(current, best, records.size, records.count { !it.isBefore(monday) && !it.isAfter(today) }, perfect.size,
-            scheduled, finished, perfect.count { !it.isBefore(monday) && !it.isAfter(today) })
+        return HistorySummary(
+            current,
+            best,
+            records.size,
+            records.count { !it.isBefore(monday) && !it.isAfter(today) },
+            perfect.size,
+            scheduled,
+            finished,
+            perfect.count { !it.isBefore(monday) && !it.isAfter(today) })
     }
 }
 
 /** Flexible habits stop blocking perfect days once their current period's quota is settled. */
-fun Habit.isRequiredOn(date: LocalDate,firstDay:Int=1): Boolean {
+fun Habit.isRequiredOn(date: LocalDate, firstDay: Int = 1): Boolean {
     require(firstDay in 1..7)
-    if (scheduleHistory.isNotEmpty()) return forDate(date).copy(scheduleHistory=emptyList()).isRequiredOn(date,firstDay)
+    if (scheduleHistory.isNotEmpty()) return forDate(date).copy(scheduleHistory = emptyList())
+        .isRequiredOn(date, firstDay)
     if (!isScheduledOn(date)) return false
     if (period == HabitPeriod.DAYS) return true
     val start = when (period) {
-        HabitPeriod.WEEK -> date.minusDays(((date.dayOfWeek.value-firstDay+7)%7).toLong())
+        HabitPeriod.WEEK -> date.minusDays(((date.dayOfWeek.value - firstDay + 7) % 7).toLong())
         HabitPeriod.MONTH -> date.withDayOfMonth(1)
         HabitPeriod.YEAR -> date.withDayOfYear(1)
         HabitPeriod.DAYS -> date

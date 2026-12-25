@@ -1,1 +1,13 @@
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="60dp"><androidx.appcompat.widget.AppCompatImageButton android:id="@+id/icon" android:scaleType="fitCenter" android:layout_width="50dp" android:layout_height="50dp" android:layout_gravity="center" android:padding="13dp" android:background="@drawable/ri_icon_tile"/></FrameLayout>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="60dp">
+
+    <androidx.appcompat.widget.AppCompatImageButton
+        android:id="@+id/icon"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center"
+        android:background="@drawable/ri_icon_tile"
+        android:padding="13dp"
+        android:scaleType="fitCenter" />
+</FrameLayout>

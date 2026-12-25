@@ -1,1 +1,57 @@
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/ref_dp_80" android:layout_marginBottom="@dimen/ref_dp_15" android:padding="@dimen/ref_dp_16" android:gravity="center_vertical" android:background="@drawable/ch_card"><ImageView android:id="@+id/icon" android:layout_width="@dimen/ref_dp_40" android:layout_height="@dimen/ref_dp_40" android:importantForAccessibility="no"/><LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginHorizontal="@dimen/ref_dp_16"><TextView android:id="@+id/name" style="@style/RefSection" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAllCaps="false"/><TextView android:id="@+id/description" style="@style/RefBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/habit_muted" android:textSize="12sp" android:layout_marginTop="4dp"/><TextView android:id="@+id/added" style="@style/RefBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:visibility="gone" android:textSize="12sp" android:layout_marginTop="4dp"/></LinearLayout><ImageView android:id="@+id/arrow" android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ref_ic_icon_general_enter" app:tint="@color/habit_muted" android:importantForAccessibility="no"/></LinearLayout>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/ref_dp_15"
+    android:background="@drawable/ch_card"
+    android:gravity="center_vertical"
+    android:minHeight="@dimen/ref_dp_80"
+    android:padding="@dimen/ref_dp_16">
+
+    <ImageView
+        android:id="@+id/icon"
+        android:layout_width="@dimen/ref_dp_40"
+        android:layout_height="@dimen/ref_dp_40"
+        android:importantForAccessibility="no" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/ref_dp_16"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/name"
+            style="@style/RefSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAllCaps="false" />
+
+        <TextView
+            android:id="@+id/description"
+            style="@style/RefBody"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/habit_muted"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/added"
+            style="@style/RefBody"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textSize="12sp"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/arrow"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ref_ic_icon_general_enter"
+        app:tint="@color/habit_muted" />
+</LinearLayout>

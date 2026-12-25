@@ -1,9 +1,49 @@
 {
-  "nextgen": {"parameters": {}, "cmpConfigured": true, "placements": {}},
-  "applovin": {"parameters": {"sdkKey": ""}, "cmpConfigured": false, "placements": {}},
-  "inmobi": {"parameters": {"accountId": ""}, "cmpConfigured": false, "placements": {}},
-  "ironsource": {"parameters": {"appKey": ""}, "cmpConfigured": false, "placements": {}},
-  "liftoff": {"parameters": {"appId": ""}, "cmpConfigured": false, "placements": {}},
-  "meta": {"parameters": {"placementIds": ""}, "cmpConfigured": false, "placements": {}},
-  "unity": {"parameters": {"gameId": ""}, "cmpConfigured": false, "placements": {}}
+  "nextgen": {
+    "parameters": {},
+    "cmpConfigured": true,
+    "placements": {}
+  },
+  "applovin": {
+    "parameters": {
+      "sdkKey": ""
+    },
+    "cmpConfigured": false,
+    "placements": {}
+  },
+  "inmobi": {
+    "parameters": {
+      "accountId": ""
+    },
+    "cmpConfigured": false,
+    "placements": {}
+  },
+  "ironsource": {
+    "parameters": {
+      "appKey": ""
+    },
+    "cmpConfigured": false,
+    "placements": {}
+  },
+  "liftoff": {
+    "parameters": {
+      "appId": ""
+    },
+    "cmpConfigured": false,
+    "placements": {}
+  },
+  "meta": {
+    "parameters": {
+      "placementIds": ""
+    },
+    "cmpConfigured": false,
+    "placements": {}
+  },
+  "unity": {
+    "parameters": {
+      "gameId": ""
+    },
+    "cmpConfigured": false,
+    "placements": {}
+  }
 }

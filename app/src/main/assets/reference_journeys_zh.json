@@ -1,1 +1,450 @@
-[{"id": 1, "title": "焕发活力的晨间例行", "description": "一日之计在于晨。早晨是为你接下来的一天奠定基调的绝佳时机。遵从这一套科学的作息时间表，你可以有效地激活身体能量并让你的一天变得井井有条。", "image": "ref_img_journey_s1_morning", "days": 30, "tasks": [{"title": "喝水是健康第一步", "description": "早上醒来第一时间为你的身体补充水分", "icon": "ref_habit_icon_59"}, {"title": "给自己做个健康的早餐", "description": "为你的身体和大脑充能", "icon": "ref_habit_icon_50"}, {"title": "轻运动或拉伸", "description": "或者只是做一个简单的舒展，也能迅速激活你的能量", "icon": "ref_habit_icon_12"}, {"title": "列出今日的待做清单", "description": "开启高效又有序的一天", "icon": "ref_habit_icon_76"}, {"title": "对自己微笑", "description": "提升自信，用好心情迎接接下来的一天", "icon": "ref_habit_icon_39"}]}, {"id": 2, "title": "睡前仪式助你一夜好眠", "description": "科学证明，一些放松的睡前仪式可以帮你显著地克服睡眠障碍和缓解压力。这些仪式也能给你更多的机会与家人深入交流。睡前，试着让自己的身心放松下来，为一夜安稳的睡眠做好准备。", "image": "ref_img_journey_s3_sleep", "days": 30, "tasks": [{"title": "适量的咖啡因摄取", "description": "一天内摄入超过400毫克的咖啡因会引发失眠和焦虑", "icon": "ref_habit_icon_49"}, {"title": "睡前情绪调整", "description": "睡前30分钟不要玩游戏或过度用脑", "icon": "ref_habit_icon_18"}, {"title": "睡前少玩手机", "description": "缩短入睡时间，提升睡眠质量", "icon": "ref_habit_icon_6"}, {"title": "提前准备好明天要穿的衣服", "description": "让明天有一个顺利的开头", "icon": "ref_habit_icon_171"}, {"title": "冥想和呼吸练习", "description": "睡前试着做一些深呼吸或冥想训练", "icon": "ref_habit_icon_17"}, {"title": "学会说“晚安”", "description": "对自己和家人说晚安", "icon": "ref_habit_icon_95"}, {"title": "记录你的睡眠情况", "description": "用睡眠追踪软件记录你的睡眠模式", "icon": "ref_habit_icon_55"}]}, {"id": 3, "title": "越“走”越健康", "description": "作为一种理想的低强度运动，走路是一种适合所有健身水平人群，并对心脏和肌肉力量都十分有益的运动。快来踏上这段旅程，让走路成为你开启健康生活的神奇之门。", "image": "ref_img_journey_s4_walk", "days": 30, "tasks": [{"title": "多喝水", "description": "让你的身体更高效地运转", "icon": "ref_habit_icon_59"}, {"title": "散步", "description": "紧跟健康的脚步！", "icon": "ref_habit_icon_4"}, {"title": "热身", "description": "防止关节和肌肉拉伤", "icon": "ref_habit_icon_12"}, {"title": "拉伸", "description": "缓解肌肉酸痛", "icon": "ref_habit_icon_2"}, {"title": "准备音乐或“播客”", "description": "用音乐唤醒你的耳朵", "icon": "ref_habit_icon_30"}, {"title": "拍一些照片", "description": "用照片记录生活的点滴美好", "icon": "ref_habit_icon_24"}, {"title": "适当的休息", "description": "休息一下，满血归来", "icon": "ref_habit_icon_18"}]}, {"id": 4, "title": "办公一族的健康“挚友”", "description": "在办公室里一坐一整天成了当代大多数上班族的日常状态，但你一定要知道，适当的运动可以激活你的大脑，并让你在工作时的创造力和生产力重回巅峰状态！合理利用你的零碎时间让自己动起来！", "image": "ref_img_journey_s2_office", "days": 30, "tasks": [{"title": "避免久坐", "description": "保证每个小时都站那么一会，让身体活起来", "icon": "ref_habit_icon_51"}, {"title": "时常舒展你的肩部和脊椎", "description": "缓解肌肉紧张，矫正身姿体态", "icon": "ref_habit_icon_12"}, {"title": "多喝水", "description": "一天要喝8杯水", "icon": "ref_habit_icon_59"}, {"title": "让眼睛休息一下", "description": "减轻眼部疲劳，保护视力", "icon": "ref_habit_icon_1"}, {"title": "适量的咖啡因摄取", "description": "把你的第二杯咖啡换成茶", "icon": "ref_habit_icon_49"}, {"title": "站起来工作一会儿", "description": "帮你更好地集中注意力", "icon": "ref_habit_icon_19"}]}, {"id": 5, "title": "少一点手机，多一点进步", "description": "如果你能合理、科学地安排自己看手机的时间，那么手机成瘾并非无药可解。不要让自己沦为手机的奴隶。让自己从手机世界中抽身出来，回归现实世界，感受现实生活的充实和美好。", "image": "ref_img_journey_s9_phone", "days": 30, "tasks": [{"title": "深度工作，远离手机", "description": "保持专注，提高效率", "icon": "ref_habit_icon_173"}, {"title": "关掉不必要的提醒和通知", "description": "拒绝三心二意", "icon": "ref_habit_icon_174"}, {"title": "删除那些会分散你注意力的软件", "description": "不再让它们“偷走”你的时间", "icon": "ref_habit_icon_180"}, {"title": "制定自己的作息时间表", "description": "高效利用自己的时间", "icon": "ref_habit_icon_73"}, {"title": "停止毫无意义的刷手机", "description": "减少玩手机的时间", "icon": "ref_habit_icon_6"}, {"title": "别把手机带上床", "description": "杜绝熬夜玩手机", "icon": "ref_habit_icon_18"}, {"title": "更多的线下交流", "description": "增加面对面交流的机会", "icon": "ref_habit_icon_164"}]}, {"id": 6, "title": "开启“无糖”生活", "description": "为什么越来越多的人开始戒糖？事实证明，无论是皮肤变好还是身体更健康，戒糖会给我们带来很多意想不到的惊喜。开启30天无糖挑战，看看你的身体会发生什么变化吧！", "image": "ref_img_journey_s8_sugar", "days": 30, "tasks": [{"title": "把甜食藏起来", "description": "在戒糖的日子里远离甜食", "icon": "ref_habit_icon_62"}, {"title": "准备无糖食谱", "description": "试着享受一顿无糖的美味大餐", "icon": "ref_habit_icon_71"}, {"title": "用健康的零食代替甜食", "description": "无糖零食一样可以满足你的糖瘾", "icon": "ref_habit_icon_64"}, {"title": "无糖日", "description": "不吃任何含糖食物", "icon": "ref_habit_icon_110"}, {"title": "戒掉糖瘾", "description": "控制你对糖的欲望", "icon": "ref_habit_icon_111"}]}, {"id": 7, "title": "冥想：感受平静的力量", "description": "冥想，可以在你的内心世界与外部世界之间架起一座私密而安全的桥梁。让冥想慢慢地渗透到你的日常生活中，去聆听自己内心深处的声音，并给自己带来治愈的效果。", "image": "ref_img_journey_s5_meditation", "days": 30, "tasks": [{"title": "冥想", "description": "一段平和而幸福的旅程", "icon": "ref_habit_icon_17"}, {"title": "写冥想日记", "description": "详细地记录自己每一次的冥想体验", "icon": "ref_habit_icon_73"}, {"title": "全身拉伸", "description": "连接你的身心，彻底放松一下", "icon": "ref_habit_icon_2"}]}, {"id": 8, "title": "间歇性禁食帮你轻松减肥", "description": "间歇性禁食是最有效的减肥方式之一。当你的糖原消耗至一定水平，你的身体会进入酮症代谢状态（即燃脂状态）。现在就开始尝试这种最自然、最安全的健康减肥方式，30天瘦身不是梦！", "image": "ref_img_journey_s10_fasting", "days": 30, "tasks": [{"title": "进食时间", "description": "合理饮食，避免暴饮暴食", "icon": "ref_habit_icon_52"}, {"title": "禁食时间", "description": "只喝水或不含糖、不加牛奶的咖啡和茶", "icon": "ref_habit_icon_50"}, {"title": "多喝水", "description": "从而获得饱腹感", "icon": "ref_habit_icon_57"}]}, {"id": 9, "title": "和“毛孩子”一起快乐生活", "description": "宠物是我们忙碌生活中最忠诚的伙伴，他们总是无条件地给予我们支持和温暖，让我们不再孤单。学习正确饲养宠物的方法，让他们健康快乐地度过一生。因为，你是他们生活的全部。", "image": "ref_img_journey_s7_furry", "days": 30, "tasks": [{"title": "牵着你的狗狗去散步", "description": "对你和狗狗的健康都有好处", "icon": "ref_habit_icon_74"}, {"title": "按时给你的狗狗喂食", "description": "有益于它的消化系统正常运转", "icon": "ref_habit_icon_178"}, {"title": "及时清理便便", "description": "便便可以反映狗狗的健康状况", "icon": "ref_habit_icon_70"}, {"title": "对狗狗进行正确的奖励", "description": "让它在训练中更听话", "icon": "ref_habit_icon_181"}, {"title": "给狗狗洗澡", "description": "养宠“必修课”，狗狗皮毛和皮肤健康的基础", "icon": "ref_habit_icon_179"}]}, {"id": 10, "title": "提高工作效率", "description": "人人都有同样的24小时，但是你“选择”做的事情会产生截然不同的影响。试着将这些习惯充分地融入到你的工作中去，按照优先级高效地安排你的工作，充分利用你的时间！", "image": "ref_img_journey_s6_work", "days": 30, "tasks": [{"title": "列一个待做事项清单", "description": "确保不遗漏重要的事项", "icon": "ref_habit_icon_73"}, {"title": "为你的待做事项划分优先级", "description": "根据事情的重要程度有序地完成任务", "icon": "ref_habit_icon_86"}, {"title": "深度工作，远离手机", "description": "保持专注，提高效率", "icon": "ref_habit_icon_6"}, {"title": "让眼睛休息一下", "description": "减轻眼部疲劳，保护视力", "icon": "ref_habit_icon_1"}, {"title": "将你的待做事项“清零”", "description": "在今天结束之前把你的未读信息和待做事项“清零”", "icon": "ref_habit_icon_71"}]}, {"id": 11, "title": "做更自信的自己", "description": "自信不仅是个人和职业生活成功的关键，也是我们身体和心理健康的基础。开启这段新的篇章，用一些简单但有效的行动找到让自己更加自信的捷径。", "image": "ref_img_journey_s11_confidence", "days": 30, "tasks": [{"title": "得体的着装", "description": "凸显你的风度，彰显你的自信", "icon": "ref_habit_icon_171"}, {"title": "做好准备再出门", "description": "永远“有备无患”，为即将发生的事情做好准备", "icon": "ref_habit_icon_71"}, {"title": "称赞你自己", "description": "睡前写下你今天做得好的3件事", "icon": "ref_habit_icon_80"}, {"title": "让你的背部保持挺直", "description": "良好的体态塑造优雅的气质", "icon": "ref_habit_icon_61"}, {"title": "放慢说话速度", "description": "慢下来，但记得让自己的声音听起来清晰、沉稳和自信", "icon": "ref_habit_icon_189"}, {"title": "给陌生人一个微笑", "description": "善待这个世界，世界同样会善待你", "icon": "ref_habit_icon_96"}, {"title": "不要拿自己和别人比较", "description": "因为你要赢的，从来都是你自己", "icon": "ref_habit_icon_128"}]}, {"id": 12, "title": "学会在困境中缓解压力", "description": "找出压力的来源，更好地了解自己。承认并直面困境是我们积极面对现实生活的一部分。不要一味否认，而是尝试用潜在的解决方案来面对它们，你会发现摆脱焦虑其实没那么难。", "image": "ref_img_journey_s12_stress", "days": 30, "tasks": [{"title": "写下你压力的来源", "description": "内部和外部压力都会给你带来焦虑", "icon": "ref_habit_icon_78"}, {"title": "做最坏的打算", "description": "无论多么糟糕，明天的太阳依旧会升起", "icon": "ref_habit_icon_16"}, {"title": "头脑风暴——解决问题的方法", "description": "总有一个方法行得通", "icon": "ref_habit_icon_191"}, {"title": "放下压力，什么都别想", "description": "偶尔放空自己，调整好状态再出发", "icon": "ref_habit_icon_39"}, {"title": "适量的咖啡因摄取", "description": "一天内摄入超过400毫克的咖啡因会引发失眠和焦虑", "icon": "ref_habit_icon_49"}, {"title": "让你的身体保持活力", "description": "轻运动、散步、跑步或者简单的拉伸都是有效的方法", "icon": "ref_habit_icon_12"}, {"title": "冥想和呼吸练习", "description": "睡前试着做一些深呼吸或冥想训练", "icon": "ref_habit_icon_198"}, {"title": "重新查看你的清单", "description": "划掉那些不再困扰你的因素", "icon": "ref_habit_icon_195"}]}]
+[
+  {
+    "id": 1,
+    "title": "焕发活力的晨间例行",
+    "description": "一日之计在于晨。早晨是为你接下来的一天奠定基调的绝佳时机。遵从这一套科学的作息时间表，你可以有效地激活身体能量并让你的一天变得井井有条。",
+    "image": "ref_img_journey_s1_morning",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "喝水是健康第一步",
+        "description": "早上醒来第一时间为你的身体补充水分",
+        "icon": "ref_habit_icon_59"
+      },
+      {
+        "title": "给自己做个健康的早餐",
+        "description": "为你的身体和大脑充能",
+        "icon": "ref_habit_icon_50"
+      },
+      {
+        "title": "轻运动或拉伸",
+        "description": "或者只是做一个简单的舒展，也能迅速激活你的能量",
+        "icon": "ref_habit_icon_12"
+      },
+      {
+        "title": "列出今日的待做清单",
+        "description": "开启高效又有序的一天",
+        "icon": "ref_habit_icon_76"
+      },
+      {
+        "title": "对自己微笑",
+        "description": "提升自信，用好心情迎接接下来的一天",
+        "icon": "ref_habit_icon_39"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "睡前仪式助你一夜好眠",
+    "description": "科学证明，一些放松的睡前仪式可以帮你显著地克服睡眠障碍和缓解压力。这些仪式也能给你更多的机会与家人深入交流。睡前，试着让自己的身心放松下来，为一夜安稳的睡眠做好准备。",
+    "image": "ref_img_journey_s3_sleep",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "适量的咖啡因摄取",
+        "description": "一天内摄入超过400毫克的咖啡因会引发失眠和焦虑",
+        "icon": "ref_habit_icon_49"
+      },
+      {
+        "title": "睡前情绪调整",
+        "description": "睡前30分钟不要玩游戏或过度用脑",
+        "icon": "ref_habit_icon_18"
+      },
+      {
+        "title": "睡前少玩手机",
+        "description": "缩短入睡时间，提升睡眠质量",
+        "icon": "ref_habit_icon_6"
+      },
+      {
+        "title": "提前准备好明天要穿的衣服",
+        "description": "让明天有一个顺利的开头",
+        "icon": "ref_habit_icon_171"
+      },
+      {
+        "title": "冥想和呼吸练习",
+        "description": "睡前试着做一些深呼吸或冥想训练",
+        "icon": "ref_habit_icon_17"
+      },
+      {
+        "title": "学会说“晚安”",
+        "description": "对自己和家人说晚安",
+        "icon": "ref_habit_icon_95"
+      },
+      {
+        "title": "记录你的睡眠情况",
+        "description": "用睡眠追踪软件记录你的睡眠模式",
+        "icon": "ref_habit_icon_55"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "越“走”越健康",
+    "description": "作为一种理想的低强度运动，走路是一种适合所有健身水平人群，并对心脏和肌肉力量都十分有益的运动。快来踏上这段旅程，让走路成为你开启健康生活的神奇之门。",
+    "image": "ref_img_journey_s4_walk",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "多喝水",
+        "description": "让你的身体更高效地运转",
+        "icon": "ref_habit_icon_59"
+      },
+      {
+        "title": "散步",
+        "description": "紧跟健康的脚步！",
+        "icon": "ref_habit_icon_4"
+      },
+      {
+        "title": "热身",
+        "description": "防止关节和肌肉拉伤",
+        "icon": "ref_habit_icon_12"
+      },
+      {
+        "title": "拉伸",
+        "description": "缓解肌肉酸痛",
+        "icon": "ref_habit_icon_2"
+      },
+      {
+        "title": "准备音乐或“播客”",
+        "description": "用音乐唤醒你的耳朵",
+        "icon": "ref_habit_icon_30"
+      },
+      {
+        "title": "拍一些照片",
+        "description": "用照片记录生活的点滴美好",
+        "icon": "ref_habit_icon_24"
+      },
+      {
+        "title": "适当的休息",
+        "description": "休息一下，满血归来",
+        "icon": "ref_habit_icon_18"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "办公一族的健康“挚友”",
+    "description": "在办公室里一坐一整天成了当代大多数上班族的日常状态，但你一定要知道，适当的运动可以激活你的大脑，并让你在工作时的创造力和生产力重回巅峰状态！合理利用你的零碎时间让自己动起来！",
+    "image": "ref_img_journey_s2_office",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "避免久坐",
+        "description": "保证每个小时都站那么一会，让身体活起来",
+        "icon": "ref_habit_icon_51"
+      },
+      {
+        "title": "时常舒展你的肩部和脊椎",
+        "description": "缓解肌肉紧张，矫正身姿体态",
+        "icon": "ref_habit_icon_12"
+      },
+      {
+        "title": "多喝水",
+        "description": "一天要喝8杯水",
+        "icon": "ref_habit_icon_59"
+      },
+      {
+        "title": "让眼睛休息一下",
+        "description": "减轻眼部疲劳，保护视力",
+        "icon": "ref_habit_icon_1"
+      },
+      {
+        "title": "适量的咖啡因摄取",
+        "description": "把你的第二杯咖啡换成茶",
+        "icon": "ref_habit_icon_49"
+      },
+      {
+        "title": "站起来工作一会儿",
+        "description": "帮你更好地集中注意力",
+        "icon": "ref_habit_icon_19"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "少一点手机，多一点进步",
+    "description": "如果你能合理、科学地安排自己看手机的时间，那么手机成瘾并非无药可解。不要让自己沦为手机的奴隶。让自己从手机世界中抽身出来，回归现实世界，感受现实生活的充实和美好。",
+    "image": "ref_img_journey_s9_phone",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "深度工作，远离手机",
+        "description": "保持专注，提高效率",
+        "icon": "ref_habit_icon_173"
+      },
+      {
+        "title": "关掉不必要的提醒和通知",
+        "description": "拒绝三心二意",
+        "icon": "ref_habit_icon_174"
+      },
+      {
+        "title": "删除那些会分散你注意力的软件",
+        "description": "不再让它们“偷走”你的时间",
+        "icon": "ref_habit_icon_180"
+      },
+      {
+        "title": "制定自己的作息时间表",
+        "description": "高效利用自己的时间",
+        "icon": "ref_habit_icon_73"
+      },
+      {
+        "title": "停止毫无意义的刷手机",
+        "description": "减少玩手机的时间",
+        "icon": "ref_habit_icon_6"
+      },
+      {
+        "title": "别把手机带上床",
+        "description": "杜绝熬夜玩手机",
+        "icon": "ref_habit_icon_18"
+      },
+      {
+        "title": "更多的线下交流",
+        "description": "增加面对面交流的机会",
+        "icon": "ref_habit_icon_164"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "开启“无糖”生活",
+    "description": "为什么越来越多的人开始戒糖？事实证明，无论是皮肤变好还是身体更健康，戒糖会给我们带来很多意想不到的惊喜。开启30天无糖挑战，看看你的身体会发生什么变化吧！",
+    "image": "ref_img_journey_s8_sugar",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "把甜食藏起来",
+        "description": "在戒糖的日子里远离甜食",
+        "icon": "ref_habit_icon_62"
+      },
+      {
+        "title": "准备无糖食谱",
+        "description": "试着享受一顿无糖的美味大餐",
+        "icon": "ref_habit_icon_71"
+      },
+      {
+        "title": "用健康的零食代替甜食",
+        "description": "无糖零食一样可以满足你的糖瘾",
+        "icon": "ref_habit_icon_64"
+      },
+      {
+        "title": "无糖日",
+        "description": "不吃任何含糖食物",
+        "icon": "ref_habit_icon_110"
+      },
+      {
+        "title": "戒掉糖瘾",
+        "description": "控制你对糖的欲望",
+        "icon": "ref_habit_icon_111"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "冥想：感受平静的力量",
+    "description": "冥想，可以在你的内心世界与外部世界之间架起一座私密而安全的桥梁。让冥想慢慢地渗透到你的日常生活中，去聆听自己内心深处的声音，并给自己带来治愈的效果。",
+    "image": "ref_img_journey_s5_meditation",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "冥想",
+        "description": "一段平和而幸福的旅程",
+        "icon": "ref_habit_icon_17"
+      },
+      {
+        "title": "写冥想日记",
+        "description": "详细地记录自己每一次的冥想体验",
+        "icon": "ref_habit_icon_73"
+      },
+      {
+        "title": "全身拉伸",
+        "description": "连接你的身心，彻底放松一下",
+        "icon": "ref_habit_icon_2"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "间歇性禁食帮你轻松减肥",
+    "description": "间歇性禁食是最有效的减肥方式之一。当你的糖原消耗至一定水平，你的身体会进入酮症代谢状态（即燃脂状态）。现在就开始尝试这种最自然、最安全的健康减肥方式，30天瘦身不是梦！",
+    "image": "ref_img_journey_s10_fasting",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "进食时间",
+        "description": "合理饮食，避免暴饮暴食",
+        "icon": "ref_habit_icon_52"
+      },
+      {
+        "title": "禁食时间",
+        "description": "只喝水或不含糖、不加牛奶的咖啡和茶",
+        "icon": "ref_habit_icon_50"
+      },
+      {
+        "title": "多喝水",
+        "description": "从而获得饱腹感",
+        "icon": "ref_habit_icon_57"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "和“毛孩子”一起快乐生活",
+    "description": "宠物是我们忙碌生活中最忠诚的伙伴，他们总是无条件地给予我们支持和温暖，让我们不再孤单。学习正确饲养宠物的方法，让他们健康快乐地度过一生。因为，你是他们生活的全部。",
+    "image": "ref_img_journey_s7_furry",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "牵着你的狗狗去散步",
+        "description": "对你和狗狗的健康都有好处",
+        "icon": "ref_habit_icon_74"
+      },
+      {
+        "title": "按时给你的狗狗喂食",
+        "description": "有益于它的消化系统正常运转",
+        "icon": "ref_habit_icon_178"
+      },
+      {
+        "title": "及时清理便便",
+        "description": "便便可以反映狗狗的健康状况",
+        "icon": "ref_habit_icon_70"
+      },
+      {
+        "title": "对狗狗进行正确的奖励",
+        "description": "让它在训练中更听话",
+        "icon": "ref_habit_icon_181"
+      },
+      {
+        "title": "给狗狗洗澡",
+        "description": "养宠“必修课”，狗狗皮毛和皮肤健康的基础",
+        "icon": "ref_habit_icon_179"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "提高工作效率",
+    "description": "人人都有同样的24小时，但是你“选择”做的事情会产生截然不同的影响。试着将这些习惯充分地融入到你的工作中去，按照优先级高效地安排你的工作，充分利用你的时间！",
+    "image": "ref_img_journey_s6_work",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "列一个待做事项清单",
+        "description": "确保不遗漏重要的事项",
+        "icon": "ref_habit_icon_73"
+      },
+      {
+        "title": "为你的待做事项划分优先级",
+        "description": "根据事情的重要程度有序地完成任务",
+        "icon": "ref_habit_icon_86"
+      },
+      {
+        "title": "深度工作，远离手机",
+        "description": "保持专注，提高效率",
+        "icon": "ref_habit_icon_6"
+      },
+      {
+        "title": "让眼睛休息一下",
+        "description": "减轻眼部疲劳，保护视力",
+        "icon": "ref_habit_icon_1"
+      },
+      {
+        "title": "将你的待做事项“清零”",
+        "description": "在今天结束之前把你的未读信息和待做事项“清零”",
+        "icon": "ref_habit_icon_71"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "做更自信的自己",
+    "description": "自信不仅是个人和职业生活成功的关键，也是我们身体和心理健康的基础。开启这段新的篇章，用一些简单但有效的行动找到让自己更加自信的捷径。",
+    "image": "ref_img_journey_s11_confidence",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "得体的着装",
+        "description": "凸显你的风度，彰显你的自信",
+        "icon": "ref_habit_icon_171"
+      },
+      {
+        "title": "做好准备再出门",
+        "description": "永远“有备无患”，为即将发生的事情做好准备",
+        "icon": "ref_habit_icon_71"
+      },
+      {
+        "title": "称赞你自己",
+        "description": "睡前写下你今天做得好的3件事",
+        "icon": "ref_habit_icon_80"
+      },
+      {
+        "title": "让你的背部保持挺直",
+        "description": "良好的体态塑造优雅的气质",
+        "icon": "ref_habit_icon_61"
+      },
+      {
+        "title": "放慢说话速度",
+        "description": "慢下来，但记得让自己的声音听起来清晰、沉稳和自信",
+        "icon": "ref_habit_icon_189"
+      },
+      {
+        "title": "给陌生人一个微笑",
+        "description": "善待这个世界，世界同样会善待你",
+        "icon": "ref_habit_icon_96"
+      },
+      {
+        "title": "不要拿自己和别人比较",
+        "description": "因为你要赢的，从来都是你自己",
+        "icon": "ref_habit_icon_128"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "学会在困境中缓解压力",
+    "description": "找出压力的来源，更好地了解自己。承认并直面困境是我们积极面对现实生活的一部分。不要一味否认，而是尝试用潜在的解决方案来面对它们，你会发现摆脱焦虑其实没那么难。",
+    "image": "ref_img_journey_s12_stress",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "写下你压力的来源",
+        "description": "内部和外部压力都会给你带来焦虑",
+        "icon": "ref_habit_icon_78"
+      },
+      {
+        "title": "做最坏的打算",
+        "description": "无论多么糟糕，明天的太阳依旧会升起",
+        "icon": "ref_habit_icon_16"
+      },
+      {
+        "title": "头脑风暴——解决问题的方法",
+        "description": "总有一个方法行得通",
+        "icon": "ref_habit_icon_191"
+      },
+      {
+        "title": "放下压力，什么都别想",
+        "description": "偶尔放空自己，调整好状态再出发",
+        "icon": "ref_habit_icon_39"
+      },
+      {
+        "title": "适量的咖啡因摄取",
+        "description": "一天内摄入超过400毫克的咖啡因会引发失眠和焦虑",
+        "icon": "ref_habit_icon_49"
+      },
+      {
+        "title": "让你的身体保持活力",
+        "description": "轻运动、散步、跑步或者简单的拉伸都是有效的方法",
+        "icon": "ref_habit_icon_12"
+      },
+      {
+        "title": "冥想和呼吸练习",
+        "description": "睡前试着做一些深呼吸或冥想训练",
+        "icon": "ref_habit_icon_198"
+      },
+      {
+        "title": "重新查看你的清单",
+        "description": "划掉那些不再困扰你的因素",
+        "icon": "ref_habit_icon_195"
+      }
+    ]
+  }
+]

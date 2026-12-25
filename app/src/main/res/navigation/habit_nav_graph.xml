@@ -1,1 +1,134 @@
-<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/habit_graph" app:startDestination="@id/introFragment"><fragment android:id="@+id/introFragment" android:name="com.example.base.ui.fragments.habit.onboarding.IntroFragment" android:label="IntroFragment"/><fragment android:id="@+id/wakeFragment" android:name="com.example.base.ui.fragments.habit.onboarding.WakeTimeFragment" android:label="WakeTimeFragment"/><fragment android:id="@+id/sleepFragment" android:name="com.example.base.ui.fragments.habit.onboarding.SleepTimeFragment" android:label="SleepTimeFragment"/><fragment android:id="@+id/targetFragment" android:name="com.example.base.ui.fragments.habit.onboarding.PersonalTargetFragment" android:label="PersonalTargetFragment"/><fragment android:id="@+id/firstHabitFragment" android:name="com.example.base.ui.fragments.habit.onboarding.FirstHabitFragment" android:label="FirstHabitFragment"/><fragment android:id="@+id/goalFragment" android:name="com.example.base.ui.fragments.habit.onboarding.HabitGoalFragment" android:label="HabitGoalFragment"/><fragment android:id="@+id/planReadyFragment" android:name="com.example.base.ui.fragments.habit.onboarding.PlanReadyFragment" android:label="PlanReadyFragment"/><fragment android:id="@+id/habitHomeFragment" android:name="com.example.base.ui.fragments.habit.today.HabitHomeFragment" android:label="HabitHomeFragment"/><fragment android:id="@+id/habitJourneyFragment" android:name="com.example.base.ui.fragments.habit.journey.HabitJourneyFragment" android:label="HabitJourneyFragment"/><fragment android:id="@+id/habitHistoryFragment" android:name="com.example.base.ui.fragments.habit.history.HabitHistoryFragment" android:label="HabitHistoryFragment"/><fragment android:id="@+id/habitProfileFragment" android:name="com.example.base.ui.fragments.habit.profile.HabitProfileFragment" android:label="HabitProfileFragment"/><fragment android:id="@+id/journeyDetailFragment" android:name="com.example.base.ui.fragments.habit.journey.JourneyDetailFragment" android:label="JourneyDetailFragment"/><fragment android:id="@+id/habitGeneralFragment" android:name="com.example.base.ui.fragments.habit.settings.HabitGeneralFragment" android:label="HabitGeneralFragment"/><fragment android:id="@+id/habitTimePeriodsFragment" android:name="com.example.base.ui.fragments.habit.settings.HabitTimePeriodsFragment" android:label="HabitTimePeriodsFragment"/><fragment android:id="@+id/habitNotificationFragment" android:name="com.example.base.ui.fragments.habit.settings.HabitNotificationFragment" android:label="HabitNotificationFragment"/><fragment android:id="@+id/habitLanguageFragment" android:name="com.example.base.ui.fragments.habit.settings.HabitLanguageFragment" android:label="HabitLanguageFragment"/><fragment android:id="@+id/habitBackupFragment" android:name="com.example.base.ui.fragments.habit.settings.HabitBackupFragment" android:label="HabitBackupFragment"/><fragment android:id="@+id/habitFeedbackFragment" android:name="com.example.base.ui.fragments.habit.settings.HabitFeedbackFragment" android:label="HabitFeedbackFragment"/><fragment android:id="@+id/habitPrivacyFragment" android:name="com.example.base.ui.fragments.habit.settings.HabitPrivacyFragment" android:label="HabitPrivacyFragment"/><fragment android:id="@+id/habitDetailFragment" android:name="com.example.base.ui.fragments.habit.detail.HabitDetailFragment" android:label="HabitDetailFragment"/><fragment android:id="@+id/habitCreateFragment" android:name="com.example.base.ui.fragments.habit.create.HabitCreateFragment" android:label="HabitCreateFragment"/><fragment android:id="@+id/habitPresetsFragment" android:name="com.example.base.ui.fragments.habit.create.HabitPresetsFragment" android:label="HabitPresetsFragment"/><fragment android:id="@+id/habitEditFragment" android:name="com.example.base.ui.fragments.habit.editor.HabitEditFragment" android:label="HabitEditFragment"/><fragment android:id="@+id/habitRepeatFragment" android:name="com.example.base.ui.fragments.habit.editor.HabitRepeatFragment" android:label="HabitRepeatFragment"/><fragment android:id="@+id/journeyIntroFragment" android:name="com.example.base.ui.fragments.habit.journey.JourneyIntroFragment" android:label="JourneyIntroFragment"/><fragment android:id="@+id/adNetworkFragment" android:name="com.example.base.ui.fragments.ads.AdNetworkFragment" android:label="Ad network"/></navigation>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/habit_graph"
+    app:startDestination="@id/introFragment">
+    <fragment
+        android:id="@+id/introFragment"
+        android:name="com.example.base.ui.fragments.habit.onboarding.IntroFragment"
+        android:label="IntroFragment" />
+
+    <fragment
+        android:id="@+id/wakeFragment"
+        android:name="com.example.base.ui.fragments.habit.onboarding.WakeTimeFragment"
+        android:label="WakeTimeFragment" />
+
+    <fragment
+        android:id="@+id/sleepFragment"
+        android:name="com.example.base.ui.fragments.habit.onboarding.SleepTimeFragment"
+        android:label="SleepTimeFragment" />
+
+    <fragment
+        android:id="@+id/targetFragment"
+        android:name="com.example.base.ui.fragments.habit.onboarding.PersonalTargetFragment"
+        android:label="PersonalTargetFragment" />
+
+    <fragment
+        android:id="@+id/firstHabitFragment"
+        android:name="com.example.base.ui.fragments.habit.onboarding.FirstHabitFragment"
+        android:label="FirstHabitFragment" />
+
+    <fragment
+        android:id="@+id/goalFragment"
+        android:name="com.example.base.ui.fragments.habit.onboarding.HabitGoalFragment"
+        android:label="HabitGoalFragment" />
+
+    <fragment
+        android:id="@+id/planReadyFragment"
+        android:name="com.example.base.ui.fragments.habit.onboarding.PlanReadyFragment"
+        android:label="PlanReadyFragment" />
+
+    <fragment
+        android:id="@+id/habitHomeFragment"
+        android:name="com.example.base.ui.fragments.habit.today.HabitHomeFragment"
+        android:label="HabitHomeFragment" />
+
+    <fragment
+        android:id="@+id/habitJourneyFragment"
+        android:name="com.example.base.ui.fragments.habit.journey.HabitJourneyFragment"
+        android:label="HabitJourneyFragment" />
+
+    <fragment
+        android:id="@+id/habitHistoryFragment"
+        android:name="com.example.base.ui.fragments.habit.history.HabitHistoryFragment"
+        android:label="HabitHistoryFragment" />
+
+    <fragment
+        android:id="@+id/habitProfileFragment"
+        android:name="com.example.base.ui.fragments.habit.profile.HabitProfileFragment"
+        android:label="HabitProfileFragment" />
+
+    <fragment
+        android:id="@+id/journeyDetailFragment"
+        android:name="com.example.base.ui.fragments.habit.journey.JourneyDetailFragment"
+        android:label="JourneyDetailFragment" />
+
+    <fragment
+        android:id="@+id/habitGeneralFragment"
+        android:name="com.example.base.ui.fragments.habit.settings.HabitGeneralFragment"
+        android:label="HabitGeneralFragment" />
+
+    <fragment
+        android:id="@+id/habitTimePeriodsFragment"
+        android:name="com.example.base.ui.fragments.habit.settings.HabitTimePeriodsFragment"
+        android:label="HabitTimePeriodsFragment" />
+
+    <fragment
+        android:id="@+id/habitNotificationFragment"
+        android:name="com.example.base.ui.fragments.habit.settings.HabitNotificationFragment"
+        android:label="HabitNotificationFragment" />
+
+    <fragment
+        android:id="@+id/habitLanguageFragment"
+        android:name="com.example.base.ui.fragments.habit.settings.HabitLanguageFragment"
+        android:label="HabitLanguageFragment" />
+
+    <fragment
+        android:id="@+id/habitBackupFragment"
+        android:name="com.example.base.ui.fragments.habit.settings.HabitBackupFragment"
+        android:label="HabitBackupFragment" />
+
+    <fragment
+        android:id="@+id/habitFeedbackFragment"
+        android:name="com.example.base.ui.fragments.habit.settings.HabitFeedbackFragment"
+        android:label="HabitFeedbackFragment" />
+
+    <fragment
+        android:id="@+id/habitPrivacyFragment"
+        android:name="com.example.base.ui.fragments.habit.settings.HabitPrivacyFragment"
+        android:label="HabitPrivacyFragment" />
+
+    <fragment
+        android:id="@+id/habitDetailFragment"
+        android:name="com.example.base.ui.fragments.habit.detail.HabitDetailFragment"
+        android:label="HabitDetailFragment" />
+
+    <fragment
+        android:id="@+id/habitCreateFragment"
+        android:name="com.example.base.ui.fragments.habit.create.HabitCreateFragment"
+        android:label="HabitCreateFragment" />
+
+    <fragment
+        android:id="@+id/habitPresetsFragment"
+        android:name="com.example.base.ui.fragments.habit.create.HabitPresetsFragment"
+        android:label="HabitPresetsFragment" />
+
+    <fragment
+        android:id="@+id/habitEditFragment"
+        android:name="com.example.base.ui.fragments.habit.editor.HabitEditFragment"
+        android:label="HabitEditFragment" />
+
+    <fragment
+        android:id="@+id/habitRepeatFragment"
+        android:name="com.example.base.ui.fragments.habit.editor.HabitRepeatFragment"
+        android:label="HabitRepeatFragment" />
+
+    <fragment
+        android:id="@+id/journeyIntroFragment"
+        android:name="com.example.base.ui.fragments.habit.journey.JourneyIntroFragment"
+        android:label="JourneyIntroFragment" />
+
+    <fragment
+        android:id="@+id/adNetworkFragment"
+        android:name="com.example.base.ui.fragments.ads.AdNetworkFragment"
+        android:label="Ad network" />
+</navigation>

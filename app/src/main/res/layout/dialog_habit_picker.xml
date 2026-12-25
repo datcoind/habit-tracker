@@ -1,1 +1,60 @@
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/hd_sheet" android:paddingTop="@dimen/hd_space_large" android:paddingBottom="@dimen/hd_space_medium"><TextView android:id="@+id/title" style="@style/HabitDialogTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/hd_space_medium" android:layout_marginBottom="@dimen/hd_space_medium"/><androidx.core.widget.NestedScrollView android:id="@+id/scroll" android:layout_width="match_parent" android:layout_height="wrap_content" android:fillViewport="false"><FrameLayout android:id="@+id/content" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/hd_space_medium"/></androidx.core.widget.NestedScrollView><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingHorizontal="@dimen/hd_space_medium" android:layout_marginTop="@dimen/hd_space_medium"><TextView android:id="@+id/cancel" style="@style/HabitDialogAction" android:layout_width="0dp" android:layout_height="@dimen/hd_sheet_action_height" android:layout_weight="1" android:background="@drawable/hd_secondary" android:textColor="@color/habit_text" android:text="@string/habit_cancel" android:layout_marginEnd="@dimen/hd_space_medium"/><com.google.android.material.button.MaterialButton android:id="@+id/save" style="@style/HabitButton" android:layout_width="0dp" android:layout_height="@dimen/hd_sheet_action_height" android:layout_weight="1" android:fontFamily="@font/ref_montserrat_extra_bold" android:textAllCaps="true" android:text="@string/habit_save" android:insetTop="0dp" android:insetBottom="0dp"/></LinearLayout></LinearLayout>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/hd_sheet"
+    android:orientation="vertical"
+    android:paddingTop="@dimen/hd_space_large"
+    android:paddingBottom="@dimen/hd_space_medium">
+
+    <TextView
+        android:id="@+id/title"
+        style="@style/HabitDialogTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/hd_space_medium"
+        android:layout_marginBottom="@dimen/hd_space_medium" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scroll"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fillViewport="false">
+
+        <FrameLayout
+            android:id="@+id/content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="@dimen/hd_space_medium" />
+    </androidx.core.widget.NestedScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/hd_space_medium"
+        android:orientation="horizontal"
+        android:paddingHorizontal="@dimen/hd_space_medium">
+
+        <TextView
+            android:id="@+id/cancel"
+            style="@style/HabitDialogAction"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/hd_sheet_action_height"
+            android:layout_marginEnd="@dimen/hd_space_medium"
+            android:layout_weight="1"
+            android:background="@drawable/hd_secondary"
+            android:text="@string/habit_cancel"
+            android:textColor="@color/habit_text" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/save"
+            style="@style/HabitButton"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/hd_sheet_action_height"
+            android:layout_weight="1"
+            android:fontFamily="@font/ref_montserrat_extra_bold"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:text="@string/habit_save"
+            android:textAllCaps="true" />
+    </LinearLayout>
+</LinearLayout>

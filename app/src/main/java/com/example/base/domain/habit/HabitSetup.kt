@@ -14,25 +14,42 @@ fun toggleHabitTarget(targets: List<Int>, target: Int): List<Int> {
 
 /** Creates only the chosen habit; the progress animation never writes achievements or check-ins. */
 class BuildFirstHabitUseCase {
-    operator fun invoke(profile: HabitProfile, template: Habit?, id: String, today: LocalDate): Habit? {
+    operator fun invoke(
+        profile: HabitProfile,
+        template: Habit?,
+        id: String,
+        today: LocalDate
+    ): Habit? {
         val name = profile.firstHabit.trim()
         if (name.isEmpty()) return null
         val base = template ?: Habit(id, name, created = today.toString(), icon = 39)
         val timed = profile.goal > 0
         return base.copy(
-            id = id, name = name, created = today.toString(),
-            goalType = if (timed) HabitGoal.DURATION else if(base.goalType==HabitGoal.DURATION) HabitGoal.OFF else base.goalType,
-            goal = if (timed) profile.goal else if(base.goalType==HabitGoal.DURATION) 1 else base.goal,
-            minutes = if (timed) profile.goal.coerceAtMost(240) else if(base.goalType==HabitGoal.DURATION) 0 else base.minutes,
-            completedDates = emptySet(), skippedDates = emptySet(), progress = emptyMap(),
-            lastProgress = emptyMap(), notes = emptyMap(), scheduleHistory = emptyList(), archivedAt = null
+            id = id,
+            name = name,
+            created = today.toString(),
+            goalType = if (timed) HabitGoal.DURATION else if (base.goalType == HabitGoal.DURATION) HabitGoal.OFF else base.goalType,
+            goal = if (timed) profile.goal else if (base.goalType == HabitGoal.DURATION) 1 else base.goal,
+            minutes = if (timed) profile.goal.coerceAtMost(240) else if (base.goalType == HabitGoal.DURATION) 0 else base.minutes,
+            completedDates = emptySet(),
+            skippedDates = emptySet(),
+            progress = emptyMap(),
+            lastProgress = emptyMap(),
+            notes = emptyMap(),
+            scheduleHistory = emptyList(),
+            archivedAt = null
         ).validated()
     }
 }
 
 /** A deliberate restart discards this habit's records and effective schedule history only. */
-fun Habit.restartedOn(today:LocalDate):Habit = copy(
-    created=today.toString(),completedDates=emptySet(),skippedDates=emptySet(),
-    progress=emptyMap(),lastProgress=emptyMap(),notes=emptyMap(),scheduleHistory=emptyList(),
-    endDate=endDate?.takeUnless{LocalDate.parse(it).isBefore(today)}
+fun Habit.restartedOn(today: LocalDate): Habit = copy(
+    created = today.toString(),
+    completedDates = emptySet(),
+    skippedDates = emptySet(),
+    progress = emptyMap(),
+    lastProgress = emptyMap(),
+    notes = emptyMap(),
+    scheduleHistory = emptyList(),
+    endDate = endDate?.takeUnless { LocalDate.parse(it).isBefore(today) }
 ).validated()

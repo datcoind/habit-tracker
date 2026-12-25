@@ -20,7 +20,9 @@ class AndroidHabitTimeSource(context: Context) : HabitTimeSource {
     override fun now() = system.now()
     override val changes: Flow<HabitMoment> = callbackFlow {
         val receiver = object : BroadcastReceiver() {
-            override fun onReceive(context: Context?, intent: Intent?) { trySend(now()) }
+            override fun onReceive(context: Context?, intent: Intent?) {
+                trySend(now())
+            }
         }
         val filter = IntentFilter().apply {
             addAction(Intent.ACTION_TIME_TICK)
@@ -28,7 +30,12 @@ class AndroidHabitTimeSource(context: Context) : HabitTimeSource {
             addAction(Intent.ACTION_TIME_CHANGED)
             addAction(Intent.ACTION_TIMEZONE_CHANGED)
         }
-        ContextCompat.registerReceiver(appContext, receiver, filter, ContextCompat.RECEIVER_NOT_EXPORTED)
+        ContextCompat.registerReceiver(
+            appContext,
+            receiver,
+            filter,
+            ContextCompat.RECEIVER_NOT_EXPORTED
+        )
         trySend(now())
         awaitClose { appContext.unregisterReceiver(receiver) }
     }.distinctUntilChangedBy { it.date to it.zone }

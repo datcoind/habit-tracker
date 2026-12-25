@@ -1,8 +1,40 @@
 <resources>
-<dimen name="ref_space">16dp</dimen><dimen name="ref_card_radius">12dp</dimen><dimen name="ref_row_height">60dp</dimen>
-<color name="ref_card">#313746</color><color name="ref_bottom">#42495A</color><color name="ref_muted">#A0A4B0</color><color name="ref_blue">#4180FF</color><color name="ref_red">#CC4245</color><color name="ref_yellow">#FFBA22</color><color name="ref_divider">#596174</color>
-<style name="RefHeading"><item name="android:fontFamily">@font/ref_montserrat_extra_bold</item><item name="android:textColor">@color/habit_text</item><item name="android:textSize">@dimen/ref_sp_23</item></style>
-<style name="RefSection" parent="RefHeading"><item name="android:textSize">@dimen/ref_sp_17</item><item name="android:textAllCaps">true</item></style>
-<style name="RefBody"><item name="android:fontFamily">@font/ref_montserrat_medium</item><item name="android:textColor">@color/habit_text</item><item name="android:textSize">@dimen/ref_sp_14</item></style>
-<style name="RefTab"><item name="android:fontFamily">@font/ref_montserrat_extra_bold</item><item name="android:textSize">@dimen/ref_sp_10</item></style>
-<style name="RefHistoryTab"><item name="android:fontFamily">@font/ref_montserrat_extra_bold</item><item name="android:textSize">@dimen/ref_sp_15</item><item name="android:textAllCaps">false</item></style></resources>
+    <dimen name="ref_space">16dp</dimen>
+    <dimen name="ref_card_radius">12dp</dimen>
+    <dimen name="ref_row_height">60dp</dimen>
+    <color name="ref_card">#313746</color>
+    <color name="ref_bottom">#42495A</color>
+    <color name="ref_muted">#A0A4B0</color>
+    <color name="ref_blue">#4180FF</color>
+    <color name="ref_red">#CC4245</color>
+    <color name="ref_yellow">#FFBA22</color>
+    <color name="ref_divider">#596174</color>
+
+    <style name="RefHeading">
+        <item name="android:fontFamily">@font/ref_montserrat_extra_bold</item>
+        <item name="android:textColor">@color/habit_text</item>
+        <item name="android:textSize">@dimen/ref_sp_23</item>
+    </style>
+
+    <style name="RefSection" parent="RefHeading">
+        <item name="android:textSize">@dimen/ref_sp_17</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="RefBody">
+        <item name="android:fontFamily">@font/ref_montserrat_medium</item>
+        <item name="android:textColor">@color/habit_text</item>
+        <item name="android:textSize">@dimen/ref_sp_14</item>
+    </style>
+
+    <style name="RefTab">
+        <item name="android:fontFamily">@font/ref_montserrat_extra_bold</item>
+        <item name="android:textSize">@dimen/ref_sp_10</item>
+    </style>
+
+    <style name="RefHistoryTab">
+        <item name="android:fontFamily">@font/ref_montserrat_extra_bold</item>
+        <item name="android:textSize">@dimen/ref_sp_15</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+</resources>

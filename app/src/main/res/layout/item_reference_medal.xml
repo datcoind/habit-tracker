@@ -1,1 +1,30 @@
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="@dimen/ref_dp_15" android:layout_marginHorizontal="@dimen/ref_dp_15" android:layout_marginBottom="@dimen/ref_dp_15" android:background="@drawable/ref_bg_card"><TextView android:id="@+id/title" style="@style/RefHeading" android:layout_width="match_parent" android:layout_height="wrap_content"/><TextView android:id="@+id/progress" style="@style/RefBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ref_dp_10"/><GridLayout android:id="@+id/grid" android:columnCount="3" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ref_dp_12"/></LinearLayout>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/ref_dp_15"
+    android:layout_marginBottom="@dimen/ref_dp_15"
+    android:background="@drawable/ref_bg_card"
+    android:orientation="vertical"
+    android:padding="@dimen/ref_dp_15">
+
+    <TextView
+        android:id="@+id/title"
+        style="@style/RefHeading"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:id="@+id/progress"
+        style="@style/RefBody"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/ref_dp_10" />
+
+    <GridLayout
+        android:id="@+id/grid"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/ref_dp_12"
+        android:columnCount="3" />
+</LinearLayout>

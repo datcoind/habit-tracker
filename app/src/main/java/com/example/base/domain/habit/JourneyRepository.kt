@@ -5,11 +5,28 @@ import java.time.LocalDate
 import java.time.temporal.ChronoUnit
 
 data class JourneyTask(val title: String, val description: String, val icon: String)
-data class Journey(val id: Int, val title: String, val description: String, val image: String, val tasks: List<JourneyTask>, val days: Int = 30, val keyResults:List<String> = emptyList(), val expectations:List<String> = emptyList())
-data class JourneyProgress(val journeyId: Int, val started: String, val completed: Set<String> = emptySet()) {
-    fun currentDay(today: LocalDate): Int = (ChronoUnit.DAYS.between(LocalDate.parse(started), today).toInt() + 1).coerceIn(1, 30)
+data class Journey(
+    val id: Int,
+    val title: String,
+    val description: String,
+    val image: String,
+    val tasks: List<JourneyTask>,
+    val days: Int = 30,
+    val keyResults: List<String> = emptyList(),
+    val expectations: List<String> = emptyList()
+)
+
+data class JourneyProgress(
+    val journeyId: Int,
+    val started: String,
+    val completed: Set<String> = emptySet()
+) {
+    fun currentDay(today: LocalDate): Int =
+        (ChronoUnit.DAYS.between(LocalDate.parse(started), today).toInt() + 1).coerceIn(1, 30)
+
     fun isDone(day: Int, task: Int) = "$day:$task" in completed
 }
+
 interface JourneyRepository {
     val progress: StateFlow<List<JourneyProgress>>
     suspend fun catalog(): List<Journey>

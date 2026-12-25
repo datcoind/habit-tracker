@@ -1,1 +1,28 @@
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/habit_home_background" android:orientation="vertical"><TextView android:id="@+id/title" style="@style/HabitTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="24dp"/><androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"><LinearLayout android:id="@+id/content" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="24dp" android:orientation="vertical"/></androidx.core.widget.NestedScrollView><include layout="@layout/habit_bottom_navigation"/></LinearLayout>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/habit_home_background"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/title"
+        style="@style/HabitTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:id="@+id/content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp" />
+    </androidx.core.widget.NestedScrollView>
+
+    <include layout="@layout/habit_bottom_navigation" />
+</LinearLayout>

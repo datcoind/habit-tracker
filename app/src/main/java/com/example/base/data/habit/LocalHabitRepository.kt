@@ -22,13 +22,13 @@ class LocalHabitRepository(context: Context, storageName: String = "habit_local_
     override val habits = _habits.asStateFlow()
     private fun readProfile(): HabitProfile = runCatching {
         val p = JSONObject(prefs.getString("profile", "{}")!!)
-        HabitProfile(p.optInt("wake",420),p.optInt("sleep",1380),p.optInt("target",0),p.optString("firstHabit",""),p.optInt("goal",10),p.optBoolean("finished",false))
+        HabitProfile(p.optInt("wake",420),p.optInt("sleep",1380),p.optInt("target",0),p.optString("firstHabit",""),p.optInt("goal",10),p.optBoolean("finished",false),p.optJSONArray("targets")?.let{a->List(a.length()){a.optInt(it,-1)}}?:listOf(p.optInt("target",0)),p.optInt("firstHabitPresetId",-1).takeIf{it>0})
     }.getOrDefault(HabitProfile())
     private fun readHabits(): List<Habit> = runCatching {
         val a = JSONArray(prefs.getString("habits","[]"))
         List(a.length()) { i -> HabitJson.read(a.getJSONObject(i)) }
     }.getOrDefault(emptyList())
-    private fun profileJson(p: HabitProfile) = JSONObject().put("wake",p.wake).put("sleep",p.sleep).put("target",p.target).put("firstHabit",p.firstHabit).put("goal",p.goal).put("finished",p.finished).toString()
+    private fun profileJson(p: HabitProfile) = JSONObject().put("wake",p.wake).put("sleep",p.sleep).put("target",p.selectedTargets.first()).put("targets",JSONArray(p.selectedTargets)).put("firstHabit",p.firstHabit).put("firstHabitPresetId",p.firstHabitPresetId?:JSONObject.NULL).put("goal",p.goal).put("finished",p.finished).toString()
     private fun habitsJson(habits: List<Habit>) = JSONArray().apply { habits.forEach { put(HabitJson.write(it)) } }.toString()
     private fun persist(list: List<Habit>) { check(prefs.edit().putString("habits",habitsJson(list)).commit()); _habits.value=list; schedule() }
     override suspend fun saveHabit(habit: Habit) = withContext(Dispatchers.IO) { lock.withLock {
@@ -71,6 +71,7 @@ class LocalHabitRepository(context: Context, storageName: String = "habit_local_
         require(name.isNotBlank()); val habit=newHabit(name,minutes); ensureUnique(habit); val list=_habits.value+habit
         persist(list)
     } }
+    override suspend fun resetHabit(id:String)=withContext(Dispatchers.IO){lock.withLock{val today=time.now().date;persist(_habits.value.map{if(it.id==id)it.restartedOn(today)else it})}}
     override suspend fun deleteHabit(id:String)=withContext(Dispatchers.IO){lock.withLock{persist(_habits.value.filterNot{it.id==id})}}
     override suspend fun setArchived(id: String, archived: Boolean) = withContext(Dispatchers.IO) { lock.withLock {
         if(!archived)_habits.value.find{it.id==id}?.let(::ensureUnique)

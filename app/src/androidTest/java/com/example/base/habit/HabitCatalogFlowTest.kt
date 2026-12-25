@@ -1,6 +1,7 @@
 package com.example.base.ui.fragments.habit
 
 import androidx.core.os.bundleOf
+import androidx.lifecycle.SavedStateHandle
 import androidx.navigation.fragment.NavHostFragment
 import androidx.recyclerview.widget.RecyclerView
 import androidx.test.core.app.ActivityScenario
@@ -13,10 +14,13 @@ import androidx.viewpager2.widget.ViewPager2
 import com.example.base.R
 import com.example.base.domain.habit.*
 import com.example.base.ui.activities.MainActivity
+import com.example.base.ui.fragments.habit.appearance.HabitArtwork
+import com.example.base.ui.fragments.habit.appearance.HabitIconGroups
+import com.example.base.ui.fragments.habit.catalog.HabitPresetCatalog
+import com.example.base.ui.fragments.habit.editor.HabitEditorViewModel
+import java.time.LocalDate
 import org.junit.Assert.*
 import org.junit.Test
-import java.time.LocalDate
-import androidx.lifecycle.SavedStateHandle
 
 /** These checks only open drafts. They never save a habit or clear user preferences. */
 class HabitCatalogFlowTest {

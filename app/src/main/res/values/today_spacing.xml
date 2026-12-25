@@ -1,0 +1,6 @@
+<resources>
+    <!-- Same reference scaling as reference_dimensions.xml: 30dp and 6dp in the APK. -->
+    <dimen name="ri_today_icon_size">27.2dp</dimen>
+    <dimen name="ri_today_status_gap">5.44dp</dimen>
+    <dimen name="ri_today_period_overlap">-10.879974dp</dimen>
+</resources>

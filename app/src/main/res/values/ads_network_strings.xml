@@ -1,0 +1,18 @@
+<resources>
+    <string name="ads_back">Back</string>
+    <string name="ads_network_title">Ad network</string>
+    <string name="ads_enable">Enable network ads</string>
+    <string name="ads_network_help">Choose a network, then load a configured ad. Google demo units are used only in debug builds. Other networks need their own SDK key, placements and CMP configuration.</string>
+    <string name="ads_load">Load configured ad</string>
+    <string name="ads_privacy">Privacy choices</string>
+    <string name="ads_ready">Selected network: %1$s</string>
+    <string name="ads_loading">Checking consent and loading…</string>
+    <string name="ads_disabled">Enable network ads before loading.</string>
+    <string name="ads_no_consent">Consent does not allow this request.</string>
+    <string name="ads_busy">Wait until the current ad closes before switching.</string>
+    <string name="ads_failed">Ad unavailable: %1$s</string>
+    <string name="ads_loaded">Ad loaded.</string>
+    <string name="ads_closed">Ad closed.</string>
+    <string name="ads_reward">Reward received: %1$d %2$s</string>
+    <string name="ads_meta_bidding">Meta requires a valid auction result. Configure the bidding integration before loading.</string>
+</resources>

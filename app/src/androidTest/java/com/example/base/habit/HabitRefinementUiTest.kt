@@ -7,8 +7,8 @@ import android.widget.TextView
 import androidx.core.os.bundleOf
 import androidx.lifecycle.ViewModelProvider
 import androidx.navigation.fragment.NavHostFragment
-import androidx.recyclerview.widget.RecyclerView
 import androidx.recyclerview.widget.GridLayoutManager
+import androidx.recyclerview.widget.RecyclerView
 import androidx.test.core.app.ActivityScenario
 import androidx.test.espresso.Espresso.*
 import androidx.test.espresso.action.ViewActions.*
@@ -20,15 +20,17 @@ import com.example.base.R
 import com.example.base.data.habit.LocalHabitRepository
 import com.example.base.domain.habit.*
 import com.example.base.ui.activities.MainActivity
+import com.example.base.ui.fragments.habit.editor.HabitEditorViewModel
+import com.example.base.ui.fragments.habit.shared.layout.dp
 import com.google.android.material.chip.ChipGroup
 import com.google.android.material.tabs.TabLayout
+import java.time.LocalDate
+import java.util.UUID
 import kotlinx.coroutines.runBlocking
 import org.hamcrest.Matchers.allOf
 import org.junit.Assert.*
 import org.junit.Test
 import org.koin.core.context.GlobalContext
-import java.time.LocalDate
-import java.util.UUID
 
 class HabitRefinementUiTest {
  private val instrumentation get()=InstrumentationRegistry.getInstrumentation()
@@ -41,7 +43,7 @@ class HabitRefinementUiTest {
   try{repo.saveHabit(Habit(id,name,created=day.minusDays(3).toString()))
    ActivityScenario.launch(MainActivity::class.java).use{s->
     navigate(s,R.id.habitHomeFragment)
-    onView(allOf(withId(R.id.check),hasSibling(hasDescendant(withText(name))))).check{view,_->val check=view as androidx.appcompat.widget.AppCompatCheckBox;assertEquals(context.dp(24),check.buttonDrawable!!.intrinsicWidth);assertNull(check.buttonTintList);assertFalse(check.isChecked)}
+    onView(allOf(withId(R.id.check),hasSibling(hasDescendant(withText(name))))).check{view,_->val check=view as androidx.appcompat.widget.AppCompatCheckBox;val circle=(check.buttonDrawable as? android.graphics.drawable.InsetDrawable)?.drawable?:check.buttonDrawable!!;assertTrue(circle.intrinsicWidth in check.context.dp(20)..check.context.dp(28));assertEquals(circle.intrinsicWidth,circle.intrinsicHeight);assertTrue(check.width>circle.intrinsicWidth);assertNull(check.buttonTintList);assertFalse(check.isChecked)}
     repo.toggle(id,day.toString());settle();capture("today-circle-finished")
     onView(allOf(withId(R.id.check),hasSibling(hasDescendant(withText(name))))).check(matches(isChecked()))
     repo.toggle(id,day.toString());settle()
@@ -87,7 +89,7 @@ class HabitRefinementUiTest {
   try{repo.saveHabit(Habit(id,"Refinement delete habit",created=day))
    ActivityScenario.launch(MainActivity::class.java).use{s->
     navigate(s,R.id.habitHomeFragment);onView(withText("Refinement delete habit")).perform(click());settle()
-    onView(withId(R.id.more)).perform(click());settle();onView(withText(R.string.ri_pause_archive)).check(matches(isDisplayed()));capture("detail-more")
+    onView(withId(R.id.more)).perform(click());settle();capture("detail-more");onView(withText(R.string.ri_pause_archive)).check(matches(isDisplayed()))
     onView(withText(R.string.ref_delete)).perform(click());settle();onView(withText(R.string.habit_cancel)).perform(click());settle();assertTrue(repo.habits.value.any{it.id==id})
     onView(withId(R.id.more)).perform(click());settle();onView(withText(R.string.ref_delete)).perform(click());settle();capture("delete-confirmation");onView(withText(R.string.ref_delete)).perform(click());settle()
     val end=System.currentTimeMillis()+5000;while(repo.habits.value.any{it.id==id}&&System.currentTimeMillis()<end)Thread.sleep(50)

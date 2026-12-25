@@ -1,15 +1,17 @@
 package com.example.base.di
+
 import com.example.base.data.habit.LocalHabitRepository
 import com.example.base.domain.habit.HabitRepository
-import com.example.base.ui.fragments.habit.HabitTutorialViewModel
-import com.example.base.ui.fragments.habit.HabitEditorViewModel
-import com.example.base.ui.fragments.habit.HabitViewModel
-import com.example.base.ui.fragments.habit.HabitSettingsViewModel
-import com.example.base.ui.fragments.habit.JourneyViewModel
+import com.example.base.ui.fragments.habit.editor.HabitEditorViewModel
+import com.example.base.ui.fragments.habit.journey.JourneyViewModel
+import com.example.base.ui.fragments.habit.settings.HabitSettingsViewModel
+import com.example.base.ui.fragments.habit.shared.state.HabitViewModel
+import com.example.base.ui.fragments.habit.tutorial.HabitTutorialViewModel
 import org.koin.android.ext.koin.androidContext
-import org.koin.core.module.dsl.viewModelOf
 import org.koin.core.module.dsl.viewModel
+import org.koin.core.module.dsl.viewModelOf
 import org.koin.dsl.module
+
 val habitModule = module {
     single<com.example.base.domain.habit.HabitTutorialRepository>{com.example.base.data.habit.LocalHabitTutorialRepository(androidContext())}
     viewModelOf(::HabitTutorialViewModel)
@@ -19,7 +21,7 @@ val habitModule = module {
     single<HabitRepository> { get<LocalHabitRepository>() }
     viewModel {
         val settings=get<com.example.base.domain.habit.HabitSettingsRepository>()
-        HabitViewModel(get(),get(),get(),{settings.settings.value.firstDay})
+        HabitViewModel(get(),get(),get(),get(),{settings.settings.value.firstDay})
     }
     viewModelOf(::HabitEditorViewModel)
     single { com.example.base.data.habit.LocalJourneyRepository(androidContext()) }
@@ -32,5 +34,6 @@ val habitModule = module {
     viewModelOf(::HabitSettingsViewModel)
     factory { com.example.base.domain.habit.RecommendJourneysUseCase() }
     factory { com.example.base.domain.habit.CalculateHistoryUseCase() }
+    factory { com.example.base.domain.habit.BuildFirstHabitUseCase() }
     viewModelOf(::JourneyViewModel)
 }

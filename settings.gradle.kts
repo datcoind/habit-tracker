@@ -33,3 +33,15 @@ dependencyResolutionManagement {
 rootProject.name = "Habit Tracker"
 include(":app")
 include(":ads")
+
+include(":ads-nextgen")
+
+// Direct network adapters and the SDK-neutral switch API.
+include(":ads-network-core")
+include(":ads-applovin")
+include(":ads-inmobi")
+include(":ads-ironsource")
+include(":ads-liftoff")
+include(":ads-meta")
+include(":ads-unity")
+include(":ads-switch")

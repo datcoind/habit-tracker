@@ -23,10 +23,16 @@ android {
         versionCode = 100
         versionName = "1.0.0"
 
-        testApplicationId = "com.example.base"
+        testApplicationId = "com.example.base.test"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
         base.archivesName = "habit-tracker_v${versionName}"
+    }
+
+    flavorDimensions += "adsEngine"
+    productFlavors {
+        create("legacy") { dimension = "adsEngine" }
+        create("nextgen") { dimension = "adsEngine"; isDefault = true }
     }
 
     buildTypes {
@@ -163,13 +169,13 @@ dependencies {
     implementation(libs.firebase.messaging.ktx)
 
     // mediation
-    implementation(libs.play.services.ads)
-    implementation(libs.facebook.core)
-    implementation(libs.google.ads.mediation.facebook)
-    implementation(libs.google.ads.mediation.applovin)
-    implementation(libs.google.ads.mediation.pangle)
-    implementation(libs.google.ads.mediation.unity)
-    implementation(libs.google.ads.mediation.inmobi)
+    "legacyImplementation"(libs.play.services.ads)
+    "legacyImplementation"(libs.facebook.core)
+    "legacyImplementation"(libs.google.ads.mediation.facebook)
+    "legacyImplementation"(libs.google.ads.mediation.applovin)
+    "legacyImplementation"(libs.google.ads.mediation.pangle)
+    "legacyImplementation"(libs.google.ads.mediation.unity)
+    "legacyImplementation"(libs.google.ads.mediation.inmobi)
 
     // shimmer
     implementation(libs.shimmer)
@@ -184,5 +190,9 @@ dependencies {
     coreLibraryDesugaring(libs.desugar.jdk.libs)
 
     // module
-    implementation(project(":ads"))
+    "legacyImplementation"(project(":ads"))
+    // SDK-neutral API + AdMob, MAX, InMobi, LevelPlay, Liftoff, Meta and Unity providers.
+    "nextgenImplementation"(project(":ads-switch"))
+    implementation(project(":ads-network-core"))
+    implementation(libs.google.ump)
 }

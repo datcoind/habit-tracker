@@ -2,6 +2,7 @@ package com.ads.sdk.core.impl
 
 import com.ads.sdk.core.api.model.ContentAd
 import com.ads.sdk.core.callback.SplashAdCallback
+import com.ads.sdk.core.callback.SplashAppOpenContentCallback
 import com.google.android.gms.ads.AdError
 import com.google.android.gms.ads.LoadAdError
 import org.junit.Assert.assertEquals

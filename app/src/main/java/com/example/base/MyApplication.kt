@@ -32,7 +32,7 @@ class MyApplication : Application() {
         startKoin {
             androidLogger()
             androidContext(this@MyApplication)
-            modules(appModule, networkModule, vmModule, com.example.base.di.habitModule)
+            modules(appModule, networkModule, vmModule, com.example.base.di.habitModule, com.example.base.di.adsNetworkModule)
         }
 
         com.example.base.data.habit.ReminderScheduler.reschedule(this)

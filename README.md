@@ -8,6 +8,8 @@ This repository is intended to evolve toward MVVM with Clean Architecture while 
 
 - App module: `app`
 - Ads SDK module: `ads` (`com.ads.sdk`)
+- Next-Gen stack: `ads-nextgen`, `ads-network-core`, six Kotlin vendor providers and `ads-switch`.
+- App variants: `nextgenDebug` uses the new stack; `legacyDebug` keeps the original `ads` module. See [running and switching networks](ads-switch/USAGE.md).
 - Main package: `com.example.base`
 - Base UI classes: `app/src/main/java/com/example/base/ui/base/ui`
 - Flow/lifecycle helpers: `app/src/main/java/com/example/base/ui/base/extension/Flows.kt`
@@ -92,3 +94,5 @@ Use targeted Gradle tasks when the change is small. For documentation-only chang
 - Figma Inspecting: https://help.figma.com/hc/en-us/articles/22012921621015-Guide-
 - Firebase Analytics events: https://firebase.google.com/docs/analytics/android/events
 - Firebase Crashlytics: https://firebase.google.com/docs/crashlytics/android/get-started
+
+Habit UI package map: [HABIT_PACKAGES.md](docs/HABIT_PACKAGES.md).

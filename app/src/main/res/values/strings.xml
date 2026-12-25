@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name" translatable="false">Base Code</string>
+    <string name="app_name" translatable="false">Habit Tracker</string>
 
     <string name="text_language">Language</string>
     <string name="text_rate_us">Rate Us</string>

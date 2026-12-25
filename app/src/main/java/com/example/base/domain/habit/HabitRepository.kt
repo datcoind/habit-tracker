@@ -53,13 +53,16 @@ fun Habit.validated(): Habit {
     }
     return this
 }
-data class HabitProfile(val wake: Int = 420, val sleep: Int = 1380, val target: Int = 0, val firstHabit: String = "", val goal: Int = 10, val finished: Boolean = false)
+data class HabitProfile(val wake: Int = 420, val sleep: Int = 1380, val target: Int = 0, val firstHabit: String = "", val goal: Int = 10, val finished: Boolean = false, val targets: List<Int> = listOf(target), val firstHabitPresetId: Int? = null) {
+    val selectedTargets: List<Int> get() = normalizeHabitTargets(targets, target).let { if(it.first()==target) it else listOf(target.coerceIn(0,5)) }
+}
 interface HabitRepository {
     val habits: StateFlow<List<Habit>>
     val profile: StateFlow<HabitProfile>
     suspend fun updateProfile(profile: HabitProfile)
     suspend fun finishSetup(name: String, minutes: Int)
     suspend fun addHabit(name: String, minutes: Int)
+    suspend fun resetHabit(id:String)
     suspend fun deleteHabit(id:String)
     suspend fun setArchived(id: String, archived: Boolean)
     suspend fun toggle(id: String, date: String)

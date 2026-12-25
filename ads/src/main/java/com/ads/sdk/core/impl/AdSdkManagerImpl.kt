@@ -14,6 +14,7 @@ import com.ads.sdk.core.callback.InterstitialCallback
 import com.ads.sdk.core.callback.NativeCallback
 import com.ads.sdk.core.callback.RewardCallBack
 import com.ads.sdk.core.callback.SplashAdCallback
+import com.ads.sdk.core.callback.SplashAppOpenContentCallback
 import com.ads.sdk.tracking.TrackingUtils
 import com.facebook.shimmer.ShimmerFrameLayout
 import com.google.android.gms.ads.AdError

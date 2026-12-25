@@ -12,13 +12,15 @@ import com.example.base.R
 import com.example.base.data.habit.LocalHabitRepository
 import com.example.base.domain.habit.*
 import com.example.base.ui.activities.MainActivity
+import com.example.base.ui.fragments.habit.catalog.HabitPresetCatalog
+import com.example.base.ui.fragments.habit.editor.HabitEditorViewModel
+import java.time.LocalDate
+import java.util.UUID
 import kotlinx.coroutines.runBlocking
 import org.json.JSONArray
 import org.junit.Assert.*
 import org.junit.Test
 import org.koin.core.context.GlobalContext
-import java.time.LocalDate
-import java.util.UUID
 
 class HabitDuplicateUiTest {
     @Test fun catalogueMarksSelectedDayAndOpensExistingWithoutCreatingAnother():Unit=runBlocking {

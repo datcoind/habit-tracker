@@ -1,7 +1,7 @@
 package com.example.base.habit
 
-import android.os.Bundle
 import android.graphics.Bitmap
+import android.os.Bundle
 import androidx.lifecycle.ViewModelProvider
 import androidx.navigation.fragment.NavHostFragment
 import androidx.test.core.app.ActivityScenario
@@ -14,15 +14,15 @@ import com.example.base.R
 import com.example.base.data.habit.LocalHabitRepository
 import com.example.base.domain.habit.*
 import com.example.base.ui.activities.MainActivity
-import com.example.base.ui.fragments.habit.HabitTutorialViewModel
+import com.example.base.ui.fragments.habit.tutorial.HabitTutorialViewModel
+import java.time.LocalDate
+import java.util.UUID
 import kotlinx.coroutines.runBlocking
 import org.hamcrest.Matchers.allOf
 import org.json.JSONArray
 import org.junit.Assert.*
 import org.junit.Test
 import org.koin.core.context.GlobalContext
-import java.time.LocalDate
-import java.util.UUID
 
 class HabitFlowParityUiTest {
  private val instrumentation get()=InstrumentationRegistry.getInstrumentation()
@@ -58,10 +58,9 @@ class HabitFlowParityUiTest {
     awaitText(R.string.habit_sleep_title);capture("intro-sleep");onView(withId(R.id.next)).perform(click())
     awaitText(R.string.habit_target_title);capture("intro-target");onView(withId(R.id.next)).perform(click())
     awaitText(R.string.habit_habit_title);capture("intro-first-habit")
-    onView(withId(R.id.custom)).perform(scrollTo(),replaceText(name));onView(withId(R.id.next)).perform(click())
-    awaitText(R.string.habit_goal_title);onView(withId(R.id.next)).perform(click())
+    onView(withId(R.id.custom)).perform(replaceText(name));onView(withId(R.id.next)).perform(click())
     awaitText(R.string.habit_result_3);capture("intro-result");onView(withId(R.id.next)).perform(click())
-    awaitText(R.string.flow_tutorial_habit);created=repo.habits.value.firstOrNull{it.name==name}?.id;capture("tutorial-habit")
+    awaitText(R.string.flow_tutorial_habit);created=repo.habits.value.firstOrNull{it.name==name}?.id;assertNotNull(created);val saved=repo.habits.value.first{it.id==created};assertEquals(39,saved.icon);assertEquals(HabitGoal.OFF,saved.goalType);assertTrue(saved.completedDates.isEmpty());capture("tutorial-habit")
     onView(withText(R.string.flow_tutorial_habit)).perform(click());awaitText(R.string.flow_tutorial_check);capture("tutorial-check")
     s.recreate();awaitText(R.string.flow_tutorial_check)
     onView(withText(R.string.flow_tutorial_check)).perform(click());awaitText(R.string.flow_tutorial_more);capture("tutorial-more")

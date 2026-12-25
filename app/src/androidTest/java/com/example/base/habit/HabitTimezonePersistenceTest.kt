@@ -3,15 +3,15 @@ package com.example.base.habit
 import androidx.test.platform.app.InstrumentationRegistry
 import com.example.base.data.habit.LocalHabitRepository
 import com.example.base.domain.habit.*
-import com.example.base.ui.fragments.habit.HabitViewModel
-import kotlinx.coroutines.flow.flow
-import kotlinx.coroutines.runBlocking
-import org.junit.Assert.*
-import org.junit.Test
+import com.example.base.ui.fragments.habit.shared.state.HabitViewModel
 import java.time.Instant
 import java.time.LocalDate
 import java.time.ZoneId
 import java.util.UUID
+import kotlinx.coroutines.flow.flow
+import kotlinx.coroutines.runBlocking
+import org.junit.Assert.*
+import org.junit.Test
 
 class HabitTimezonePersistenceTest {
     private class TravelTime(var zone:ZoneId):HabitTimeSource {

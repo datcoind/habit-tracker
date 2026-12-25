@@ -4,9 +4,9 @@
   <View android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/ref_gradient_cover"/>
   <ImageButton android:id="@+id/back" style="@style/FlowToolbarIcon" android:layout_gravity="top|start" android:src="@drawable/ref_ic_icon_general_back" android:contentDescription="@string/habit_back"/>
   <ImageButton android:id="@+id/more" style="@style/FlowToolbarIcon" android:layout_gravity="top|end" android:src="@drawable/ref_ic_icon_general_more_a" android:contentDescription="@string/flow_details"/>
-  <TextView android:id="@+id/coverTitle" style="@style/RefHeading" android:textAllCaps="true" android:textSize="24sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="center_vertical" android:layout_marginHorizontal="16dp"/>
+  <TextView android:id="@+id/coverTitle" style="@style/RefHeading" android:textAllCaps="true" android:textSize="24sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="center_vertical" android:layout_marginHorizontal="@dimen/hs_screen_inset"/>
   <com.google.android.material.button.MaterialButton android:id="@+id/details" style="?attr/borderlessButtonStyle" android:layout_width="wrap_content" android:layout_height="48dp" android:layout_gravity="bottom|end" android:text="@string/flow_details" android:textColor="@color/habit_text"/>
  </FrameLayout>
- <TextView android:id="@+id/progress" style="@style/RefSection" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="16dp"/>
+ <TextView android:id="@+id/progress" style="@style/RefSection" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="@dimen/hs_screen_inset"/>
  <androidx.recyclerview.widget.RecyclerView android:id="@+id/tasks" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:clipToPadding="false" android:paddingBottom="24dp" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"/>
 </LinearLayout>

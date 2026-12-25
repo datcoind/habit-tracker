@@ -1,4 +1,13 @@
 [versions]
+directMaxAds = "13.6.2"
+directInmobiAds = "11.2.0"
+directLevelplayAds = "9.4.2"
+directLiftoffAds = "7.4.3"
+directMetaAds = "6.18.0"
+directUnityAds = "4.17.0"
+robolectric = "4.16.1"
+gmaNextGen = "1.7.0"
+googleUmp = "4.0.0"
 ksp = "2.3.4"
 agp = "9.2.1"
 kotlin = "2.4.10"
@@ -64,6 +73,15 @@ gson = "2.14.0"
 desugar_jdk_libs = "2.1.5"
 
 [libraries]
+ads-direct-max = { module = "com.applovin:applovin-sdk", version.ref = "directMaxAds" }
+ads-direct-inmobi = { module = "com.inmobi.monetization:inmobi-ads-kotlin", version.ref = "directInmobiAds" }
+ads-direct-levelplay = { module = "com.unity3d.ads-mediation:mediation-sdk", version.ref = "directLevelplayAds" }
+ads-direct-liftoff = { module = "com.vungle:vungle-ads", version.ref = "directLiftoffAds" }
+ads-direct-meta = { module = "com.facebook.android:audience-network-sdk", version.ref = "directMetaAds" }
+ads-direct-unity = { module = "com.unity3d.ads:unity-ads", version.ref = "directUnityAds" }
+robolectric = { module = "org.robolectric:robolectric", version.ref = "robolectric" }
+gma-nextgen = { module = "com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk", version.ref = "gmaNextGen" }
+google-ump = { module = "com.google.android.ump:user-messaging-platform", version.ref = "googleUmp" }
 
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
 junit = { group = "junit", name = "junit", version.ref = "junit" }

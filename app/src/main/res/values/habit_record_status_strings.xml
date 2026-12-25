@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ht_missed">Missed</string>
+    <string name="ht_finished">Finished</string>
+    <string name="ht_skipped">Skipped</string>
+    <string name="ht_extra_optional">Do it more if you wish!</string>
+    <string name="ht_period_remaining">Seize the rest of this week!</string>
+    <string name="ht_encouragement">You can do it!</string>
+    <string name="ht_today">Today</string>
+    <string name="ht_status_progress" tools:ignore="MissingTranslation">%1$s %2$s</string>
+    <string name="ht_duration_progress" tools:ignore="MissingTranslation">%1$s / %2$s</string>
+    <string name="ht_month_remaining" tools:ignore="MissingTranslation">Seize the rest of this month!</string>
+    <string name="ht_year_remaining" tools:ignore="MissingTranslation">Seize the rest of this year!</string>
+</resources>

@@ -1,0 +1,1022 @@
+[
+  {
+    "id": 10006,
+    "name": "Block screen time",
+    "description": "Lock screen and glue attention",
+    "iconBounds": "[77,673][179,775]",
+    "capture": "category-01-page-0",
+    "icon": 6,
+    "iconMatchError": 0.0225,
+    "iconMatchMargin": 0.2389
+  },
+  {
+    "id": 10009,
+    "name": "Limit caffeine intake",
+    "description": "Replace with other healthy choices",
+    "iconBounds": "[77,919][179,1021]",
+    "capture": "category-01-page-0",
+    "icon": 49,
+    "iconMatchError": 0.0209,
+    "iconMatchMargin": 0.2369
+  },
+  {
+    "id": 10010,
+    "name": "Intermittent fasting",
+    "description": "Your stomach needs a little rest",
+    "iconBounds": "[77,1165][179,1267]",
+    "capture": "category-01-page-0",
+    "icon": 15,
+    "iconMatchError": 0.0209,
+    "iconMatchMargin": 0.2101
+  },
+  {
+    "id": 10026,
+    "name": "Practice meditation",
+    "description": "Connect with your inner peace",
+    "iconBounds": "[77,1411][179,1513]",
+    "capture": "category-01-page-0",
+    "icon": 17,
+    "iconMatchError": 0.0237,
+    "iconMatchMargin": 0.1421
+  },
+  {
+    "id": 10029,
+    "name": "Laugh more",
+    "description": "Find a moment that can make you laugh loudly",
+    "iconBounds": "[77,1681][179,1783]",
+    "capture": "category-01-page-0",
+    "icon": 96,
+    "iconMatchError": 0.0129,
+    "iconMatchMargin": 0.2126
+  },
+  {
+    "id": 10032,
+    "name": "\"You're the best\"",
+    "description": "Say it to yourself when waking up",
+    "iconBounds": "[77,1950][179,2052]",
+    "capture": "category-01-page-0",
+    "icon": 39,
+    "iconMatchError": 0.013,
+    "iconMatchMargin": 0.1155
+  },
+  {
+    "id": 10039,
+    "name": "Practice a hobby",
+    "description": "Fill your time, life won't pass you by",
+    "iconBounds": "[77,2196][179,2298]",
+    "capture": "category-01-page-0",
+    "icon": 79,
+    "iconMatchError": 0.0147,
+    "iconMatchMargin": 0.2076
+  },
+  {
+    "id": 10055,
+    "name": "Fast clean-up",
+    "description": "Tidy your space in just minutes",
+    "iconBounds": "[77,2442][179,2544]",
+    "capture": "category-01-page-0",
+    "icon": 20,
+    "iconMatchError": 0.0241,
+    "iconMatchMargin": 0.1361
+  },
+  {
+    "id": 30001,
+    "name": "Achieve your ideal weight",
+    "description": "You look different today",
+    "iconBounds": "[77,1752][179,1854]",
+    "capture": "category-01-page-1",
+    "icon": 67,
+    "iconMatchError": 0.0504,
+    "iconMatchMargin": 0.1919
+  },
+  {
+    "id": 10075,
+    "name": "Give a hug",
+    "description": "Little distance brings us closer",
+    "iconBounds": "[77,1998][179,2100]",
+    "capture": "category-01-page-1",
+    "icon": 188,
+    "iconMatchError": 0.0391,
+    "iconMatchMargin": 0.2279
+  },
+  {
+    "id": 10078,
+    "name": "Pets together",
+    "description": "Bring your pet to a fur party",
+    "iconBounds": "[77,2244][179,2346]",
+    "capture": "category-01-page-1",
+    "icon": 74,
+    "iconMatchError": 0.0197,
+    "iconMatchMargin": 0.2457
+  },
+  {
+    "id": 10079,
+    "name": "Video call",
+    "description": "Face-to-face regardless of distance",
+    "iconBounds": "[77,2490][179,2592]",
+    "capture": "category-01-page-1",
+    "icon": 94,
+    "iconMatchError": 0.0426,
+    "iconMatchMargin": 0.2262
+  },
+  {
+    "id": 10001,
+    "name": "Set small goals",
+    "description": "Make goals more specific",
+    "iconBounds": "[77,673][179,775]",
+    "capture": "category-02-page-0",
+    "icon": 31,
+    "iconMatchError": 0.0171,
+    "iconMatchMargin": 0.2028
+  },
+  {
+    "id": 10003,
+    "name": "Prepare tomorrow's to-do list",
+    "description": "Make your time visible and countable",
+    "iconBounds": "[77,952][179,1054]",
+    "capture": "category-02-page-0",
+    "icon": 76,
+    "iconMatchError": 0.0339,
+    "iconMatchMargin": 0.2711
+  },
+  {
+    "id": 10011,
+    "name": "Take greens & fruits",
+    "description": "Don't forget the natural snacks",
+    "iconBounds": "[77,1231][179,1333]",
+    "capture": "category-02-page-0",
+    "icon": 169,
+    "iconMatchError": 0.0097,
+    "iconMatchMargin": 0.1422
+  },
+  {
+    "id": 10013,
+    "name": "Drink 8 cups of water",
+    "description": "Keep your body hydrated",
+    "iconBounds": "[77,1477][179,1579]",
+    "capture": "category-02-page-0",
+    "icon": 59,
+    "iconMatchError": 0.0315,
+    "iconMatchMargin": 0.1797
+  },
+  {
+    "id": 10015,
+    "name": "Walking",
+    "description": "Strengthen muscles and lighten the mood",
+    "iconBounds": "[77,1747][179,1849]",
+    "capture": "category-02-page-0",
+    "icon": 4,
+    "iconMatchError": 0.0228,
+    "iconMatchMargin": 0.1452
+  },
+  {
+    "id": 10020,
+    "name": "Workout",
+    "description": "Move your body and enjoy burning fat",
+    "iconBounds": "[77,2016][179,2118]",
+    "capture": "category-02-page-0",
+    "icon": 11,
+    "iconMatchError": 0.0273,
+    "iconMatchMargin": 0.1616
+  },
+  {
+    "id": 10021,
+    "name": "Sleep over 8h",
+    "description": "Enough time for sweet dreams",
+    "iconBounds": "[77,2262][179,2364]",
+    "capture": "category-02-page-0",
+    "icon": 3,
+    "iconMatchError": 0.0162,
+    "iconMatchMargin": 0.208
+  },
+  {
+    "id": 10035,
+    "name": "Spend one-on-one time",
+    "description": "Quality time deepens love",
+    "iconBounds": "[77,2508][179,2610]",
+    "capture": "category-02-page-0",
+    "icon": 93,
+    "iconMatchError": 0.0317,
+    "iconMatchMargin": 0.1902
+  },
+  {
+    "id": 10051,
+    "name": "Track spending",
+    "description": "Know where your money goes",
+    "iconBounds": "[77,1459][179,1561]",
+    "capture": "category-02-page-1",
+    "icon": 81,
+    "iconMatchError": 0.0339,
+    "iconMatchMargin": 0.1358
+  },
+  {
+    "id": 10059,
+    "name": "Clean as you go",
+    "description": "Make it as part of your daily routine",
+    "iconBounds": "[77,1705][179,1807]",
+    "capture": "category-02-page-1",
+    "icon": 195,
+    "iconMatchError": 0.0136,
+    "iconMatchMargin": 0.2057
+  },
+  {
+    "id": 10066,
+    "name": "Clean & disinfect",
+    "description": "Protect your family from dirt and germs",
+    "iconBounds": "[77,1951][179,2053]",
+    "capture": "category-02-page-1",
+    "icon": 135,
+    "iconMatchError": 0.0251,
+    "iconMatchMargin": 0.2438
+  },
+  {
+    "id": 10067,
+    "name": "Monitor daily temperature",
+    "description": "Make sure your temperature is normal",
+    "iconBounds": "[77,2197][179,2299]",
+    "capture": "category-02-page-1",
+    "icon": 102,
+    "iconMatchError": 0.0208,
+    "iconMatchMargin": 0.2296
+  },
+  {
+    "id": 10083,
+    "name": "Have a healthy meal",
+    "description": "The right mix of foods for optimal nutrition",
+    "iconBounds": "[77,2467][179,2569]",
+    "capture": "category-02-page-1",
+    "icon": 50,
+    "iconMatchError": 0.0452,
+    "iconMatchMargin": 0.1991
+  },
+  {
+    "id": 10088,
+    "name": "Go sugar-free",
+    "description": "See your body change with being sugar-free",
+    "iconBounds": "[77,697][179,799]",
+    "capture": "category-03-page-0",
+    "icon": 110,
+    "iconMatchError": 0.0211,
+    "iconMatchMargin": 0.244
+  },
+  {
+    "id": 10089,
+    "name": "No alcohol",
+    "description": "Life is way better without alcohol",
+    "iconBounds": "[77,1212][179,1314]",
+    "capture": "category-03-page-0",
+    "icon": 104,
+    "iconMatchError": 0.0302,
+    "iconMatchMargin": 0.1625
+  },
+  {
+    "id": 10090,
+    "name": "No fried food",
+    "description": "An easy way to lose fat",
+    "iconBounds": "[77,1458][179,1560]",
+    "capture": "category-03-page-0",
+    "icon": 116,
+    "iconMatchError": 0.0485,
+    "iconMatchMargin": 0.2074
+  },
+  {
+    "id": 10012,
+    "name": "Have breakfast",
+    "description": "Wake up your body with energy",
+    "iconBounds": "[77,2196][179,2298]",
+    "capture": "category-03-page-0",
+    "icon": 50,
+    "iconMatchError": 0.0185,
+    "iconMatchMargin": 0.2217
+  },
+  {
+    "id": 10014,
+    "name": "Floss after eating",
+    "description": "Look presentable and smile confidently",
+    "iconBounds": "[77,1951][179,2053]",
+    "capture": "category-03-page-1",
+    "icon": 187,
+    "iconMatchError": 0.0131,
+    "iconMatchMargin": 0.1522
+  },
+  {
+    "id": 10082,
+    "name": "Take vitamins",
+    "description": "Supplement with some 'magic bullets'",
+    "iconBounds": "[77,2197][179,2299]",
+    "capture": "category-03-page-1",
+    "icon": 54,
+    "iconMatchError": 0.028,
+    "iconMatchMargin": 0.2386
+  },
+  {
+    "id": 10016,
+    "name": "Running",
+    "description": "Faster and further",
+    "iconBounds": "[77,966][179,1068]",
+    "capture": "category-04-page-0",
+    "icon": 7,
+    "iconMatchError": 0.0149,
+    "iconMatchMargin": 0.093
+  },
+  {
+    "id": 10017,
+    "name": "Swimming",
+    "description": "Activate full body without sweat",
+    "iconBounds": "[77,1212][179,1314]",
+    "capture": "category-04-page-0",
+    "icon": 14,
+    "iconMatchError": 0.0172,
+    "iconMatchMargin": 0.2062
+  },
+  {
+    "id": 10018,
+    "name": "Stretching",
+    "description": "Release tension & stress",
+    "iconBounds": "[77,1458][179,1560]",
+    "capture": "category-04-page-0",
+    "icon": 2,
+    "iconMatchError": 0.0165,
+    "iconMatchMargin": 0.2294
+  },
+  {
+    "id": 10019,
+    "name": "Yoga",
+    "description": "Calming and smoothing",
+    "iconBounds": "[77,1704][179,1806]",
+    "capture": "category-04-page-0",
+    "icon": 34,
+    "iconMatchError": 0.0138,
+    "iconMatchMargin": 0.2687
+  },
+  {
+    "id": 10022,
+    "name": "Maintain good posture",
+    "description": "A simple way to instantly be more confident",
+    "iconBounds": "[77,991][179,1093]",
+    "capture": "category-04-page-1",
+    "icon": 61,
+    "iconMatchError": 0.0273,
+    "iconMatchMargin": 0.1293
+  },
+  {
+    "id": 10091,
+    "name": "Quit smoking",
+    "description": "Don't have 'just one'",
+    "iconBounds": "[77,1260][179,1362]",
+    "capture": "category-04-page-1",
+    "icon": 106,
+    "iconMatchError": 0.0163,
+    "iconMatchMargin": 0.2072
+  },
+  {
+    "id": 10064,
+    "name": "Wash hands",
+    "description": "Keep fingers away from bacteria",
+    "iconBounds": "[77,1506][179,1608]",
+    "capture": "category-04-page-1",
+    "icon": 99,
+    "iconMatchError": 0.0185,
+    "iconMatchMargin": 0.1501
+  },
+  {
+    "id": 10024,
+    "name": "Enjoy outdoors",
+    "description": "Embrace nature in your busy life",
+    "iconBounds": "[77,2244][179,2346]",
+    "capture": "category-04-page-1",
+    "icon": 36,
+    "iconMatchError": 0.0201,
+    "iconMatchMargin": 0.2064
+  },
+  {
+    "id": 10081,
+    "name": "Hiking",
+    "description": "Find your trail to embrace nature",
+    "iconBounds": "[77,2490][179,2592]",
+    "capture": "category-04-page-1",
+    "icon": 199,
+    "iconMatchError": 0.0341,
+    "iconMatchMargin": 0.1986
+  },
+  {
+    "id": 10027,
+    "name": "Practice breathing",
+    "description": "Calm yourself from every in and out",
+    "iconBounds": "[77,919][179,1021]",
+    "capture": "category-05-page-0",
+    "icon": 189,
+    "iconMatchError": 0.0173,
+    "iconMatchMargin": 0.2165
+  },
+  {
+    "id": 10025,
+    "name": "Reading",
+    "description": "Never enough books",
+    "iconBounds": "[77,1165][179,1267]",
+    "capture": "category-05-page-0",
+    "icon": 26,
+    "iconMatchError": 0.0326,
+    "iconMatchMargin": 0.0858
+  },
+  {
+    "id": 10028,
+    "name": "Keep a journal",
+    "description": "Know yourself better through writing",
+    "iconBounds": "[77,1411][179,1513]",
+    "capture": "category-05-page-0",
+    "icon": 78,
+    "iconMatchError": 0.0292,
+    "iconMatchMargin": 0.1958
+  },
+  {
+    "id": 10076,
+    "name": "Allow a moment to cry",
+    "description": "No hesitation for the release",
+    "iconBounds": "[77,1998][179,2100]",
+    "capture": "category-05-page-1",
+    "icon": 190,
+    "iconMatchError": 0.0302,
+    "iconMatchMargin": 0.0994
+  },
+  {
+    "id": 30004,
+    "name": "Pick a smell that eases you",
+    "description": "Seek fancy scents for stress relief",
+    "iconBounds": "[77,2244][179,2346]",
+    "capture": "category-05-page-1",
+    "icon": 79,
+    "iconMatchError": 0.0163,
+    "iconMatchMargin": 0.2055
+  },
+  {
+    "id": 10077,
+    "name": "Brain dump",
+    "description": "Manage anxiety and 'over thinking'",
+    "iconBounds": "[77,2490][179,2592]",
+    "capture": "category-05-page-1",
+    "icon": 175,
+    "iconMatchError": 0.0396,
+    "iconMatchMargin": 0.212
+  },
+  {
+    "id": 10092,
+    "name": "No emotional spending",
+    "description": "Distinguish your needs and wants",
+    "iconBounds": "[77,919][179,1021]",
+    "capture": "category-06-page-0",
+    "icon": 126,
+    "iconMatchError": 0.024,
+    "iconMatchMargin": 0.227
+  },
+  {
+    "id": 10093,
+    "name": "No excessive game time",
+    "description": "Winners don't just exist in games",
+    "iconBounds": "[77,2442][179,2544]",
+    "capture": "category-06-page-0",
+    "icon": 173,
+    "iconMatchError": 0.0379,
+    "iconMatchMargin": 0.1734
+  },
+  {
+    "id": 10007,
+    "name": "Get up early",
+    "description": "Shine before the sun does",
+    "iconBounds": "[77,673][179,775]",
+    "capture": "category-07-page-0",
+    "icon": 47,
+    "iconMatchError": 0.0253,
+    "iconMatchMargin": 0.2143
+  },
+  {
+    "id": 10072,
+    "name": "Dress up",
+    "description": "A good look lights up your day",
+    "iconBounds": "[77,919][179,1021]",
+    "capture": "category-07-page-0",
+    "icon": 197,
+    "iconMatchError": 0.0137,
+    "iconMatchMargin": 0.124
+  },
+  {
+    "id": 10056,
+    "name": "Make the bed",
+    "description": "Clean your bed, clear your mind",
+    "iconBounds": "[77,1411][179,1513]",
+    "capture": "category-07-page-0",
+    "icon": 18,
+    "iconMatchError": 0.0163,
+    "iconMatchMargin": 0.1684
+  },
+  {
+    "id": 10057,
+    "name": "Empty trash",
+    "description": "Leave home with no mess",
+    "iconBounds": "[77,1657][179,1759]",
+    "capture": "category-07-page-0",
+    "icon": 180,
+    "iconMatchError": 0.0178,
+    "iconMatchMargin": 0.1902
+  },
+  {
+    "id": 10073,
+    "name": "Warm up",
+    "description": "A natural morning pick-me-up",
+    "iconBounds": "[77,2149][179,2251]",
+    "capture": "category-07-page-0",
+    "icon": 12,
+    "iconMatchError": 0.0112,
+    "iconMatchMargin": 0.1473
+  },
+  {
+    "id": 10095,
+    "name": "Stop eating before bed",
+    "description": "Your stomach also needs a good sleep",
+    "iconBounds": "[77,673][179,775]",
+    "capture": "category-08-page-0",
+    "icon": 176,
+    "iconMatchError": 0.0171,
+    "iconMatchMargin": 0.1907
+  },
+  {
+    "id": 10074,
+    "name": "Go to bed early",
+    "description": "Early to bed, early to rise",
+    "iconBounds": "[77,919][179,1021]",
+    "capture": "category-08-page-0",
+    "icon": 46,
+    "iconMatchError": 0.0201,
+    "iconMatchMargin": 0.1963
+  },
+  {
+    "id": 10023,
+    "name": "Take a bath",
+    "description": "Feel the healing power of a warm bath",
+    "iconBounds": "[77,2395][179,2497]",
+    "capture": "category-08-page-0",
+    "icon": 179,
+    "iconMatchError": 0.0219,
+    "iconMatchMargin": 0.2283
+  },
+  {
+    "id": 10038,
+    "name": "Drink hot milk",
+    "description": "The catalyst for sweet dreams",
+    "iconBounds": "[77,2244][179,2346]",
+    "capture": "category-08-page-1",
+    "icon": 59,
+    "iconMatchError": 0.0181,
+    "iconMatchMargin": 0.1845
+  },
+  {
+    "id": 10087,
+    "name": "Sleep sound & music",
+    "description": "Help brain to hit its inner snooze button",
+    "iconBounds": "[77,2490][179,2592]",
+    "capture": "category-08-page-1",
+    "icon": 37,
+    "iconMatchError": 0.0381,
+    "iconMatchMargin": 0.2116
+  },
+  {
+    "id": 10002,
+    "name": "Work with white noise",
+    "description": "A scientific way to overcome distraction",
+    "iconBounds": "[77,919][179,1021]",
+    "capture": "category-09-page-0",
+    "icon": 186,
+    "iconMatchError": 0.0167,
+    "iconMatchMargin": 0.2187
+  },
+  {
+    "id": 10004,
+    "name": "Get things done",
+    "description": "Never put off until tomorrow",
+    "iconBounds": "[77,1477][179,1579]",
+    "capture": "category-09-page-0",
+    "icon": 86,
+    "iconMatchError": 0.0225,
+    "iconMatchMargin": 0.3042
+  },
+  {
+    "id": 10005,
+    "name": "Clean up workspace",
+    "description": "Less mess equals less stress",
+    "iconBounds": "[77,1723][179,1825]",
+    "capture": "category-09-page-0",
+    "icon": 19,
+    "iconMatchError": 0.0249,
+    "iconMatchMargin": 0.2371
+  },
+  {
+    "id": 10008,
+    "name": "Check all unread",
+    "description": "Zero your inbox",
+    "iconBounds": "[77,2461][179,2563]",
+    "capture": "category-09-page-0",
+    "icon": 23,
+    "iconMatchError": 0.0331,
+    "iconMatchMargin": 0.1341
+  },
+  {
+    "id": 10054,
+    "name": "Deep cleaning",
+    "description": "Clean every corner of your home",
+    "iconBounds": "[77,673][179,775]",
+    "capture": "category-10-page-0",
+    "icon": 135,
+    "iconMatchError": 0.0258,
+    "iconMatchMargin": 0.2429
+  },
+  {
+    "id": 10058,
+    "name": "Do dishes immediately",
+    "description": "Keep dishes clean, not in the sink",
+    "iconBounds": "[77,1657][179,1759]",
+    "capture": "category-10-page-0",
+    "icon": 194,
+    "iconMatchError": 0.0165,
+    "iconMatchMargin": 0.2619
+  },
+  {
+    "id": 10060,
+    "name": "Gardening",
+    "description": "Work on your green wonderland",
+    "iconBounds": "[77,2149][179,2251]",
+    "capture": "category-10-page-0",
+    "icon": 137,
+    "iconMatchError": 0.0155,
+    "iconMatchMargin": 0.1348
+  },
+  {
+    "id": 10061,
+    "name": "Do your laundry",
+    "description": "Get smells and stains out",
+    "iconBounds": "[77,2395][179,2497]",
+    "capture": "category-10-page-0",
+    "icon": 69,
+    "iconMatchError": 0.0253,
+    "iconMatchMargin": 0.2447
+  },
+  {
+    "id": 10062,
+    "name": "Refresh fridge",
+    "description": "Organize it before anything spoils",
+    "iconBounds": "[77,1951][179,2053]",
+    "capture": "category-10-page-1",
+    "icon": 21,
+    "iconMatchError": 0.0172,
+    "iconMatchMargin": 0.1372
+  },
+  {
+    "id": 10063,
+    "name": "Make donations",
+    "description": "What you don't want may be what others need",
+    "iconBounds": "[77,2221][179,2323]",
+    "capture": "category-10-page-1",
+    "icon": 138,
+    "iconMatchError": 0.0246,
+    "iconMatchMargin": 0.1005
+  },
+  {
+    "id": 30005,
+    "name": "Watch a movie",
+    "description": "Get yourself a film therapy",
+    "iconBounds": "[77,673][179,775]",
+    "capture": "category-11-page-0",
+    "icon": 156,
+    "iconMatchError": 0.0201,
+    "iconMatchMargin": 0.1532
+  },
+  {
+    "id": 10040,
+    "name": "Learn a new language",
+    "description": "Deepen your connection to other cultures",
+    "iconBounds": "[77,1189][179,1291]",
+    "capture": "category-11-page-0",
+    "icon": 93,
+    "iconMatchError": 0.0349,
+    "iconMatchMargin": 0.1869
+  },
+  {
+    "id": 10041,
+    "name": "Learn a new musical instrument",
+    "description": "Run your fingers through your soul",
+    "iconBounds": "[77,1491][179,1593]",
+    "capture": "category-11-page-0",
+    "icon": 154,
+    "iconMatchError": 0.0235,
+    "iconMatchMargin": 0.225
+  },
+  {
+    "id": 10042,
+    "name": "Board games with friends",
+    "description": "More than just fun and games",
+    "iconBounds": "[77,1770][179,1872]",
+    "capture": "category-11-page-0",
+    "icon": 38,
+    "iconMatchError": 0.0127,
+    "iconMatchMargin": 0.2
+  },
+  {
+    "id": 10043,
+    "name": "Draw/paint something",
+    "description": "Find your inner van Gogh",
+    "iconBounds": "[77,2016][179,2118]",
+    "capture": "category-11-page-0",
+    "icon": 91,
+    "iconMatchError": 0.0347,
+    "iconMatchMargin": 0.2174
+  },
+  {
+    "id": 10044,
+    "name": "Take a photo",
+    "description": "Record it as lifetime memories",
+    "iconBounds": "[77,2262][179,2364]",
+    "capture": "category-11-page-0",
+    "icon": 90,
+    "iconMatchError": 0.0246,
+    "iconMatchMargin": 0.2428
+  },
+  {
+    "id": 10045,
+    "name": "Time for self-care",
+    "description": "Take time to nourish your body properly",
+    "iconBounds": "[77,2508][179,2610]",
+    "capture": "category-11-page-0",
+    "icon": 39,
+    "iconMatchError": 0.0138,
+    "iconMatchMargin": 0.1139
+  },
+  {
+    "id": 10046,
+    "name": "DIY",
+    "description": "Boost your creativity",
+    "iconBounds": "[77,1785][179,1887]",
+    "capture": "category-11-page-1",
+    "icon": 192,
+    "iconMatchError": 0.0382,
+    "iconMatchMargin": 0.2128
+  },
+  {
+    "id": 10047,
+    "name": "Enjoy podcasts",
+    "description": "Pick an episode you get hooked",
+    "iconBounds": "[77,2031][179,2133]",
+    "capture": "category-11-page-1",
+    "icon": 30,
+    "iconMatchError": 0.0278,
+    "iconMatchMargin": 0.2442
+  },
+  {
+    "id": 10048,
+    "name": "Publish a new post",
+    "description": "Each moment is worth sharing",
+    "iconBounds": "[77,2523][179,2625]",
+    "capture": "category-11-page-1",
+    "icon": 191,
+    "iconMatchError": 0.013,
+    "iconMatchMargin": 0.2128
+  },
+  {
+    "id": 10080,
+    "name": "Karaoke",
+    "description": "Singing time is bonding time",
+    "iconBounds": "[77,2490][179,2592]",
+    "capture": "category-11-page-2",
+    "icon": 92,
+    "iconMatchError": 0.0167,
+    "iconMatchMargin": 0.2538
+  },
+  {
+    "id": 10033,
+    "name": "Say 'thank you'",
+    "description": "Begin each day with a grateful heart",
+    "iconBounds": "[77,673][179,775]",
+    "capture": "category-12-page-0",
+    "icon": 95,
+    "iconMatchError": 0.0232,
+    "iconMatchMargin": 0.2525
+  },
+  {
+    "id": 10034,
+    "name": "Greet with a smile",
+    "description": "Learn the universal language of kindness",
+    "iconBounds": "[77,943][179,1045]",
+    "capture": "category-12-page-0",
+    "icon": 96,
+    "iconMatchError": 0.0156,
+    "iconMatchMargin": 0.205
+  },
+  {
+    "id": 10036,
+    "name": "Share moments",
+    "description": "Happiness is only real when shared",
+    "iconBounds": "[77,1458][179,1560]",
+    "capture": "category-12-page-0",
+    "icon": 189,
+    "iconMatchError": 0.0161,
+    "iconMatchMargin": 0.2166
+  },
+  {
+    "id": 10037,
+    "name": "Call family/friends",
+    "description": "Pick up the phone now and say something",
+    "iconBounds": "[77,1728][179,1830]",
+    "capture": "category-12-page-0",
+    "icon": 94,
+    "iconMatchError": 0.0234,
+    "iconMatchMargin": 0.2497
+  },
+  {
+    "id": 10086,
+    "name": "Praise others",
+    "description": "Free of cost to spread joy around you",
+    "iconBounds": "[77,2489][179,2591]",
+    "capture": "category-12-page-0",
+    "icon": 80,
+    "iconMatchError": 0.0137,
+    "iconMatchMargin": 0.183
+  },
+  {
+    "id": 10031,
+    "name": "Get out of your comfort zone",
+    "description": "Set yourself a challenge and achieve it",
+    "iconBounds": "[77,1198][179,1300]",
+    "capture": "category-13-page-0",
+    "icon": 66,
+    "iconMatchError": 0.02,
+    "iconMatchMargin": 0.2403
+  },
+  {
+    "id": 10053,
+    "name": "Home cooking",
+    "description": "Eat healthy while saving money",
+    "iconBounds": "[77,1851][179,1953]",
+    "capture": "category-13-page-1",
+    "icon": 72,
+    "iconMatchError": 0.0251,
+    "iconMatchMargin": 0.1652
+  },
+  {
+    "id": 30006,
+    "name": "Make a vlog",
+    "description": "Press the start button to record your true life",
+    "iconBounds": "[77,2121][179,2223]",
+    "capture": "category-13-page-1",
+    "icon": 88,
+    "iconMatchError": 0.0228,
+    "iconMatchMargin": 0.2192
+  },
+  {
+    "id": 30003,
+    "name": "Plan to travel",
+    "description": "See the world and reboot your life",
+    "iconBounds": "[77,2390][179,2492]",
+    "capture": "category-13-page-1",
+    "icon": 89,
+    "iconMatchError": 0.0461,
+    "iconMatchMargin": 0.1777
+  },
+  {
+    "id": 10084,
+    "name": "Meet new people",
+    "description": "Get out of your shell and fill your mind with new ideas",
+    "iconBounds": "[77,2467][179,2569]",
+    "capture": "category-13-page-2",
+    "icon": 164,
+    "iconMatchError": 0.0162,
+    "iconMatchMargin": 0.1875
+  },
+  {
+    "id": 10030,
+    "name": "Be thankful",
+    "description": "Write down three things you feel grateful for",
+    "iconBounds": "[77,1974][179,2076]",
+    "capture": "category-14-page-0",
+    "icon": 97,
+    "iconMatchError": 0.0245,
+    "iconMatchMargin": 0.1781
+  },
+  {
+    "id": 30007,
+    "name": "Be a volunteer",
+    "description": "The secret to happiness is helping others",
+    "iconBounds": "[77,990][179,1092]",
+    "capture": "category-15-page-0",
+    "icon": 165,
+    "iconMatchError": 0.0108,
+    "iconMatchMargin": 0.2096
+  },
+  {
+    "id": 30002,
+    "name": "Try a new recipe",
+    "description": "Give a new taste a try",
+    "iconBounds": "[77,1505][179,1607]",
+    "capture": "category-15-page-0",
+    "icon": 72,
+    "iconMatchError": 0.011,
+    "iconMatchMargin": 0.1704
+  },
+  {
+    "id": 10049,
+    "name": "Create shopping lists",
+    "description": "Planning before spending",
+    "iconBounds": "[77,919][179,1021]",
+    "capture": "category-16-page-0",
+    "icon": 83,
+    "iconMatchError": 0.0319,
+    "iconMatchMargin": 0.268
+  },
+  {
+    "id": 10050,
+    "name": "Check membership subscriptions",
+    "description": "Click 'unsubscribe' when it feel unnecessary",
+    "iconBounds": "[77,1222][179,1324]",
+    "capture": "category-16-page-0",
+    "icon": 193,
+    "iconMatchError": 0.0252,
+    "iconMatchMargin": 0.1888
+  },
+  {
+    "id": 10052,
+    "name": "Budget in 'fun money'",
+    "description": "Give yourself a budget line for fun",
+    "iconBounds": "[77,1770][179,1872]",
+    "capture": "category-16-page-0",
+    "icon": 82,
+    "iconMatchError": 0.0109,
+    "iconMatchMargin": 0.1957
+  },
+  {
+    "id": 10085,
+    "name": "Save money",
+    "description": "A financial 'backstop' for life's uncertainties",
+    "iconBounds": "[77,2286][179,2388]",
+    "capture": "category-16-page-0",
+    "icon": 200,
+    "iconMatchError": 0.0266,
+    "iconMatchMargin": 0.1885
+  },
+  {
+    "id": 10068,
+    "name": "Walking the dog",
+    "description": "You never have to walk alone",
+    "iconBounds": "[77,673][179,775]",
+    "capture": "category-17-page-0",
+    "icon": 79,
+    "iconMatchError": 0.0166,
+    "iconMatchMargin": 0.2053
+  },
+  {
+    "id": 10069,
+    "name": "Prepare your pet a meal",
+    "description": "Your lovely wants it!",
+    "iconBounds": "[77,919][179,1021]",
+    "capture": "category-17-page-0",
+    "icon": 178,
+    "iconMatchError": 0.0182,
+    "iconMatchMargin": 0.2058
+  },
+  {
+    "id": 10070,
+    "name": "Bathe your pet",
+    "description": "Wash away its troubles with some bubbles",
+    "iconBounds": "[77,1189][179,1291]",
+    "capture": "category-17-page-0",
+    "icon": 179,
+    "iconMatchError": 0.0245,
+    "iconMatchMargin": 0.2263
+  },
+  {
+    "id": 10071,
+    "name": "Update pet daily",
+    "description": "Make your pet Instagram famous",
+    "iconBounds": "[77,1704][179,1806]",
+    "capture": "category-17-page-0",
+    "icon": 196,
+    "iconMatchError": 0.0271,
+    "iconMatchMargin": 0.0774
+  },
+  {
+    "id": 10094,
+    "name": "No public gathering",
+    "description": "Remind yourself to maintain social distance",
+    "iconBounds": "[77,697][179,799]",
+    "capture": "category-18-page-0",
+    "icon": 101,
+    "iconMatchError": 0.0341,
+    "iconMatchMargin": 0.2062
+  },
+  {
+    "id": 10065,
+    "name": "Wear a mask",
+    "description": "Simple but can save your life",
+    "iconBounds": "[77,1212][179,1314]",
+    "capture": "category-18-page-0",
+    "icon": 100,
+    "iconMatchError": 0.0164,
+    "iconMatchMargin": 0.1866
+  }
+]

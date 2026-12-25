@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ht_missed">Verpasst</string>
+    <string name="ht_finished">Fertig</string>
+    <string name="ht_skipped">Übersprungen</string>
+    <string name="ht_extra_optional">Wenn Sie möchten, können Sie mehr tun!</string>
+    <string name="ht_period_remaining">Nutzen Sie den Rest dieser Woche!</string>
+    <string name="ht_encouragement">Sie können es schaffen!</string>
+    <string name="ht_today">Heute</string>
+</resources>

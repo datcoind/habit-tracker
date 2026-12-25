@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="flow_continue_tracking">继续追踪</string>
+  <string name="flow_key_results">主要效果</string>
+  <string name="flow_more_expect">更多效果</string>
+  <string name="flow_personalized">个性化的旅程</string>
+  <string name="flow_stage1">适应能力评估</string>
+  <string name="flow_stage1_desc">简单易行的任务可以帮助你在习惯养成初期迅速找到养成新习惯和克服困难的方法。</string>
+  <string name="flow_stage2">习惯的养成：21天法则</string>
+  <string name="flow_stage2_desc">养成一个新习惯通常需要21天。科学设计的例行事项会帮你更好地坚持下去。</string>
+  <string name="flow_stage3">习惯巩固周</string>
+  <string name="flow_stage3_desc">形成一种新的生活方式后，习惯巩固周将帮你巩固已成功养成的习惯。</string>
+  <string name="flow_stage4">旅程圆满结束</string>
+  <string name="flow_stage4_desc">重启并巩固这个习惯或开始挑战一个新习惯。</string>
+  <string name="flow_tutorial_habit">你的第一个习惯</string>
+  <string name="flow_tutorial_habit_desc">你的习惯将列在此处，并按时间分类。</string>
+  <string name="flow_tutorial_check">确认完成习惯</string>
+  <string name="flow_tutorial_check_desc">点击复选框以完成习惯打卡。</string>
+  <string name="flow_tutorial_done">标记为“已完成”</string>
+  <string name="flow_tutorial_more">更多操作</string>
+  <string name="flow_tutorial_more_desc">点击“...”按钮来进行更多操作。</string>
+  <string name="flow_tutorial_undo">撤回</string>
+  <string name="flow_tutorial_undo_desc">误操作后，你可以选择撤回。</string>
+  <string name="flow_tutorial_skip">跳过指导</string>
+  <string name="flow_result2">用智能提醒来使生活更有条理</string>
+  <string name="flow_result3">加入科学设计的习惯之旅</string>
+  <string name="flow_generating">正在生成你的习惯计划...</string>
+</resources>

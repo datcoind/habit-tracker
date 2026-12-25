@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/navigation"
+    app:startDestination="@id/splashFragment">
+
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.example.base.ui.fragments.splash.SplashFragment"
+        android:label="fragment_splash"
+        tools:layout="@layout/fragment_splash">
+
+        <action
+            android:id="@+id/action_splashFragment_to_languageFragment"
+            app:destination="@id/languageFragment" />
+
+        <action
+            android:id="@+id/action_splashFragment_to_mainFragment"
+            app:destination="@id/mainFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/languageFragment"
+        android:name="com.example.base.ui.fragments.language.LanguageFragment"
+        android:label="fragment_language"
+        tools:layout="@layout/fragment_language">
+
+        <action
+            android:id="@+id/action_languageFragment_to_languageDupFragment"
+            app:destination="@id/languageDupFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/languageDupFragment"
+        android:name="com.example.base.ui.fragments.language.LanguageDupFragment"
+        android:label="LanguageDupFragment"
+        tools:layout="@layout/fragment_language">
+
+        <action
+            android:id="@+id/action_languageDupFragment_to_onBoardingFragment"
+            app:destination="@id/onBoardingFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/onBoardingFragment"
+        android:name="com.example.base.ui.fragments.onboarding.OnboardingFragment"
+        android:label="fragment_on_boarding"
+        tools:layout="@layout/fragment_onboarding">
+
+        <action
+            android:id="@+id/action_onBoardingFragment_to_mainFragment"
+            app:destination="@id/mainFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/mainFragment"
+        android:name="com.example.base.ui.fragments.main.MainFragment"
+        android:label="fragment_main"
+        tools:layout="@layout/fragment_main">
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/languageSettingFragment"
+        android:name="com.example.base.ui.fragments.language.LanguageSettingFragment"
+        android:label="LanguageSettingFragment"
+        tools:layout="@layout/fragment_language" />
+
+</navigation>

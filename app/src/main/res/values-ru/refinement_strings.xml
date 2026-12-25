@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="ri_icon_all">Все</string>
+  <string name="ri_icon_popular">Частые</string>
+  <string name="ri_icon_lifestyle">Образ жизни</string>
+  <string name="ri_icon_health">Здоровье</string>
+  <string name="ri_icon_diet">Диета</string>
+  <string name="ri_icon_negative">Вредная</string>
+  <string name="ri_icon_hobby">Хобби</string>
+  <string name="ri_icon_efficiency">Эффективность</string>
+  <string name="ri_icon_relationship">Отношения</string>
+  <string name="ri_pause_archive">Пауза и архив</string>
+  <string name="ri_delete_confirm">Вы уверены, что хотите удалить эту привычку?</string>
+  <string name="ri_delete_recorded">Вы уже выполняли эту привычку. Если вы ее удалите, все ваши успехи пропадут, и относящиеся к ней данные нельзя будет восстановить.</string>
+  <string name="ri_delete_empty">Вы пока не выполняли эту привычку. Если вы ее удалите, она просто исчезнет из вашего списка привычек.</string>
+</resources>

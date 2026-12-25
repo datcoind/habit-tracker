@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="ri_icon_all">Tümü</string>
+  <string name="ri_icon_popular">Popüler</string>
+  <string name="ri_icon_lifestyle">Yaşam tarzı</string>
+  <string name="ri_icon_health">Sağlık</string>
+  <string name="ri_icon_diet">Diyet</string>
+  <string name="ri_icon_negative">Olumsuz</string>
+  <string name="ri_icon_hobby">Hobi</string>
+  <string name="ri_icon_efficiency">Verimlilik</string>
+  <string name="ri_icon_relationship">İlişki</string>
+  <string name="ri_pause_archive">Duraksat ve Arşivle</string>
+  <string name="ri_delete_confirm">Bu alışkanlığı silmek istediğinizden emin misiniz?</string>
+  <string name="ri_delete_recorded">Bu alışkanlığı daha önce tamamladınız. Bu alışkanlığın silinmesi, önceki tüm çabalarınızı boşa çıkaracak ve veriler geri alınamaz.</string>
+  <string name="ri_delete_empty">Bu alışkanlığı daha önce tamamlamadınız. Bu alışkanlığın silinmesi onu alışkanlık listenizden kaldırır.</string>
+</resources>

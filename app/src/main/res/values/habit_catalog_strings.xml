@@ -1,0 +1,249 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Preset text was audited in English; missing locales intentionally use the default text. -->
+    <string name="catalog_hours" tools:ignore="MissingTranslation">%1$d h</string>
+    <string name="catalog_hours_minutes" tools:ignore="MissingTranslation">%1$d h %2$d min</string>
+    <string name="catalog_period_progress" tools:ignore="MissingTranslation">%1$d/%2$d days finished this %3$s</string>
+    <string name="catalog_when" tools:ignore="MissingTranslation">When</string>
+    <string name="ch_streak_title" tools:ignore="MissingTranslation">%1$d-day streak</string>
+    <string name="ch_streak_message" tools:ignore="MissingTranslation">You have cleared all scheduled habits today and you are on a %1$d-day streak!</string>
+    <string name="catalog_category_1_name">Habits in trend</string>
+    <string name="catalog_category_1_description">Keep up the pace with the world</string>
+    <string name="catalog_category_2_name">Essential habits</string>
+    <string name="catalog_category_2_description">Refresh your life with simple acts</string>
+    <string name="catalog_category_3_name">Eat &amp; drink healthily</string>
+    <string name="catalog_category_3_description">Stay healthy with daily intakes</string>
+    <string name="catalog_category_4_name">Keep active &amp; get fit</string>
+    <string name="catalog_category_4_description">Sweat never lies</string>
+    <string name="catalog_category_5_name">Ease stress</string>
+    <string name="catalog_category_5_description">Your efforts deserve a break</string>
+    <string name="catalog_category_6_name">Gain self-discipline</string>
+    <string name="catalog_category_6_description">Let yourself manage yourself</string>
+    <string name="catalog_category_7_name">Good morning</string>
+    <string name="catalog_category_7_description">In the morning light, do what\'s right</string>
+    <string name="catalog_category_8_name">Before sleep routine</string>
+    <string name="catalog_category_8_description">May your dream be sweet tonight</string>
+    <string name="catalog_category_9_name">Master productivity</string>
+    <string name="catalog_category_9_description">Be strategic with your efforts and time</string>
+    <string name="catalog_category_10_name">Tidy life</string>
+    <string name="catalog_category_10_description">Everything has its own place</string>
+    <string name="catalog_category_11_name">Leisure moments</string>
+    <string name="catalog_category_11_description">Live your life to the max</string>
+    <string name="catalog_category_12_name">Stay connected</string>
+    <string name="catalog_category_12_description">Caring and sharing</string>
+    <string name="catalog_category_13_name">Explore your new self</string>
+    <string name="catalog_category_13_description">Discover your inner unkowns</string>
+    <string name="catalog_category_14_name">Stronger mind</string>
+    <string name="catalog_category_14_description">What doesn\'t kill you makes you stronger</string>
+    <string name="catalog_category_15_name">Be an interesting person</string>
+    <string name="catalog_category_15_description">End boring and start charming</string>
+    <string name="catalog_category_16_name">Budget money</string>
+    <string name="catalog_category_16_description">Give every dollar a job</string>
+    <string name="catalog_category_17_name">Treasure pet time</string>
+    <string name="catalog_category_17_description">Love to be needed</string>
+    <string name="catalog_category_18_name">Get through quarantine</string>
+    <string name="catalog_category_18_description">Be alone without being lonely</string>
+    <string name="catalog_preset_10006_name" tools:ignore="MissingTranslation">Block screen time</string>
+    <string name="catalog_preset_10006_description" tools:ignore="MissingTranslation">Lock screen and glue attention</string>
+    <string name="catalog_preset_10009_name" tools:ignore="MissingTranslation">Limit caffeine intake</string>
+    <string name="catalog_preset_10009_description" tools:ignore="MissingTranslation">Replace with other healthy choices</string>
+    <string name="catalog_preset_10010_name" tools:ignore="MissingTranslation">Intermittent fasting</string>
+    <string name="catalog_preset_10010_description" tools:ignore="MissingTranslation">Your stomach needs a little rest</string>
+    <string name="catalog_preset_10026_name" tools:ignore="MissingTranslation">Practice meditation</string>
+    <string name="catalog_preset_10026_description" tools:ignore="MissingTranslation">Connect with your inner peace</string>
+    <string name="catalog_preset_10029_name" tools:ignore="MissingTranslation">Laugh more</string>
+    <string name="catalog_preset_10029_description" tools:ignore="MissingTranslation">Find a moment that can make you laugh loudly</string>
+    <string name="catalog_preset_10032_name" tools:ignore="MissingTranslation">\"You\'re the best\"</string>
+    <string name="catalog_preset_10032_description" tools:ignore="MissingTranslation">Say it to yourself when waking up</string>
+    <string name="catalog_preset_10039_name" tools:ignore="MissingTranslation">Practice a hobby</string>
+    <string name="catalog_preset_10039_description" tools:ignore="MissingTranslation">Fill your time, life won\'t pass you by</string>
+    <string name="catalog_preset_10055_name" tools:ignore="MissingTranslation">Fast clean-up</string>
+    <string name="catalog_preset_10055_description" tools:ignore="MissingTranslation">Tidy your space in just minutes</string>
+    <string name="catalog_preset_30001_name" tools:ignore="MissingTranslation">Achieve your ideal weight</string>
+    <string name="catalog_preset_30001_description" tools:ignore="MissingTranslation">You look different today</string>
+    <string name="catalog_preset_10075_name" tools:ignore="MissingTranslation">Give a hug</string>
+    <string name="catalog_preset_10075_description" tools:ignore="MissingTranslation">Little distance brings us closer</string>
+    <string name="catalog_preset_10078_name" tools:ignore="MissingTranslation">Pets together</string>
+    <string name="catalog_preset_10078_description" tools:ignore="MissingTranslation">Bring your pet to a fur party</string>
+    <string name="catalog_preset_10079_name" tools:ignore="MissingTranslation">Video call</string>
+    <string name="catalog_preset_10079_description" tools:ignore="MissingTranslation">Face-to-face regardless of distance</string>
+    <string name="catalog_preset_10001_name" tools:ignore="MissingTranslation">Set small goals</string>
+    <string name="catalog_preset_10001_description" tools:ignore="MissingTranslation">Make goals more specific</string>
+    <string name="catalog_preset_10003_name" tools:ignore="MissingTranslation">Prepare tomorrow\'s to-do list</string>
+    <string name="catalog_preset_10003_description" tools:ignore="MissingTranslation">Make your time visible and countable</string>
+    <string name="catalog_preset_10011_name" tools:ignore="MissingTranslation">Take greens &amp; fruits</string>
+    <string name="catalog_preset_10011_description" tools:ignore="MissingTranslation">Don\'t forget the natural snacks</string>
+    <string name="catalog_preset_10013_name" tools:ignore="MissingTranslation">Drink 8 cups of water</string>
+    <string name="catalog_preset_10013_description" tools:ignore="MissingTranslation">Keep your body hydrated</string>
+    <string name="catalog_preset_10015_name" tools:ignore="MissingTranslation">Walking</string>
+    <string name="catalog_preset_10015_description" tools:ignore="MissingTranslation">Strengthen muscles and lighten the mood</string>
+    <string name="catalog_preset_10020_name" tools:ignore="MissingTranslation">Workout</string>
+    <string name="catalog_preset_10020_description" tools:ignore="MissingTranslation">Move your body and enjoy burning fat</string>
+    <string name="catalog_preset_10021_name" tools:ignore="MissingTranslation">Sleep over 8h</string>
+    <string name="catalog_preset_10021_description" tools:ignore="MissingTranslation">Enough time for sweet dreams</string>
+    <string name="catalog_preset_10035_name" tools:ignore="MissingTranslation">Spend one-on-one time</string>
+    <string name="catalog_preset_10035_description" tools:ignore="MissingTranslation">Quality time deepens love</string>
+    <string name="catalog_preset_10051_name" tools:ignore="MissingTranslation">Track spending</string>
+    <string name="catalog_preset_10051_description" tools:ignore="MissingTranslation">Know where your money goes</string>
+    <string name="catalog_preset_10059_name" tools:ignore="MissingTranslation">Clean as you go</string>
+    <string name="catalog_preset_10059_description" tools:ignore="MissingTranslation">Make it as part of your daily routine</string>
+    <string name="catalog_preset_10066_name" tools:ignore="MissingTranslation">Clean &amp; disinfect</string>
+    <string name="catalog_preset_10066_description" tools:ignore="MissingTranslation">Protect your family from dirt and germs</string>
+    <string name="catalog_preset_10067_name" tools:ignore="MissingTranslation">Monitor daily temperature</string>
+    <string name="catalog_preset_10067_description" tools:ignore="MissingTranslation">Make sure your temperature is normal</string>
+    <string name="catalog_preset_10083_name" tools:ignore="MissingTranslation">Have a healthy meal</string>
+    <string name="catalog_preset_10083_description" tools:ignore="MissingTranslation">The right mix of foods for optimal nutrition</string>
+    <string name="catalog_preset_10088_name" tools:ignore="MissingTranslation">Go sugar-free</string>
+    <string name="catalog_preset_10088_description" tools:ignore="MissingTranslation">See your body change with being sugar-free</string>
+    <string name="catalog_preset_10089_name" tools:ignore="MissingTranslation">No alcohol</string>
+    <string name="catalog_preset_10089_description" tools:ignore="MissingTranslation">Life is way better without alcohol</string>
+    <string name="catalog_preset_10090_name" tools:ignore="MissingTranslation">No fried food</string>
+    <string name="catalog_preset_10090_description" tools:ignore="MissingTranslation">An easy way to lose fat</string>
+    <string name="catalog_preset_10012_name" tools:ignore="MissingTranslation">Have breakfast</string>
+    <string name="catalog_preset_10012_description" tools:ignore="MissingTranslation">Wake up your body with energy</string>
+    <string name="catalog_preset_10014_name" tools:ignore="MissingTranslation">Floss after eating</string>
+    <string name="catalog_preset_10014_description" tools:ignore="MissingTranslation">Look presentable and smile confidently</string>
+    <string name="catalog_preset_10082_name" tools:ignore="MissingTranslation">Take vitamins</string>
+    <string name="catalog_preset_10082_description" tools:ignore="MissingTranslation">Supplement with some \'magic bullets\'</string>
+    <string name="catalog_preset_10016_name" tools:ignore="MissingTranslation">Running</string>
+    <string name="catalog_preset_10016_description" tools:ignore="MissingTranslation">Faster and further</string>
+    <string name="catalog_preset_10017_name" tools:ignore="MissingTranslation">Swimming</string>
+    <string name="catalog_preset_10017_description" tools:ignore="MissingTranslation">Activate full body without sweat</string>
+    <string name="catalog_preset_10018_name" tools:ignore="MissingTranslation">Stretching</string>
+    <string name="catalog_preset_10018_description" tools:ignore="MissingTranslation">Release tension &amp; stress</string>
+    <string name="catalog_preset_10019_name" tools:ignore="MissingTranslation">Yoga</string>
+    <string name="catalog_preset_10019_description" tools:ignore="MissingTranslation">Calming and smoothing</string>
+    <string name="catalog_preset_10022_name" tools:ignore="MissingTranslation">Maintain good posture</string>
+    <string name="catalog_preset_10022_description" tools:ignore="MissingTranslation">A simple way to instantly be more confident</string>
+    <string name="catalog_preset_10091_name" tools:ignore="MissingTranslation">Quit smoking</string>
+    <string name="catalog_preset_10091_description" tools:ignore="MissingTranslation">Don\'t have \'just one\'</string>
+    <string name="catalog_preset_10064_name" tools:ignore="MissingTranslation">Wash hands</string>
+    <string name="catalog_preset_10064_description" tools:ignore="MissingTranslation">Keep fingers away from bacteria</string>
+    <string name="catalog_preset_10024_name" tools:ignore="MissingTranslation">Enjoy outdoors</string>
+    <string name="catalog_preset_10024_description" tools:ignore="MissingTranslation">Embrace nature in your busy life</string>
+    <string name="catalog_preset_10081_name" tools:ignore="MissingTranslation">Hiking</string>
+    <string name="catalog_preset_10081_description" tools:ignore="MissingTranslation">Find your trail to embrace nature</string>
+    <string name="catalog_preset_10027_name" tools:ignore="MissingTranslation">Practice breathing</string>
+    <string name="catalog_preset_10027_description" tools:ignore="MissingTranslation">Calm yourself from every in and out</string>
+    <string name="catalog_preset_10025_name" tools:ignore="MissingTranslation">Reading</string>
+    <string name="catalog_preset_10025_description" tools:ignore="MissingTranslation">Never enough books</string>
+    <string name="catalog_preset_10028_name" tools:ignore="MissingTranslation">Keep a journal</string>
+    <string name="catalog_preset_10028_description" tools:ignore="MissingTranslation">Know yourself better through writing</string>
+    <string name="catalog_preset_10076_name" tools:ignore="MissingTranslation">Allow a moment to cry</string>
+    <string name="catalog_preset_10076_description" tools:ignore="MissingTranslation">No hesitation for the release</string>
+    <string name="catalog_preset_30004_name" tools:ignore="MissingTranslation">Pick a smell that eases you</string>
+    <string name="catalog_preset_30004_description" tools:ignore="MissingTranslation">Seek fancy scents for stress relief</string>
+    <string name="catalog_preset_10077_name" tools:ignore="MissingTranslation">Brain dump</string>
+    <string name="catalog_preset_10077_description" tools:ignore="MissingTranslation">Manage anxiety and \'over thinking\'</string>
+    <string name="catalog_preset_10092_name" tools:ignore="MissingTranslation">No emotional spending</string>
+    <string name="catalog_preset_10092_description" tools:ignore="MissingTranslation">Distinguish your needs and wants</string>
+    <string name="catalog_preset_10093_name" tools:ignore="MissingTranslation">No excessive game time</string>
+    <string name="catalog_preset_10093_description" tools:ignore="MissingTranslation">Winners don\'t just exist in games</string>
+    <string name="catalog_preset_10007_name" tools:ignore="MissingTranslation">Get up early</string>
+    <string name="catalog_preset_10007_description" tools:ignore="MissingTranslation">Shine before the sun does</string>
+    <string name="catalog_preset_10072_name" tools:ignore="MissingTranslation">Dress up</string>
+    <string name="catalog_preset_10072_description" tools:ignore="MissingTranslation">A good look lights up your day</string>
+    <string name="catalog_preset_10056_name" tools:ignore="MissingTranslation">Make the bed</string>
+    <string name="catalog_preset_10056_description" tools:ignore="MissingTranslation">Clean your bed, clear your mind</string>
+    <string name="catalog_preset_10057_name" tools:ignore="MissingTranslation">Empty trash</string>
+    <string name="catalog_preset_10057_description" tools:ignore="MissingTranslation">Leave home with no mess</string>
+    <string name="catalog_preset_10073_name" tools:ignore="MissingTranslation">Warm up</string>
+    <string name="catalog_preset_10073_description" tools:ignore="MissingTranslation">A natural morning pick-me-up</string>
+    <string name="catalog_preset_10095_name" tools:ignore="MissingTranslation">Stop eating before bed</string>
+    <string name="catalog_preset_10095_description" tools:ignore="MissingTranslation">Your stomach also needs a good sleep</string>
+    <string name="catalog_preset_10074_name" tools:ignore="MissingTranslation">Go to bed early</string>
+    <string name="catalog_preset_10074_description" tools:ignore="MissingTranslation">Early to bed, early to rise</string>
+    <string name="catalog_preset_10023_name" tools:ignore="MissingTranslation">Take a bath</string>
+    <string name="catalog_preset_10023_description" tools:ignore="MissingTranslation">Feel the healing power of a warm bath</string>
+    <string name="catalog_preset_10038_name" tools:ignore="MissingTranslation">Drink hot milk</string>
+    <string name="catalog_preset_10038_description" tools:ignore="MissingTranslation">The catalyst for sweet dreams</string>
+    <string name="catalog_preset_10087_name" tools:ignore="MissingTranslation">Sleep sound &amp; music</string>
+    <string name="catalog_preset_10087_description" tools:ignore="MissingTranslation">Help brain to hit its inner snooze button</string>
+    <string name="catalog_preset_10002_name" tools:ignore="MissingTranslation">Work with white noise</string>
+    <string name="catalog_preset_10002_description" tools:ignore="MissingTranslation">A scientific way to overcome distraction</string>
+    <string name="catalog_preset_10004_name" tools:ignore="MissingTranslation">Get things done</string>
+    <string name="catalog_preset_10004_description" tools:ignore="MissingTranslation">Never put off until tomorrow</string>
+    <string name="catalog_preset_10005_name" tools:ignore="MissingTranslation">Clean up workspace</string>
+    <string name="catalog_preset_10005_description" tools:ignore="MissingTranslation">Less mess equals less stress</string>
+    <string name="catalog_preset_10008_name" tools:ignore="MissingTranslation">Check all unread</string>
+    <string name="catalog_preset_10008_description" tools:ignore="MissingTranslation">Zero your inbox</string>
+    <string name="catalog_preset_10054_name" tools:ignore="MissingTranslation">Deep cleaning</string>
+    <string name="catalog_preset_10054_description" tools:ignore="MissingTranslation">Clean every corner of your home</string>
+    <string name="catalog_preset_10058_name" tools:ignore="MissingTranslation">Do dishes immediately</string>
+    <string name="catalog_preset_10058_description" tools:ignore="MissingTranslation">Keep dishes clean, not in the sink</string>
+    <string name="catalog_preset_10060_name" tools:ignore="MissingTranslation">Gardening</string>
+    <string name="catalog_preset_10060_description" tools:ignore="MissingTranslation">Work on your green wonderland</string>
+    <string name="catalog_preset_10061_name" tools:ignore="MissingTranslation">Do your laundry</string>
+    <string name="catalog_preset_10061_description" tools:ignore="MissingTranslation">Get smells and stains out</string>
+    <string name="catalog_preset_10062_name" tools:ignore="MissingTranslation">Refresh fridge</string>
+    <string name="catalog_preset_10062_description" tools:ignore="MissingTranslation">Organize it before anything spoils</string>
+    <string name="catalog_preset_10063_name" tools:ignore="MissingTranslation">Make donations</string>
+    <string name="catalog_preset_10063_description" tools:ignore="MissingTranslation">What you don\'t want may be what others need</string>
+    <string name="catalog_preset_30005_name" tools:ignore="MissingTranslation">Watch a movie</string>
+    <string name="catalog_preset_30005_description" tools:ignore="MissingTranslation">Get yourself a film therapy</string>
+    <string name="catalog_preset_10040_name" tools:ignore="MissingTranslation">Learn a new language</string>
+    <string name="catalog_preset_10040_description" tools:ignore="MissingTranslation">Deepen your connection to other cultures</string>
+    <string name="catalog_preset_10041_name" tools:ignore="MissingTranslation">Learn a new musical instrument</string>
+    <string name="catalog_preset_10041_description" tools:ignore="MissingTranslation">Run your fingers through your soul</string>
+    <string name="catalog_preset_10042_name" tools:ignore="MissingTranslation">Board games with friends</string>
+    <string name="catalog_preset_10042_description" tools:ignore="MissingTranslation">More than just fun and games</string>
+    <string name="catalog_preset_10043_name" tools:ignore="MissingTranslation">Draw/paint something</string>
+    <string name="catalog_preset_10043_description" tools:ignore="MissingTranslation">Find your inner van Gogh</string>
+    <string name="catalog_preset_10044_name" tools:ignore="MissingTranslation">Take a photo</string>
+    <string name="catalog_preset_10044_description" tools:ignore="MissingTranslation">Record it as lifetime memories</string>
+    <string name="catalog_preset_10045_name" tools:ignore="MissingTranslation">Time for self-care</string>
+    <string name="catalog_preset_10045_description" tools:ignore="MissingTranslation">Take time to nourish your body properly</string>
+    <string name="catalog_preset_10046_name" tools:ignore="MissingTranslation">DIY</string>
+    <string name="catalog_preset_10046_description" tools:ignore="MissingTranslation">Boost your creativity</string>
+    <string name="catalog_preset_10047_name" tools:ignore="MissingTranslation">Enjoy podcasts</string>
+    <string name="catalog_preset_10047_description" tools:ignore="MissingTranslation">Pick an episode you get hooked</string>
+    <string name="catalog_preset_10048_name" tools:ignore="MissingTranslation">Publish a new post</string>
+    <string name="catalog_preset_10048_description" tools:ignore="MissingTranslation">Each moment is worth sharing</string>
+    <string name="catalog_preset_10080_name" tools:ignore="MissingTranslation">Karaoke</string>
+    <string name="catalog_preset_10080_description" tools:ignore="MissingTranslation">Singing time is bonding time</string>
+    <string name="catalog_preset_10033_name" tools:ignore="MissingTranslation">Say \'thank you\'</string>
+    <string name="catalog_preset_10033_description" tools:ignore="MissingTranslation">Begin each day with a grateful heart</string>
+    <string name="catalog_preset_10034_name" tools:ignore="MissingTranslation">Greet with a smile</string>
+    <string name="catalog_preset_10034_description" tools:ignore="MissingTranslation">Learn the universal language of kindness</string>
+    <string name="catalog_preset_10036_name" tools:ignore="MissingTranslation">Share moments</string>
+    <string name="catalog_preset_10036_description" tools:ignore="MissingTranslation">Happiness is only real when shared</string>
+    <string name="catalog_preset_10037_name" tools:ignore="MissingTranslation">Call family/friends</string>
+    <string name="catalog_preset_10037_description" tools:ignore="MissingTranslation">Pick up the phone now and say something</string>
+    <string name="catalog_preset_10086_name" tools:ignore="MissingTranslation">Praise others</string>
+    <string name="catalog_preset_10086_description" tools:ignore="MissingTranslation">Free of cost to spread joy around you</string>
+    <string name="catalog_preset_10031_name" tools:ignore="MissingTranslation">Get out of your comfort zone</string>
+    <string name="catalog_preset_10031_description" tools:ignore="MissingTranslation">Set yourself a challenge and achieve it</string>
+    <string name="catalog_preset_10053_name" tools:ignore="MissingTranslation">Home cooking</string>
+    <string name="catalog_preset_10053_description" tools:ignore="MissingTranslation">Eat healthy while saving money</string>
+    <string name="catalog_preset_30006_name" tools:ignore="MissingTranslation">Make a vlog</string>
+    <string name="catalog_preset_30006_description" tools:ignore="MissingTranslation">Press the start button to record your true life</string>
+    <string name="catalog_preset_30003_name" tools:ignore="MissingTranslation">Plan to travel</string>
+    <string name="catalog_preset_30003_description" tools:ignore="MissingTranslation">See the world and reboot your life</string>
+    <string name="catalog_preset_10084_name" tools:ignore="MissingTranslation">Meet new people</string>
+    <string name="catalog_preset_10084_description" tools:ignore="MissingTranslation">Get out of your shell and fill your mind with new ideas</string>
+    <string name="catalog_preset_10030_name" tools:ignore="MissingTranslation">Be thankful</string>
+    <string name="catalog_preset_10030_description" tools:ignore="MissingTranslation">Write down three things you feel grateful for</string>
+    <string name="catalog_preset_30007_name" tools:ignore="MissingTranslation">Be a volunteer</string>
+    <string name="catalog_preset_30007_description" tools:ignore="MissingTranslation">The secret to happiness is helping others</string>
+    <string name="catalog_preset_30002_name" tools:ignore="MissingTranslation">Try a new recipe</string>
+    <string name="catalog_preset_30002_description" tools:ignore="MissingTranslation">Give a new taste a try</string>
+    <string name="catalog_preset_10049_name" tools:ignore="MissingTranslation">Create shopping lists</string>
+    <string name="catalog_preset_10049_description" tools:ignore="MissingTranslation">Planning before spending</string>
+    <string name="catalog_preset_10050_name" tools:ignore="MissingTranslation">Check membership subscriptions</string>
+    <string name="catalog_preset_10050_description" tools:ignore="MissingTranslation">Click \'unsubscribe\' when it feel unnecessary</string>
+    <string name="catalog_preset_10052_name" tools:ignore="MissingTranslation">Budget in \'fun money\'</string>
+    <string name="catalog_preset_10052_description" tools:ignore="MissingTranslation">Give yourself a budget line for fun</string>
+    <string name="catalog_preset_10085_name" tools:ignore="MissingTranslation">Save money</string>
+    <string name="catalog_preset_10085_description" tools:ignore="MissingTranslation">A financial \'backstop\' for life\'s uncertainties</string>
+    <string name="catalog_preset_10068_name" tools:ignore="MissingTranslation">Walking the dog</string>
+    <string name="catalog_preset_10068_description" tools:ignore="MissingTranslation">You never have to walk alone</string>
+    <string name="catalog_preset_10069_name" tools:ignore="MissingTranslation">Prepare your pet a meal</string>
+    <string name="catalog_preset_10069_description" tools:ignore="MissingTranslation">Your lovely wants it!</string>
+    <string name="catalog_preset_10070_name" tools:ignore="MissingTranslation">Bathe your pet</string>
+    <string name="catalog_preset_10070_description" tools:ignore="MissingTranslation">Wash away its troubles with some bubbles</string>
+    <string name="catalog_preset_10071_name" tools:ignore="MissingTranslation">Update pet daily</string>
+    <string name="catalog_preset_10071_description" tools:ignore="MissingTranslation">Make your pet Instagram famous</string>
+    <string name="catalog_preset_10094_name" tools:ignore="MissingTranslation">No public gathering</string>
+    <string name="catalog_preset_10094_description" tools:ignore="MissingTranslation">Remind yourself to maintain social distance</string>
+    <string name="catalog_preset_10065_name" tools:ignore="MissingTranslation">Wear a mask</string>
+    <string name="catalog_preset_10065_description" tools:ignore="MissingTranslation">Simple but can save your life</string>
+</resources>

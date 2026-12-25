@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="ri_icon_all">すべて</string>
+  <string name="ri_icon_popular">人気</string>
+  <string name="ri_icon_lifestyle">ライフスタイル</string>
+  <string name="ri_icon_health">健康</string>
+  <string name="ri_icon_diet">食事</string>
+  <string name="ri_icon_negative">悪習慣</string>
+  <string name="ri_icon_hobby">趣味</string>
+  <string name="ri_icon_efficiency">効率</string>
+  <string name="ri_icon_relationship">関係</string>
+  <string name="ri_pause_archive">一時停止＆アーカイブ</string>
+  <string name="ri_delete_confirm">この習慣を削除してよろしいですか？</string>
+  <string name="ri_delete_recorded">この習慣は以前にもしたことがあります。この習慣を削除すると、これまでの努力が無駄になり、データが復元できなくなります。</string>
+  <string name="ri_delete_empty">あなたはこの習慣をしたことがありません。習慣を削除すると、ただ習慣リストから削除されます。</string>
+</resources>

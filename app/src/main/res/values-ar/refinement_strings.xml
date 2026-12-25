@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="ri_icon_all">الكل</string>
+  <string name="ri_icon_popular">شائعة</string>
+  <string name="ri_icon_lifestyle">أسلوب الحياة</string>
+  <string name="ri_icon_health">الصحة</string>
+  <string name="ri_icon_diet">الحمية الغذائية</string>
+  <string name="ri_icon_negative">سلبي</string>
+  <string name="ri_icon_hobby">الهواية</string>
+  <string name="ri_icon_efficiency">الكفاءة</string>
+  <string name="ri_icon_relationship">العلاقة</string>
+  <string name="ri_pause_archive">إيقاف مؤقت وأرشفة</string>
+  <string name="ri_delete_confirm">هل أنت متأكد أنك تريد حذف هذه العادة؟</string>
+  <string name="ri_delete_recorded">لقد قمت بهذه العادة من قبل. حذف هذه العادة سيجعل كل جهودك السابقة تذهب سدى ولا يمكن استعادة البيانات.</string>
+  <string name="ri_delete_empty">أنت لم تقم بهذه العادة من قبل. حذف العادة سيؤدي ببساطة إلى إزالتها من قائمة عاداتك.</string>
+</resources>

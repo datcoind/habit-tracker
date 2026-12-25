@@ -1,0 +1,450 @@
+[
+  {
+    "id": 1,
+    "title": "Energy-boosting morning routine",
+    "description": "The morning is a great time to set the tone for the rest of your day. By following this scientifically designed schedule, you will be on the right path to activate your body energy and get everything organized properly.",
+    "image": "ref_img_journey_s1_morning",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Drink water first thing",
+        "description": "Rehydrate your body right after you get up",
+        "icon": "ref_habit_icon_59"
+      },
+      {
+        "title": "Prepare yourself a healthy breakfast",
+        "description": "Provide your body and brain with fuel",
+        "icon": "ref_habit_icon_50"
+      },
+      {
+        "title": "A quick exercise/stretch",
+        "description": "Or just simply stretch your arms to boost your energy",
+        "icon": "ref_habit_icon_12"
+      },
+      {
+        "title": "Make today's To-Do list",
+        "description": "Get organized for a productive day",
+        "icon": "ref_habit_icon_76"
+      },
+      {
+        "title": "Smile to yourself",
+        "description": "Boost your mood and get confident",
+        "icon": "ref_habit_icon_39"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Bedtime ritual for a sweet sleep",
+    "description": "Relaxing sleep rituals are proven to significantly overcome sleep disorders and stress overload. They also allow moments for deep family interactions. Before bed, try to prepare yourself mentally and physically for a night of restful sleep.",
+    "image": "ref_img_journey_s3_sleep",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Limit caffeine intake",
+        "description": "Over 400mg caffeine a day can lead to anxiety and insomnia",
+        "icon": "ref_habit_icon_49"
+      },
+      {
+        "title": "Low mental efforts before bedtime",
+        "description": "No complicated thinking or gaming within the 30 minutes before sleep",
+        "icon": "ref_habit_icon_18"
+      },
+      {
+        "title": "Limit screen time at bedtime",
+        "description": "Fall asleep faster and improve sleep quality",
+        "icon": "ref_habit_icon_6"
+      },
+      {
+        "title": "Prepare clothes for tomorrow",
+        "description": "Make your tomorrow go more smoothly",
+        "icon": "ref_habit_icon_171"
+      },
+      {
+        "title": "Practice breath/meditation",
+        "description": "Try deep breath exercise or meditation before sleep",
+        "icon": "ref_habit_icon_17"
+      },
+      {
+        "title": "Say good night",
+        "description": "Say good night to yourself or your family",
+        "icon": "ref_habit_icon_95"
+      },
+      {
+        "title": "Track your sleep",
+        "description": "Know your sleep pattern using sleep tracker apps",
+        "icon": "ref_habit_icon_55"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Walk everyday for health",
+    "description": "As an ideal low-impact exercise suitable for all fitness levels, walking offers numerous benefits for both heart and muscle strength. Begin with this journey, turn your normal walking into a fitness stride.",
+    "image": "ref_img_journey_s4_walk",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Drink enough water",
+        "description": "Help your muscles work efficiently",
+        "icon": "ref_habit_icon_59"
+      },
+      {
+        "title": "Walk",
+        "description": "Keep up your pace speed!",
+        "icon": "ref_habit_icon_4"
+      },
+      {
+        "title": "Warm up",
+        "description": "Avoid joint and muscle injuries",
+        "icon": "ref_habit_icon_12"
+      },
+      {
+        "title": "Stretch",
+        "description": "Reduce the chance of muscle soreness",
+        "icon": "ref_habit_icon_2"
+      },
+      {
+        "title": "Prepare music or podcast",
+        "description": "Find something to listen to",
+        "icon": "ref_habit_icon_30"
+      },
+      {
+        "title": "Take a photo",
+        "description": "Record today's scene with a photo",
+        "icon": "ref_habit_icon_24"
+      },
+      {
+        "title": "Rest",
+        "description": "Rest your body and restore strength",
+        "icon": "ref_habit_icon_18"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Keep fit at the office",
+    "description": "Moving instead of sitting really makes a difference as it wakes your brain up and gets those creative, productive juices flowing again. Take advantage of fragmented time and just get moving!",
+    "image": "ref_img_journey_s2_office",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Avoid long-time sitting",
+        "description": "Stand up every hour to activate lower body",
+        "icon": "ref_habit_icon_51"
+      },
+      {
+        "title": "Stretch shoulders & spine often",
+        "description": "Relieve muscle tension and fix posture",
+        "icon": "ref_habit_icon_12"
+      },
+      {
+        "title": "Drink enough water",
+        "description": "Most people drinks 8 cups a day",
+        "icon": "ref_habit_icon_59"
+      },
+      {
+        "title": "Relax eyes regularly",
+        "description": "Alleviate eye strain and protect eyesight",
+        "icon": "ref_habit_icon_1"
+      },
+      {
+        "title": "Limit caffeine intake",
+        "description": "Replace your second cup of coffee with tea",
+        "icon": "ref_habit_icon_49"
+      },
+      {
+        "title": "Stand to work for a while",
+        "description": "Help you concentrate and focus better",
+        "icon": "ref_habit_icon_19"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Less phone, more progress",
+    "description": "Technology addiction does have a power-off button if you scientifically limit your screen time. Don't be the slave of your phone. Push yourself back to be focused and engaged in real-life conversations.",
+    "image": "ref_img_journey_s9_phone",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Lock your phone during work",
+        "description": "Stay focused to be productive",
+        "icon": "ref_habit_icon_173"
+      },
+      {
+        "title": "Turn off unnecessary notifications",
+        "description": "Don't get distracted",
+        "icon": "ref_habit_icon_174"
+      },
+      {
+        "title": "Delete distracting apps",
+        "description": "Stop them from hijacking your time",
+        "icon": "ref_habit_icon_180"
+      },
+      {
+        "title": "Schedule your day",
+        "description": "Use your time efficiently throughout the day",
+        "icon": "ref_habit_icon_73"
+      },
+      {
+        "title": "Stop mindless scrolling",
+        "description": "Reduce the time on your phone",
+        "icon": "ref_habit_icon_6"
+      },
+      {
+        "title": "Don't bring phone to bed",
+        "description": "Never stay up playing on the phone",
+        "icon": "ref_habit_icon_18"
+      },
+      {
+        "title": "Engage more offline communication",
+        "description": "Get more face to face interactions",
+        "icon": "ref_habit_icon_164"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Say goodbye to sugar",
+    "description": "Why quit sugar? It is proved that kicking a sugar habit racks up some amazing health benefits, from younger-looking skin to overall body health. Challenge yourself to a sugar-free in 30 days and see what will happen in your body!",
+    "image": "ref_img_journey_s8_sugar",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Pack & lock sugary food",
+        "description": "Make it hard to get for no sugar days",
+        "icon": "ref_habit_icon_62"
+      },
+      {
+        "title": "Prepare no sugar diet",
+        "description": "Find delicious recipes without sugar",
+        "icon": "ref_habit_icon_71"
+      },
+      {
+        "title": "Replace dessert with healthy snacks",
+        "description": "Satisfy a sweet tooth without added sugar",
+        "icon": "ref_habit_icon_64"
+      },
+      {
+        "title": "No sugar day",
+        "description": "Don't eat any added sugar",
+        "icon": "ref_habit_icon_110"
+      },
+      {
+        "title": "Avoid sugar binges",
+        "description": "Manage your sugar cravings",
+        "icon": "ref_habit_icon_111"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Meditation for peace of mind",
+    "description": "Meditation connects your internal space and external world with a private and secure link. Ease meditation into your daily life with this safe and simple routine, to reach your innermost feelings and bring them healing.",
+    "image": "ref_img_journey_s5_meditation",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Meditation",
+        "description": "A journey to peace and happiness",
+        "icon": "ref_habit_icon_17"
+      },
+      {
+        "title": "Keep a meditation journal",
+        "description": "Build clarity about your experience",
+        "icon": "ref_habit_icon_73"
+      },
+      {
+        "title": "Full body stretch",
+        "description": "Connect your mind and body",
+        "icon": "ref_habit_icon_2"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Fasting to lose weight easily",
+    "description": "Intermittent fasting leads to the most efficient weight loss. As your glycogen depletes, your body switches to ketosis, the fat-burning mode of your body. Start now to build the most natural and safest lifestyle to lose weight in 30 days.",
+    "image": "ref_img_journey_s10_fasting",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Eating period",
+        "description": "Eat normally but avoid overeating",
+        "icon": "ref_habit_icon_52"
+      },
+      {
+        "title": "Fasting period",
+        "description": "Only water, coffee and tea with no sugar & milk",
+        "icon": "ref_habit_icon_50"
+      },
+      {
+        "title": "Drink plenty of water",
+        "description": "Promote a feeling of fullness",
+        "icon": "ref_habit_icon_57"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Happy life with furry friends",
+    "description": "Furry friends, our most loyal companions in busy life who always give us unconditional emotional supports and break our social isolation. Learn the right way to keep them happy and healthy because you're their whole life.",
+    "image": "ref_img_journey_s7_furry",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Walk your dog",
+        "description": "Great for both you and your dog's health",
+        "icon": "ref_habit_icon_74"
+      },
+      {
+        "title": "Feeding at regular times",
+        "description": "Keep its digestive system regular",
+        "icon": "ref_habit_icon_178"
+      },
+      {
+        "title": "Clean up poop",
+        "description": "Poop is an indicator of your dog's health",
+        "icon": "ref_habit_icon_70"
+      },
+      {
+        "title": "Give reward treats",
+        "description": "Keep your dog focused on training",
+        "icon": "ref_habit_icon_181"
+      },
+      {
+        "title": "Bathe your dog",
+        "description": "Keep your dog's coat and skin healthy",
+        "icon": "ref_habit_icon_179"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Increase productivity at work",
+    "description": "Everyone has the same 24 hours, but what you 'CHOOSE' to do makes a difference. Try incorporating these smart habits to efficiently schedule your tasks by priority and make the most of your time!",
+    "image": "ref_img_journey_s6_work",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Make a To-Do list",
+        "description": "Make sure not to forget important tasks",
+        "icon": "ref_habit_icon_73"
+      },
+      {
+        "title": "Prioritize your tasks",
+        "description": "Complete tasks in order of importance",
+        "icon": "ref_habit_icon_86"
+      },
+      {
+        "title": "Lock your phone during work",
+        "description": "Stay focused to be productive",
+        "icon": "ref_habit_icon_6"
+      },
+      {
+        "title": "Relax eyes regularly",
+        "description": "Alleviate eye strain and protect eyesight",
+        "icon": "ref_habit_icon_1"
+      },
+      {
+        "title": "Zero to-do list",
+        "description": "Clear inbox and to-do list before today ends",
+        "icon": "ref_habit_icon_71"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Self confidence booster",
+    "description": "Being confident is not only the key to success in personal and professional life, but also the foundation of the body and psychological health. Simple but killer actions in this journey will help you find self-confidence shortcuts.",
+    "image": "ref_img_journey_s11_confidence",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Dress appropriately",
+        "description": "Feel good and presentable about yourself",
+        "icon": "ref_habit_icon_171"
+      },
+      {
+        "title": "Get prepared before going out",
+        "description": "Think about the to-do list and get prepared for what you'll encounter",
+        "icon": "ref_habit_icon_71"
+      },
+      {
+        "title": "Praise yourself",
+        "description": "Write down 3 things that you did well today before sleep",
+        "icon": "ref_habit_icon_80"
+      },
+      {
+        "title": "Keep your back straight",
+        "description": "Stand tall to become attractive",
+        "icon": "ref_habit_icon_61"
+      },
+      {
+        "title": "Speak slowly",
+        "description": "Slow, but clear, steady and confident",
+        "icon": "ref_habit_icon_189"
+      },
+      {
+        "title": "Smile to a stranger",
+        "description": "Be kinder to the world, the world will be kinder to you",
+        "icon": "ref_habit_icon_96"
+      },
+      {
+        "title": "Stop comparing yourself to others",
+        "description": "Instead, try self-comparison with the last time you faced the same task",
+        "icon": "ref_habit_icon_128"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Relief stress in tough situations",
+    "description": "Find out your stress sources to know yourself better. Acknowledge the tough situation as a part of real life. Don't try to stay in denial and try to face them with potential solutions. You'll find it has never been this easy to get rid of your anxiety.",
+    "image": "ref_img_journey_s12_stress",
+    "days": 30,
+    "tasks": [
+      {
+        "title": "Write down stressful factors",
+        "description": "Both inner and outer factors that make you anxious",
+        "icon": "ref_habit_icon_78"
+      },
+      {
+        "title": "Think about the worst situations",
+        "description": "Even if it happens, the sun always rises",
+        "icon": "ref_habit_icon_16"
+      },
+      {
+        "title": "Solutions brainstorm",
+        "description": "There should be some way you can go through",
+        "icon": "ref_habit_icon_191"
+      },
+      {
+        "title": "No more thinking about stresses",
+        "description": "Lock up the 'Stresses list'",
+        "icon": "ref_habit_icon_39"
+      },
+      {
+        "title": "Limit caffeine intake",
+        "description": "Over 400mg caffeine a day can lead to anxiety and insomnia",
+        "icon": "ref_habit_icon_49"
+      },
+      {
+        "title": "Keep body activated",
+        "description": "Quick exercise, walking, running or just a simple stretching",
+        "icon": "ref_habit_icon_12"
+      },
+      {
+        "title": "Practice breath/meditation",
+        "description": "Try deep breath exercise or meditation before sleep",
+        "icon": "ref_habit_icon_198"
+      },
+      {
+        "title": "Check the list again",
+        "description": "Cross out the factors that not worry you any more",
+        "icon": "ref_habit_icon_195"
+      }
+    ]
+  }
+]

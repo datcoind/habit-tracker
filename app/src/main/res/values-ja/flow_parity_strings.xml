@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="flow_continue_tracking">追跡を続ける</string>
+  <string name="flow_key_results">主な結果</string>
+  <string name="flow_more_expect">さらに期待できること</string>
+  <string name="flow_personalized">あなた専用の旅</string>
+  <string name="flow_stage1">適応性評価</string>
+  <string name="flow_stage1_desc">シンプルで簡単に始められるタスクにより、初期段階で新しい習慣を確立し、困難を克服する方法を見つけることができます。</string>
+  <string name="flow_stage2">習慣づくりの21日ルール</string>
+  <string name="flow_stage2_desc">新しい習慣を身につけるには、通常21日間かかります。科学的に設計されたルーティンで、より簡単に継続することができます。</string>
+  <string name="flow_stage3">習慣を固める週</string>
+  <string name="flow_stage3_desc">新しいライフスタイルを形成してからの最後の1週間は、築き上げた習慣を定着させるのに役立ちます。</string>
+  <string name="flow_stage4">旅の終わり</string>
+  <string name="flow_stage4_desc">旅を再スタートさせて、習慣を固めたり、新しい旅にチャレンジしたりすることができます。</string>
+  <string name="flow_tutorial_habit">あなたの最初の習慣</string>
+  <string name="flow_tutorial_habit_desc">習慣はここにリストアップされ、時間ごとに分類されます。</string>
+  <string name="flow_tutorial_check">チェックして習慣を終了</string>
+  <string name="flow_tutorial_check_desc">チェックボックスをタップして習慣を終了します。</string>
+  <string name="flow_tutorial_done">完了としてマーク</string>
+  <string name="flow_tutorial_more">その他アクション</string>
+  <string name="flow_tutorial_more_desc">さらに多くのアクションを見るには「...」ボタンをタップします。</string>
+  <string name="flow_tutorial_undo">元に戻す</string>
+  <string name="flow_tutorial_undo_desc">誤操作しても元に戻すことができます。</string>
+  <string name="flow_tutorial_skip">チュートリアルをスキップ</string>
+  <string name="flow_result2">スマートリマインダーで生活を整える</string>
+  <string name="flow_result3">科学的に設計された旅に参加</string>
+  <string name="flow_generating">あなたの習慣プランを生成中...</string>
+</resources>

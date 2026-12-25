@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name" translatable="false">Base Code</string>
+
+    <string name="text_language">Language</string>
+    <string name="text_rate_us">Rate Us</string>
+
+    <string name="text_title_onboarding_1">1</string>
+    <string name="text_title_onboarding_2">2</string>
+    <string name="text_title_onboarding_3">3</string>
+    <string name="text_des_onboarding_1">1</string>
+    <string name="text_des_onboarding_2">2</string>
+    <string name="text_des_onboarding_3">3</string>
+
+    <string name="text_exit_app">Exit App?</string>
+    <string name="text_exit_app_content">Are you sure you want to exit app?</string>
+    <string name="text_quit">Quit</string>
+    <string name="text_cancel">Cancel</string>
+
+    <string name="text_feedback_title">Tell us what’s on your mind</string>
+    <string name="text_feedback_des">Help us make it better</string>
+    <string name="text_feedback_des_1">App crashes frequently</string>
+    <string name="text_feedback_des_2">I don’t understand how it works</string>
+    <string name="text_feedback_des_3">Too many ads</string>
+    <string name="text_feedback_des_4">Not user-friendly interface</string>
+    <string name="text_feedback_des_5">Other</string>
+    <string name="text_feedback_hint">Start your feedback here</string>
+    <string name="text_give_feedback">Give Feedback</string>
+    <string name="text_later">Later</string>
+
+    <string name="text_rate_app_title">Love the Lighting?</string>
+    <string name="text_rate_app_des">Help us improve with your feedback</string>
+    <string name="text_ok">OK</string>
+
+    <string name="text_thanks_for_your_feedback">Thanks for your feedback</string>
+    <string name="text_thanks_feedback_des">We really appreciate you talking the time to share.</string>
+    <string name="text_sure">Sure!</string>
+    <string name="text_close">Continue</string>
+    <string name="text_next">Next</string>
+    <string name="text_privacy_options">Privacy choices</string>
+</resources>

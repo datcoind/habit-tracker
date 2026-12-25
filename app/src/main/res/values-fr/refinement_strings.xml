@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="ri_icon_all">Tous</string>
+  <string name="ri_icon_popular">Populaire</string>
+  <string name="ri_icon_lifestyle">Style de vie</string>
+  <string name="ri_icon_health">Santé</string>
+  <string name="ri_icon_diet">Régime</string>
+  <string name="ri_icon_negative">Négative</string>
+  <string name="ri_icon_hobby">Loisir</string>
+  <string name="ri_icon_efficiency">Efficacité</string>
+  <string name="ri_icon_relationship">Relation</string>
+  <string name="ri_pause_archive">Mettre en pause et archiver</string>
+  <string name="ri_delete_confirm">Voulez-vous vraiment supprimer cette habitude ?</string>
+  <string name="ri_delete_recorded">Vous avez effectué cette habitude auparavant. Supprimer cette habitude fera tomber tous vos efforts précédents en vain et les données ne pourront pas être restaurées.</string>
+  <string name="ri_delete_empty">"Vous n'avez pas encore effectué cette habitude. Supprimer l'habitude la retira simplement de votre liste d'habitudes."</string>
+</resources>

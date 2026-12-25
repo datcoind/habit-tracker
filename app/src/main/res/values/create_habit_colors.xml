@@ -1,0 +1,24 @@
+<resources>
+  <color name="ch_color_0">#4180ff</color>
+  <color name="ch_color_1">#ffb826</color>
+  <color name="ch_color_2">#34afec</color>
+  <color name="ch_color_3">#5757e7</color>
+  <color name="ch_color_4">#cc4545</color>
+  <color name="ch_color_5">#3c8439</color>
+  <color name="ch_color_6">#2ea8b6</color>
+  <color name="ch_color_7">#ff7b49</color>
+  <color name="ch_color_8">#f6be29</color>
+  <color name="ch_color_9">#98bb2e</color>
+  <color name="ch_color_10">#80bfff</color>
+  <color name="ch_color_11">#8e6afb</color>
+  <color name="ch_color_12">#f66b55</color>
+  <color name="ch_color_13">#e16e87</color>
+  <color name="ch_color_14">#1a9a69</color>
+  <color name="ch_color_15">#cbaf60</color>
+  <color name="ch_color_16">#366a9b</color>
+  <color name="ch_color_17">#598cbc</color>
+  <color name="ch_color_18">#cca290</color>
+  <color name="ch_color_19">#947c72</color>
+  <color name="ch_finished_bg">#313746</color>
+  <color name="ch_icon_muted">#9C9FA8</color>
+</resources>

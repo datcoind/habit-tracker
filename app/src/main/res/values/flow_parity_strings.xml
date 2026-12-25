@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+  <string name="flow_continue_tracking">Keep Tracking</string>
+  <string name="flow_key_results">Key results</string>
+  <string name="flow_more_expect">More to expect</string>
+  <string name="flow_personalized">Your personalized journey</string>
+  <string name="flow_stage1">Adaptiveness assessment</string>
+  <string name="flow_stage1_desc">Simple and easy-starting tasks help you find how to establish new habits and overcome difficulties in the initial stage.</string>
+  <string name="flow_stage2">Habit Building: The 21-Day Rule</string>
+  <string name="flow_stage2_desc">Forming a new habit usually takes 21 days. Scientifically designed routines will help you keep at it more easily.</string>
+  <string name="flow_stage3">Consolidating week</string>
+  <string name="flow_stage3_desc">"After the formation of a new lifestyle, a final week will help you consolidate what you've successfully built."</string>
+  <string name="flow_stage4">Finish the journey</string>
+  <string name="flow_stage4_desc">Restart this journey to firm it again or challenge a new one.</string>
+  <string name="flow_tutorial_habit">Your first habit</string>
+  <string name="flow_tutorial_habit_desc">Your habits will be listed here and categorized by time.</string>
+  <string name="flow_tutorial_check">Check to finish a habit</string>
+  <string name="flow_tutorial_check_desc">Tap the check box to finish a habit.</string>
+  <string name="flow_tutorial_done">Mark as DONE</string>
+  <string name="flow_tutorial_more">More actions</string>
+  <string name="flow_tutorial_more_desc">"Tap the '...'button to find more actions."</string>
+  <string name="flow_tutorial_undo">Undo</string>
+  <string name="flow_tutorial_undo_desc">You can undo the action after mishandling.</string>
+  <string name="flow_tutorial_skip">Skip tutorial</string>
+  <string name="flow_result2">Regulate your life with smart reminders</string>
+  <string name="flow_result3">Join scientifically designed journeys</string>
+  <string name="flow_generating">Generating your habit plan...</string>
+  <string name="flow_added_note" tools:ignore="MissingTranslation">Add a note</string>
+  <string name="flow_restore" tools:ignore="MissingTranslation">Restore existing data</string>
+  <string name="flow_already_user" tools:ignore="MissingTranslation">Already using the app?</string>
+  <string name="flow_or_custom" tools:ignore="MissingTranslation">Or type your own</string>
+  <string name="flow_statistics" tools:ignore="MissingTranslation">Statistics</string>
+  <string name="flow_view_all" tools:ignore="MissingTranslation">View all</string>
+  <string name="flow_daily_history" tools:ignore="MissingTranslation">Daily history</string>
+  <string name="flow_days_1" tools:ignore="MissingTranslation">DAY 1–7</string>
+  <string name="flow_days_2" tools:ignore="MissingTranslation">DAY 8–21</string>
+  <string name="flow_days_3" tools:ignore="MissingTranslation">DAY 22–30</string>
+  <string name="flow_details" tools:ignore="MissingTranslation">Details</string>
+  <string name="flow_overview" tools:ignore="MissingTranslation">Overview</string>
+  <string name="flow_day_tasks" tools:ignore="MissingTranslation">Day %1$d · Tasks</string>
+  <string name="flow_tutorial_done_desc" tools:ignore="MissingTranslation">Choose Finish to record your progress. You can also use the timer to track your goal.</string>
+</resources>

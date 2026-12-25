@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ht_missed">فائتة</string>
+    <string name="ht_finished">انتهى</string>
+    <string name="ht_skipped">متخطاة</string>
+    <string name="ht_extra_optional">افعلها أكثر إذا كنت تريد ذلك!</string>
+    <string name="ht_period_remaining">اغتنم بقية هذا الأسبوع!</string>
+    <string name="ht_encouragement">يمكنك أن تفعلها!</string>
+    <string name="ht_today"> اليوم</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="flow_continue_tracking">Продолжить отслеживание</string>
+  <string name="flow_key_results">Основные результаты</string>
+  <string name="flow_more_expect">Дальнейшие ожидания</string>
+  <string name="flow_personalized">Ваш личный путь</string>
+  <string name="flow_stage1">Оценка адаптивности</string>
+  <string name="flow_stage1_desc">Эти простые, не требующие сверхусилий задачи помогут вам узнать, как выработать новые привычки и преодолеть трудности на начальной стадии.</string>
+  <string name="flow_stage2">Выработка привычек: правило 21 дня</string>
+  <string name="flow_stage2_desc">На формирование новой привычки обычно уходит 21 день. Процедуры, разработанные с использованием научного подхода, помогут вам проще войти в ритм.</string>
+  <string name="flow_stage3">Неделя на закрепление</string>
+  <string name="flow_stage3_desc">После формирования нового образа жизни финальная неделя поможет вам закрепить то, что вы успешно наработали.</string>
+  <string name="flow_stage4">Окончание путешествия</string>
+  <string name="flow_stage4_desc">Повторите этот путь, чтобы еще больше закрепить свои достижения, или поставьте перед собой новую задачу.</string>
+  <string name="flow_tutorial_habit">Ваша первая привычка</string>
+  <string name="flow_tutorial_habit_desc">Здесь будут перечислены ваши привычки с указанием времени.</string>
+  <string name="flow_tutorial_check">Поставьте флажок, чтобы завершить привычку</string>
+  <string name="flow_tutorial_check_desc">Коснитесь флажка, чтобы завершить привычку</string>
+  <string name="flow_tutorial_done">Отметить как ГОТОВО</string>
+  <string name="flow_tutorial_more">Другие действия</string>
+  <string name="flow_tutorial_more_desc">Коснитесь кнопки \"...\" для дополнительных действий.</string>
+  <string name="flow_tutorial_undo">Отменить</string>
+  <string name="flow_tutorial_undo_desc">Вы можете отменить случайно помеченное действие.</string>
+  <string name="flow_tutorial_skip">Пропустить обучение</string>
+  <string name="flow_result2">Регулируйте свою жизнь с помощью умных напоминаний</string>
+  <string name="flow_result3">Отправляйтесь в научно разработанный путь</string>
+  <string name="flow_generating">Создаем ваш план привычек...</string>
+</resources>

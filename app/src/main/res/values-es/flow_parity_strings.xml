@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="flow_continue_tracking">Continuar seguimiento</string>
+  <string name="flow_key_results">Resultados clave</string>
+  <string name="flow_more_expect">Qué más puedes esperar</string>
+  <string name="flow_personalized">Tu viaje personalizado</string>
+  <string name="flow_stage1">Evaluación de la adaptabilidad</string>
+  <string name="flow_stage1_desc">Tareas sencillas y fáciles de poner en marcha que te ayudarán a descubrir cómo fijar nuevos hábitos y superar las dificultades en la etapa inicial.</string>
+  <string name="flow_stage2">Desarrollo de hábitos: regla de los 21 días</string>
+  <string name="flow_stage2_desc">Normalmente se tarda 21 días en configurar un nuevo hábito. Unas rutinas diseñadas científicamente te ayudarán a perseverar con mayor facilidad.</string>
+  <string name="flow_stage3">Semana de consolidación</string>
+  <string name="flow_stage3_desc">Tras configurar un nuevo estilo de vida, la última semana te ayudará a consolidar lo que has logrado desarrollar.</string>
+  <string name="flow_stage4">Fin del viaje</string>
+  <string name="flow_stage4_desc">Reanuda el viaje para reafirmarte en él o encara otro desafío</string>
+  <string name="flow_tutorial_habit">Tu primer hábito</string>
+  <string name="flow_tutorial_habit_desc">Tus hábitos aparecerán aquí categorizados por el tiempo.</string>
+  <string name="flow_tutorial_check">Marca para terminar un hábito</string>
+  <string name="flow_tutorial_check_desc">Toca la casilla para terminar un hábito.</string>
+  <string name="flow_tutorial_done">Marcar como LISTO</string>
+  <string name="flow_tutorial_more">Más acciones</string>
+  <string name="flow_tutorial_more_desc">Toca el botón \"...\" para buscar más acciones.</string>
+  <string name="flow_tutorial_undo">Deshacer</string>
+  <string name="flow_tutorial_undo_desc">Puedes deshacer la acción tras equivocarte.</string>
+  <string name="flow_tutorial_skip">Omitir tutorial</string>
+  <string name="flow_result2">Regula tu vida con recordatorios inteligentes</string>
+  <string name="flow_result3">Únete a viajes diseñados científicamente</string>
+  <string name="flow_generating">Generando tu plan de hábitos...</string>
+</resources>

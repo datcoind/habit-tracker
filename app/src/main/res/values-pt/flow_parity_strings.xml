@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="flow_continue_tracking">Continuar monitorando</string>
+  <string name="flow_key_results">Principais resultados</string>
+  <string name="flow_more_expect">O que mais esperar</string>
+  <string name="flow_personalized">Sua jornada personalizada</string>
+  <string name="flow_stage1">Avaliação da adaptabilidade</string>
+  <string name="flow_stage1_desc">Tarefas simples e fáceis lhe ajudam a descobrir como estabelecer novos hábitos e superar as dificuldades no estágio inicial.</string>
+  <string name="flow_stage2">Criando o hábito: regra dos 21 dias</string>
+  <string name="flow_stage2_desc">Criar um novo hábito geralmente leva 21 dias. Rotinas elaboradas cientificamente lhe ajudarão a mantê-lo mais facilmente.</string>
+  <string name="flow_stage3">Semana de consolidação</string>
+  <string name="flow_stage3_desc">Após a formação de um novo estilo de vida, uma semana final lhe ajudará a consolidar o que você construiu com sucesso.</string>
+  <string name="flow_stage4">Fim da jornada</string>
+  <string name="flow_stage4_desc">Reinicie esta jornada para consolidá-la ainda mais ou inicie um novo desafio.</string>
+  <string name="flow_tutorial_habit">Seu primeiro hábito</string>
+  <string name="flow_tutorial_habit_desc">Seus hábitos serão listados aqui e categorizados por horário.</string>
+  <string name="flow_tutorial_check">Selecione para marcar um hábito como concluído</string>
+  <string name="flow_tutorial_check_desc">Clique na caixa de seleção para marcar um hábito como concluído.</string>
+  <string name="flow_tutorial_done">Marcar como FEITO</string>
+  <string name="flow_tutorial_more">Mais ações</string>
+  <string name="flow_tutorial_more_desc">"Pressione este botão '...' para ver mais ações."</string>
+  <string name="flow_tutorial_undo">Desfazer</string>
+  <string name="flow_tutorial_undo_desc">Você pode desfazer a ação após cometer algum erro.</string>
+  <string name="flow_tutorial_skip">Pular o tutorial</string>
+  <string name="flow_result2">Organize sua vida com lembretes inteligentes</string>
+  <string name="flow_result3">Participe de jornadas projetadas cientificamente</string>
+  <string name="flow_generating">Gerando seu plano para criar o hábito...</string>
+</resources>

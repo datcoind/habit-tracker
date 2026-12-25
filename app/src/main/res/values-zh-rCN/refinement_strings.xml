@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="ri_icon_all">全部</string>
+  <string name="ri_icon_popular">人气</string>
+  <string name="ri_icon_lifestyle">生活方式</string>
+  <string name="ri_icon_health">健康</string>
+  <string name="ri_icon_diet">饮食</string>
+  <string name="ri_icon_negative">戒除类</string>
+  <string name="ri_icon_hobby">爱好</string>
+  <string name="ri_icon_efficiency">效率</string>
+  <string name="ri_icon_relationship">关系</string>
+  <string name="ri_pause_archive">暂停&amp;归档</string>
+  <string name="ri_delete_confirm">确定要删除此习惯吗？</string>
+  <string name="ri_delete_recorded">你之前为此习惯打过卡。删除此习惯将会使你以前的所有努力都白费，并且数据无法再恢复。</string>
+  <string name="ri_delete_empty">你还没有为此习惯打过卡。删除此习惯的话，该习惯将仅从你的习惯列表中被移除。</string>
+</resources>

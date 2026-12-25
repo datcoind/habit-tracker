@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="flow_continue_tracking">متابعة التعقب</string>
+  <string name="flow_key_results">النتائج الرئيسية</string>
+  <string name="flow_more_expect">المزيد لتتوقعه</string>
+  <string name="flow_personalized">رحلتك الشخصية</string>
+  <string name="flow_stage1">تقييم التكيف</string>
+  <string name="flow_stage1_desc">تساعدك المهام البسيطة والسهلة في العثور على طريقة تكوين عادات جديدة والتغلب على الصعوبات في المرحلة الأولية.</string>
+  <string name="flow_stage2">بناء العادة: قاعدة 21 يومًا</string>
+  <string name="flow_stage2_desc">عادة ما يستغرق تكوين عادة جديدة 21 يومًا. ستساعدك الإجراءات الروتينية المصممة علميًا على الاستمرار في ذلك بسهولة أكبر.</string>
+  <string name="flow_stage3">أسبوع الدمج</string>
+  <string name="flow_stage3_desc">بعد تشكيل نمط حياة جديد، سيساعدك الأسبوع الأخير على ترسيخ ما قمت ببنائه بنجاح.</string>
+  <string name="flow_stage4">إكمال الرحلة</string>
+  <string name="flow_stage4_desc">أعد هذه الرحلة لترسيخها مرة أخرى أو يمكنك تحدي رحلة جديدة.</string>
+  <string name="flow_tutorial_habit">عادتك الأولى</string>
+  <string name="flow_tutorial_habit_desc">سيتم سرد عاداتك هنا وتصنيفها حسب الوقت.</string>
+  <string name="flow_tutorial_check">ضع علامة لإكمال العادة</string>
+  <string name="flow_tutorial_check_desc">اضغط على مربع الاختيار لإكمال العادة.</string>
+  <string name="flow_tutorial_done">تمييز كمكتمل</string>
+  <string name="flow_tutorial_more">مزيد من الإجراءات</string>
+  <string name="flow_tutorial_more_desc">اضغط على زر \"...\" للعثور على مزيد من الإجراءات.</string>
+  <string name="flow_tutorial_undo">تراجع</string>
+  <string name="flow_tutorial_undo_desc">يمكنك التراجع عن الإجراء بعد سوء التعامل.</string>
+  <string name="flow_tutorial_skip">تخطي البرنامج التعليمي</string>
+  <string name="flow_result2">نظّم حياتك مع التذكيرات الذكية</string>
+  <string name="flow_result3">انضم إلى الرحلات المصممة علميًا</string>
+  <string name="flow_generating">جارٍ إنشاء خطة عادتك...</string>
+</resources>

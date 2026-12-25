@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ht_missed">しませんでした</string>
+    <string name="ht_finished">終了しました</string>
+    <string name="ht_skipped">スキップしました</string>
+    <string name="ht_extra_optional">お望みならもっとやってください！</string>
+    <string name="ht_period_remaining">今週を制覇しましょう！</string>
+    <string name="ht_encouragement">あなたならできる！</string>
+    <string name="ht_today">今日</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="flow_continue_tracking">Weitermachen</string>
+  <string name="flow_key_results">Schlüsselergebnisse</string>
+  <string name="flow_more_expect">Mehr zu erwarten</string>
+  <string name="flow_personalized">Ihre personalisierte Reise</string>
+  <string name="flow_stage1">Bewertung der Anpassungsfähigkeit</string>
+  <string name="flow_stage1_desc">Einfache und leicht zu startende Aufgaben helfen Ihnen dabei, neue Gewohnheiten zu festigen und Schwierigkeiten in der Anfangsphase zu überwinden.</string>
+  <string name="flow_stage2">Neue Gewohnheiten: Die 21-Tage-Regel</string>
+  <string name="flow_stage2_desc">Bis sich eine neue Gewohnheit gefestigt hat, dauert es normalerweise 21 Tage. Wissenschaftlich ermittelte Routinen helfen Ihnen dabei, am Ball zu bleiben.</string>
+  <string name="flow_stage3">Konsolidierungswoche</string>
+  <string name="flow_stage3_desc">Nachdem Sie einen neuen Lebensstils angenommen haben, hilft Ihnen eine letzte Woche dabei, das zu festigen, was Sie erfolgreich aufgebaut haben.</string>
+  <string name="flow_stage4">Reise abschließen</string>
+  <string name="flow_stage4_desc">Beginnen Sie diese Reise noch einmal, um sie zu festigen, oder begeben Sie sich auf eine neue Reise.</string>
+  <string name="flow_tutorial_habit">Ihre erste Gewohnheit</string>
+  <string name="flow_tutorial_habit_desc">Hier werden Ihre Gewohnheiten aufgelistet und nach Zeit eingeteilt.</string>
+  <string name="flow_tutorial_check">Anhaken zum Abschluss einer Gewohnheit</string>
+  <string name="flow_tutorial_check_desc">Tippen Sie auf das Kontrollkästchen, um eine Gewohnheit abzuschließen.</string>
+  <string name="flow_tutorial_done">Als FERTIG markieren</string>
+  <string name="flow_tutorial_more">Mehr Aktionen</string>
+  <string name="flow_tutorial_more_desc">Tippen Sie auf die Schaltfläche „...“, um weitere Aktionen zu finden.</string>
+  <string name="flow_tutorial_undo">Rückgängig machen</string>
+  <string name="flow_tutorial_undo_desc">Nach einer Fehlbedienung können Sie die Aktion rückgängig machen.</string>
+  <string name="flow_tutorial_skip">Tutorial überspringen</string>
+  <string name="flow_result2">Steuern Sie Ihr Leben mit intelligenten Erinnerungen</string>
+  <string name="flow_result3">Erleben Sie wissenschaftlich konzipierte Reisen</string>
+  <string name="flow_generating">Ihr Gewohnheitenplan wird erstellt ...</string>
+</resources>

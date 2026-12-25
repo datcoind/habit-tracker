@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="flow_continue_tracking">İzlemeye Devam Et</string>
+  <string name="flow_key_results">Ana sonuçlar</string>
+  <string name="flow_more_expect">Diğer faydalar</string>
+  <string name="flow_personalized">Kişiselleştirilmiş yolculuğunuz</string>
+  <string name="flow_stage1">Uyarlanabilirlik değerlendirmesi</string>
+  <string name="flow_stage1_desc">Basit ve başlanması kolay görevler, nasıl yeni alışkanlıkları oturtacağınızı bulmanıza ve ilk aşamadaki zorlukları aşmanıza yardımcı olur.</string>
+  <string name="flow_stage2">Alışkanlık Edinme: 21 Gün Kuralı</string>
+  <string name="flow_stage2_desc">Yeni bir alışkanlık edinmek genelde 21 gün sürer. Bilimsel olarak tasarlanmış rutinler, alışkanlığı daha kolay devam ettirmenize yardımcı olur.</string>
+  <string name="flow_stage3">Pekiştirme haftası</string>
+  <string name="flow_stage3_desc">Yeni bir yaşam tarzı oluşturduktan sonra gelen son bir hafta, başarıyla inşa ettiğiniz şeyi pekiştirmenize yardımcı olur.</string>
+  <string name="flow_stage4">Yolculuğu tamamlayın</string>
+  <string name="flow_stage4_desc">Yeniden pekiştirmek için bu yolculuğu yeniden başlatın veya yeni bir yolculuğa meydan okuyun.</string>
+  <string name="flow_tutorial_habit">İlk alışkanlığınız</string>
+  <string name="flow_tutorial_habit_desc">Alışkanlıklarınız burada listelenecek ve zamana göre kategorilere ayrılacak.</string>
+  <string name="flow_tutorial_check">Bir alışkanlığı tamamlamak için işaretleyin</string>
+  <string name="flow_tutorial_check_desc">Bir alışkanlığı tamamlamak için onay kutusuna dokunun.</string>
+  <string name="flow_tutorial_done">BİTTİ olarak işaretleyin</string>
+  <string name="flow_tutorial_more">Diğer eylemler</string>
+  <string name="flow_tutorial_more_desc">Diğer eylemleri bulmak için \"...\" düğmesine dokunun.</string>
+  <string name="flow_tutorial_undo">Geri Al</string>
+  <string name="flow_tutorial_undo_desc">Yaptığınız yanlışlıktan sonra eylemi geri alabilirsiniz.</string>
+  <string name="flow_tutorial_skip">Öğreticiyi atla</string>
+  <string name="flow_result2">Akıllı anımsatıcılarla yaşamınızı düzene koyun</string>
+  <string name="flow_result3">Bilimsel olarak tasarlanmış yolculuklara katılın</string>
+  <string name="flow_generating">Alışkanlık planınız oluşturuluyor...</string>
+</resources>

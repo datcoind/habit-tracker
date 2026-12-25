@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="flow_continue_tracking">Continuer le suivi</string>
+  <string name="flow_key_results">Résultats clés</string>
+  <string name="flow_more_expect">"À quoi s'attendre de plus"</string>
+  <string name="flow_personalized">Votre voyage personnalisé</string>
+  <string name="flow_stage1">"Évaluation d'adaptabilité"</string>
+  <string name="flow_stage1_desc">Des tâches simples et faciles à réaliser vous aident à découvrir comment forger de nouvelles habitudes et surmonter les difficultés lors de la phase initiale.</string>
+  <string name="flow_stage2">"Formation d'habitudes : La règle des 21 jours"</string>
+  <string name="flow_stage2_desc">"La création d'une nouvelle habitude prend généralement 21 jours. Des routines conçues scientifiquement vous aideront à persévérer plus facilement."</string>
+  <string name="flow_stage3">Semaine de consolidation</string>
+  <string name="flow_stage3_desc">"Après la formation d'un nouveau style de vie, une dernière semaine vous aidera à consolider ce que vous avez établi avec succès."</string>
+  <string name="flow_stage4">Terminez le voyage</string>
+  <string name="flow_stage4_desc">"Relancez ce voyage pour l'enraciner de nouveau ou tentez-en un nouveau."</string>
+  <string name="flow_tutorial_habit">Votre première habitude</string>
+  <string name="flow_tutorial_habit_desc">Vos habitudes seront énumérées ici et classées par ordre chronologique.</string>
+  <string name="flow_tutorial_check">Cochez pour accomplir une habitude</string>
+  <string name="flow_tutorial_check_desc">Cochez la case pour accomplir une habitude.</string>
+  <string name="flow_tutorial_done">Marquer comme Terminée</string>
+  <string name="flow_tutorial_more">"Plus d'actions"</string>
+  <string name="flow_tutorial_more_desc">"Touchez le bouton « … » pour afficher plus d'actions !"</string>
+  <string name="flow_tutorial_undo">Annuler</string>
+  <string name="flow_tutorial_undo_desc">"Vous pouvez annuler l'action après une mauvaise manipulation."</string>
+  <string name="flow_tutorial_skip">Passer le didacticiel</string>
+  <string name="flow_result2">Régulez votre vie grâce à des rappels intelligents</string>
+  <string name="flow_result3">Participez à des voyages élaborés scientifiquement</string>
+  <string name="flow_generating">"Génération de votre programme d'habitudes…"</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="ri_icon_all">All</string>
+  <string name="ri_icon_popular">Popular</string>
+  <string name="ri_icon_lifestyle">Lifestyle</string>
+  <string name="ri_icon_health">Health</string>
+  <string name="ri_icon_diet">Diet</string>
+  <string name="ri_icon_negative">Negative</string>
+  <string name="ri_icon_hobby">Hobby</string>
+  <string name="ri_icon_efficiency">Efficiency</string>
+  <string name="ri_icon_relationship">Relationship</string>
+  <string name="ri_pause_archive">Pause &amp; Archive</string>
+  <string name="ri_delete_confirm">Are you sure to delete this habit?</string>
+  <string name="ri_delete_recorded">You have done this habit before. Delete this habit will make all your previous efforts in vain and the data cannot be restored.</string>
+  <string name="ri_delete_empty">"You haven't done this habit before. Delete the habit will simply remove it from your habit list."</string>
+</resources>

@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ht_missed">Kaçırıldı</string>
+    <string name="ht_finished">Bitti</string>
+    <string name="ht_skipped">Atlandı</string>
+    <string name="ht_extra_optional">Dilerseniz daha fazla yapın!</string>
+    <string name="ht_period_remaining">Bu haftanın geri kalanını kapın!</string>
+    <string name="ht_encouragement">Yapabilirsiniz!</string>
+    <string name="ht_today">Bugün</string>
+</resources>

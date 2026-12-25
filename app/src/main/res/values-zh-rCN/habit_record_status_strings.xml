@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ht_missed">已错过</string>
+    <string name="ht_finished">完成</string>
+    <string name="ht_skipped">已跳过</string>
+    <string name="ht_extra_optional">想要的话可以进行多次！</string>
+    <string name="ht_period_remaining">抓住本周的剩余时间吧！</string>
+    <string name="ht_encouragement">你可以的！</string>
+    <string name="ht_today">今天</string>
+</resources>

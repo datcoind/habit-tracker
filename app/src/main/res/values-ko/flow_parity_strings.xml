@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="flow_continue_tracking">계속 추적하기</string>
+  <string name="flow_key_results">주요 결과</string>
+  <string name="flow_more_expect">추가 기대</string>
+  <string name="flow_personalized">나를 위한 맞춤형 여정</string>
+  <string name="flow_stage1">적응성 평가</string>
+  <string name="flow_stage1_desc">간편하고 쉽게 시작할 수 있는 과제를 선택하여 새 습관에 적응하고 초기 단계에서 어려움을 극복하는 방법을 찾아보세요.</string>
+  <string name="flow_stage2">습관 들이기: 21일 규칙</string>
+  <string name="flow_stage2_desc">새 습관을 형성하는 데에는 보통 21일이 걸린다고 합니다. 과학적으로 설계된 루틴이 좀 더 쉽게 습관을 들일 수 있도록 도와드립니다.</string>
+  <string name="flow_stage3">강화 주간</string>
+  <string name="flow_stage3_desc">새 라이프스타일을 형성한 후, 최종 주간은 성공적으로 습관을 굳히기 위한 주간이 됩니다.</string>
+  <string name="flow_stage4">여정 완료</string>
+  <string name="flow_stage4_desc">해당 여정을 다시 시작하여 다시 이를 굳히거나 새 여정에 도전하세요.</string>
+  <string name="flow_tutorial_habit">첫 습관</string>
+  <string name="flow_tutorial_habit_desc">여기에 시간별로 카테고리화 한 목록이 나타납니다.</string>
+  <string name="flow_tutorial_check">습관 완료 여부 확인</string>
+  <string name="flow_tutorial_check_desc">체크 박스를 탭하여 습관을 완료하세요.</string>
+  <string name="flow_tutorial_done">완료로 표시</string>
+  <string name="flow_tutorial_more">추가 활동</string>
+  <string name="flow_tutorial_more_desc">\"...\" 버튼을 탭하여 추가 활동을 찾아보세요.</string>
+  <string name="flow_tutorial_undo">실행 취소</string>
+  <string name="flow_tutorial_undo_desc">잘못 조작했으면 해당 활동을 취소할 수 있습니다.</string>
+  <string name="flow_tutorial_skip">튜토리얼 건너뛰기</string>
+  <string name="flow_result2">스마트 알림으로 규칙적인 생활을 하세요</string>
+  <string name="flow_result3">과학적으로 설계된 여정에 참여하세요</string>
+  <string name="flow_generating">습관 계획 생성 중...</string>
+</resources>

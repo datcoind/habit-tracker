@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="ri_icon_all">Alle</string>
+  <string name="ri_icon_popular">Häufig</string>
+  <string name="ri_icon_lifestyle">Lebensstil</string>
+  <string name="ri_icon_health">Gesundheit</string>
+  <string name="ri_icon_diet">Ernährung</string>
+  <string name="ri_icon_negative">Negativ</string>
+  <string name="ri_icon_hobby">Hobby</string>
+  <string name="ri_icon_efficiency">Effektivität</string>
+  <string name="ri_icon_relationship">Beziehung</string>
+  <string name="ri_pause_archive">Pause &amp; Archivieren</string>
+  <string name="ri_delete_confirm">Möchten Sie diese Gewohnheit wirklich löschen?</string>
+  <string name="ri_delete_recorded">Sie haben diese Gewohnheit schon einmal durchgeführt. Wenn Sie diese Gewohnheit löschen, sind Ihre bisherigen Bemühungen umsonst und die Daten lassen sich nicht wiederherstellen.</string>
+  <string name="ri_delete_empty">Sie haben diese Gewohnheit noch nicht durchgeführt. Wenn Sie die Gewohnheit löschen, wird sie lediglich aus Ihrer Gewohnheitenliste entfernt.</string>
+</resources>

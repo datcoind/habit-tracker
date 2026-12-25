@@ -1,0 +1,22 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/ref_dp_90" android:layout_marginBottom="@dimen/ref_dp_12" android:orientation="vertical">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+    <androidx.appcompat.widget.AppCompatCheckBox android:id="@+id/check" android:layout_width="@dimen/ref_dp_56" android:layout_height="@dimen/ref_dp_64" android:button="@drawable/ri_tick" android:background="@android:color/transparent" android:gravity="center" android:paddingHorizontal="14dp" app:buttonCompat="@drawable/ri_tick" android:buttonTint="@null" app:buttonTint="@null" />
+    <LinearLayout android:id="@+id/card" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:minHeight="@dimen/ref_dp_90" android:gravity="center_vertical" android:background="@drawable/ch_today_card" android:paddingStart="20dp">
+      <ImageView android:id="@+id/icon" android:layout_width="30dp" android:layout_height="30dp" android:importantForAccessibility="no" app:tint="@color/habit_text" />
+      <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:paddingVertical="12dp" android:layout_marginStart="16dp">
+        <TextView android:id="@+id/name" style="@style/RefSection" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAllCaps="false" android:textSize="17sp" android:maxLines="2" android:ellipsize="end" />
+        <TextView android:id="@+id/goal" style="@style/RefBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="13sp" android:layout_marginTop="4dp" android:visibility="gone" />
+        <TextView android:id="@+id/periodProgress" android:textAllCaps="true" style="@style/RefBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="11sp" android:layout_marginTop="4dp" android:visibility="gone" />
+      </LinearLayout>
+      <ImageButton android:id="@+id/more" android:layout_width="@dimen/ref_dp_56" android:layout_height="@dimen/ref_dp_80" android:padding="18dp" android:src="@drawable/ref_ic_icon_general_more_a" android:background="?attr/selectableItemBackgroundBorderless" app:tint="@color/habit_text" android:contentDescription="@string/ch_edit" />
+    </LinearLayout>
+  </LinearLayout>
+  <LinearLayout android:id="@+id/recordPanel" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="56dp" android:layout_marginTop="8dp" android:orientation="horizontal" android:padding="12dp" android:background="@drawable/ref_bg_card" android:visibility="gone">
+    <NumberPicker android:id="@+id/recordAmount" android:layout_width="80dp" android:layout_height="148dp" android:contentDescription="@string/ch_daily_goal" />
+    <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="12dp">
+      <com.google.android.material.button.MaterialButton android:id="@+id/recordFinish" style="@style/HabitButton" android:layout_width="match_parent" android:layout_height="48dp" android:text="@string/ch_finish" />
+      <com.google.android.material.button.MaterialButton android:id="@+id/recordFinishAll" style="@style/HabitButton" android:layout_width="match_parent" android:layout_height="48dp" android:text="@string/ch_finish_all" app:backgroundTint="@color/habit_success" />
+      <com.google.android.material.button.MaterialButton android:id="@+id/recordTimer" style="?attr/borderlessButtonStyle" android:layout_width="match_parent" android:layout_height="48dp" android:text="@string/ch_timer_start" android:textColor="@color/habit_text" />
+    </LinearLayout>
+  </LinearLayout>
+</LinearLayout>

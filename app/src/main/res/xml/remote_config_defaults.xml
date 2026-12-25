@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<defaultsMap>
+    <entry>
+        <key>enable_ads</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>is_show_language_reopen</key>
+        <value>false</value>
+    </entry>
+    <entry>
+        <key>is_show_onboard_screen</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>is_show_inter_splash</key>
+        <value>true</value>
+    </entry>
+    <entry>
+        <key>timeout_splash</key>
+        <value>15000</value>
+    </entry>
+    <entry>
+        <key>config_id_ads_debug</key>
+        <value>{"bannerAds":{"banner_splash":{"adIds":["ca-app-pub-3940256099942544/6300978111"],"isShow":true},"banner_home":{"adIds":["ca-app-pub-3940256099942544/6300978111"],"isShow":true},"banner_in_app":{"adIds":["ca-app-pub-3940256099942544/6300978111"],"isShow":true}},"interstitialAds":{"inter_splash":{"adIds":["ca-app-pub-3940256099942544/1033173712"],"isShow":true,"intervalBetweenInterstitial":15000},"inter_in_app":{"adIds":["ca-app-pub-3940256099942544/1033173712"],"isShow":true,"intervalBetweenInterstitial":15000}},"nativeAds":{"native_language":{"adIds":["ca-app-pub-3940256099942544/2247696110"],"isShow":true,"autoRefreshInterval":false,"autoRefreshResume":false},"native_language_dup":{"adIds":["ca-app-pub-3940256099942544/2247696110"],"isShow":true,"autoRefreshInterval":false,"autoRefreshResume":false},"native_ob_1":{"adIds":["ca-app-pub-3940256099942544/2247696110"],"isShow":true,"autoRefreshInterval":false,"autoRefreshResume":false},"native_ob_23_full":{"adIds":["ca-app-pub-3940256099942544/2247696110"],"isShow":true,"autoRefreshInterval":false,"autoRefreshResume":false},"native_ob_3":{"adIds":["ca-app-pub-3940256099942544/2247696110"],"isShow":true,"autoRefreshInterval":false,"autoRefreshResume":false},"native_home":{"adIds":["ca-app-pub-3940256099942544/2247696110"],"isShow":true,"autoRefreshInterval":false,"autoRefreshResume":false},"native_in_app":{"adIds":["ca-app-pub-3940256099942544/2247696110"],"isShow":true,"autoRefreshInterval":false,"autoRefreshResume":false}},"appOpenAds":{"app_open":{"adIds":["ca-app-pub-3940256099942544/9257395921"],"isShow":true},"app_resume":{"adIds":["ca-app-pub-3940256099942544/9257395921"],"isShow":true}},"rewardAds":{"reward_in_app":{"adIds":["ca-app-pub-3940256099942544/5224354917"],"isShow":true}}}</value>
+    </entry>
+    <entry>
+        <key>config_id_ads_release</key>
+        <value>{}</value>
+    </entry>
+    <entry>
+        <key>config_ads_debug</key>
+        <value>{"config_screen_onboarding":{"button_next":{"start_color":"#EC5B13","end_color":"#EC5B13","text_color":"#FFFFFF","corner_radius":24},"pager_onboard":{"onboard_1":true,"onboard_2":true,"onboard_3":true,"onboard_native_full":true}}}</value>
+    </entry>
+    <entry>
+        <key>config_ads_release</key>
+        <value>{"config_screen_onboarding":{"button_next":{"start_color":"#EC5B13","end_color":"#EC5B13","text_color":"#FFFFFF","corner_radius":24},"pager_onboard":{"onboard_1":true,"onboard_2":true,"onboard_3":true,"onboard_native_full":true}}}</value>
+    </entry>
+</defaultsMap>

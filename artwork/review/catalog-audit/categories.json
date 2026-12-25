@@ -1,0 +1,341 @@
+[
+  {
+    "id": 1,
+    "icon": 80,
+    "color": "habit_bg_color_theme_blue",
+    "name": "Habits in trend",
+    "description": "Keep up the pace with the world",
+    "presets": [
+      10006,
+      10009,
+      10010,
+      10026,
+      10029,
+      10032,
+      10039,
+      10055,
+      30001,
+      10075,
+      10078,
+      10079
+    ]
+  },
+  {
+    "id": 2,
+    "icon": 71,
+    "color": "habit_bg_color_yellow_dark",
+    "name": "Essential habits",
+    "description": "Refresh your life with simple acts",
+    "presets": [
+      10001,
+      10003,
+      10011,
+      10013,
+      10015,
+      10020,
+      10021,
+      10035,
+      10051,
+      10059,
+      10066,
+      10067,
+      10083
+    ]
+  },
+  {
+    "id": 3,
+    "icon": 59,
+    "color": "habit_bg_color_sky_blue",
+    "name": "Eat & drink healthily",
+    "description": "Stay healthy with daily intakes",
+    "presets": [
+      10088,
+      10009,
+      10089,
+      10090,
+      10010,
+      10011,
+      10012,
+      10013,
+      10014,
+      10082,
+      10083
+    ]
+  },
+  {
+    "id": 4,
+    "icon": 4,
+    "color": "habit_bg_color_green",
+    "name": "Keep active & get fit",
+    "description": "Sweat never lies",
+    "presets": [
+      10015,
+      10016,
+      10017,
+      10018,
+      10019,
+      10020,
+      10006,
+      10021,
+      10022,
+      10091,
+      10064,
+      10013,
+      30001,
+      10024,
+      10081
+    ]
+  },
+  {
+    "id": 5,
+    "icon": 39,
+    "color": "habit_bg_color_purple",
+    "name": "Ease stress",
+    "description": "Your efforts deserve a break",
+    "presets": [
+      10026,
+      10027,
+      10025,
+      10028,
+      10018,
+      10019,
+      10021,
+      10024,
+      10076,
+      30004,
+      10077
+    ]
+  },
+  {
+    "id": 6,
+    "icon": 126,
+    "color": "habit_bg_color_red",
+    "name": "Gain self-discipline",
+    "description": "Let yourself manage yourself",
+    "presets": [
+      10006,
+      10092,
+      10088,
+      10089,
+      10009,
+      10091,
+      10090,
+      10093
+    ]
+  },
+  {
+    "id": 7,
+    "icon": 185,
+    "color": "habit_bg_color_yellow_dark",
+    "name": "Good morning",
+    "description": "In the morning light, do what's right",
+    "presets": [
+      10007,
+      10072,
+      10012,
+      10056,
+      10057,
+      10032,
+      10073
+    ]
+  },
+  {
+    "id": 8,
+    "icon": 46,
+    "color": "habit_bg_color_purple",
+    "name": "Before sleep routine",
+    "description": "May your dream be sweet tonight",
+    "presets": [
+      10095,
+      10074,
+      10018,
+      10026,
+      10027,
+      10028,
+      10025,
+      10023,
+      10038,
+      10087
+    ]
+  },
+  {
+    "id": 9,
+    "icon": 147,
+    "color": "habit_bg_color_theme_blue",
+    "name": "Master productivity",
+    "description": "Be strategic with your efforts and time",
+    "presets": [
+      10001,
+      10002,
+      10003,
+      10004,
+      10005,
+      10006,
+      10007,
+      10008
+    ]
+  },
+  {
+    "id": 10,
+    "icon": 20,
+    "color": "habit_bg_color_sky_blue",
+    "name": "Tidy life",
+    "description": "Everything has its own place",
+    "presets": [
+      10054,
+      10055,
+      10056,
+      10057,
+      10058,
+      10059,
+      10060,
+      10061,
+      10062,
+      10063,
+      10005
+    ]
+  },
+  {
+    "id": 11,
+    "icon": 38,
+    "color": "habit_bg_color_purple",
+    "name": "Leisure moments",
+    "description": "Live your life to the max",
+    "presets": [
+      30005,
+      10039,
+      10040,
+      10041,
+      10042,
+      10043,
+      10044,
+      10045,
+      10046,
+      10047,
+      10025,
+      10048,
+      10079,
+      10080
+    ]
+  },
+  {
+    "id": 12,
+    "icon": 94,
+    "color": "habit_bg_color_yellow_dark",
+    "name": "Stay connected",
+    "description": "Caring and sharing",
+    "presets": [
+      10033,
+      10034,
+      10035,
+      10036,
+      10037,
+      10075,
+      10079,
+      10086
+    ]
+  },
+  {
+    "id": 13,
+    "icon": 31,
+    "color": "habit_bg_color_green",
+    "name": "Explore your new self",
+    "description": "Discover your inner unkowns",
+    "presets": [
+      10026,
+      10028,
+      10031,
+      10032,
+      10036,
+      10040,
+      10041,
+      10043,
+      10053,
+      30006,
+      30003,
+      10084
+    ]
+  },
+  {
+    "id": 14,
+    "icon": 44,
+    "color": "habit_bg_color_red",
+    "name": "Stronger mind",
+    "description": "What doesn't kill you makes you stronger",
+    "presets": [
+      10025,
+      10026,
+      10027,
+      10028,
+      10029,
+      10030,
+      10031,
+      10032
+    ]
+  },
+  {
+    "id": 15,
+    "icon": 96,
+    "color": "habit_bg_color_sky_blue",
+    "name": "Be an interesting person",
+    "description": "End boring and start charming",
+    "presets": [
+      30006,
+      30007,
+      10044,
+      30002,
+      30003,
+      10084
+    ]
+  },
+  {
+    "id": 16,
+    "icon": 82,
+    "color": "habit_bg_color_yellow_dark",
+    "name": "Budget money",
+    "description": "Give every dollar a job",
+    "presets": [
+      10092,
+      10049,
+      10050,
+      10051,
+      10052,
+      10053,
+      10085
+    ]
+  },
+  {
+    "id": 17,
+    "icon": 74,
+    "color": "habit_bg_color_grey",
+    "name": "Treasure pet time",
+    "description": "Love to be needed",
+    "presets": [
+      10068,
+      10069,
+      10070,
+      10078,
+      10071
+    ]
+  },
+  {
+    "id": 18,
+    "icon": 100,
+    "color": "habit_bg_color_cyan",
+    "name": "Get through quarantine",
+    "description": "Be alone without being lonely",
+    "presets": [
+      10094,
+      10064,
+      10065,
+      10066,
+      10067,
+      30005,
+      10039,
+      10025,
+      10020,
+      10048,
+      10079
+    ]
+  }
+]

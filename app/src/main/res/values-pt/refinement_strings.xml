@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <string name="ri_icon_all">Todos</string>
+  <string name="ri_icon_popular">Frequentes</string>
+  <string name="ri_icon_lifestyle">Estilo de vida</string>
+  <string name="ri_icon_health">Saúde</string>
+  <string name="ri_icon_diet">Alimentação</string>
+  <string name="ri_icon_negative">Negativo</string>
+  <string name="ri_icon_hobby">Hobby</string>
+  <string name="ri_icon_efficiency">Eficiência</string>
+  <string name="ri_icon_relationship">Relacionamento</string>
+  <string name="ri_pause_archive">Pausar e arquivar</string>
+  <string name="ri_delete_confirm">Quer mesmo excluir esse hábito?</string>
+  <string name="ri_delete_recorded">Você já realizou esse hábito antes. Seus esforços terão sido em vão se você excluir esse hábito, e os dados não poderão ser recuperados.</string>
+  <string name="ri_delete_empty">Você nunca realizou esse hábito antes. Excluir o hábito simplesmente o removerá de sua lista de hábitos.</string>
+</resources>

@@ -1,0 +1,4 @@
+<resources>
+ <style name="FlowToolbarIcon"><item name="android:layout_width">48dp</item><item name="android:layout_height">48dp</item><item name="android:padding">12dp</item><item name="android:background">?attr/selectableItemBackgroundBorderless</item><item name="tint">@color/habit_text</item></style>
+ <style name="FlowGuideTitle" parent="RefHeading"><item name="android:textSize">26sp</item><item name="android:gravity">center</item></style>
+<color name="flow_tutorial_green">#3c8439</color><style name="FlowPickerTheme"><item name="android:colorControlNormal">@color/habit_accent</item><item name="colorControlNormal">@color/habit_accent</item></style></resources>

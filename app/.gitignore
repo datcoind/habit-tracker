@@ -1,1 +1,10 @@
-/build
+/build/*
+!/build/outputs/
+/build/outputs/*
+!/build/outputs/apk/
+/build/outputs/apk/*
+!/build/outputs/apk/nextgen/
+/build/outputs/apk/nextgen/*
+!/build/outputs/apk/nextgen/debug/
+/build/outputs/apk/nextgen/debug/*
+!/build/outputs/apk/nextgen/debug/habit-tracker_v1.0.0-nextgen-debug.apk

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="splash_build_habits">Xây dựng thói quen tốt mỗi ngày</string>
+    <string name="splash_preparing">Đang chuẩn bị thói quen hôm nay</string>
+    <string name="splash_loading_ad">Đang tải quảng cáo</string>
+    <plurals name="splash_streak">
+        <item quantity="other">Chuỗi %d ngày liên tiếp của bạn</item>
+    </plurals>
+    <plurals name="splash_week_check_ins">
+        <item quantity="other">%d lượt check-in trong tuần này</item>
+    </plurals>
+</resources>

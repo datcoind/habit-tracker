@@ -39,12 +39,10 @@ object RemoteConfigCache {
     fun contains(key: RemoteKey): Boolean = snapshot.values.containsKey(key.key)
 
     val enableAds get() = bool(RemoteKey.ENABLE_ADS)
-    val isShowLanguageReopen get() = isShowLanguageScreenReopen
-    val isShowLanguageScreenReopen
-        get() =
-            if (contains(RemoteKey.IS_SHOW_LANGUAGE_SCREEN_REOPEN)) bool(RemoteKey.IS_SHOW_LANGUAGE_SCREEN_REOPEN)
-            else bool(RemoteKey.IS_SHOW_LANGUAGE_REOPEN)
+    val isShowLanguageScreenReopen get() = bool(RemoteKey.IS_SHOW_LANGUAGE_SCREEN_REOPEN)
+    val isShowLanguageScreen get() = bool(RemoteKey.IS_SHOW_LANGUAGE_SCREEN)
     val isShowInterSplash get() = bool(RemoteKey.IS_SHOW_INTER_SPLASH)
     val isShowOnboardScreen get() = bool(RemoteKey.IS_SHOW_ONBOARD_SCREEN)
     val timeoutSplash get() = long(RemoteKey.TIMEOUT_SPLASH).coerceAtMost(90_000L)
+    val isShowPremium get() = bool(RemoteKey.ENABLE_PREMIUM)
 }

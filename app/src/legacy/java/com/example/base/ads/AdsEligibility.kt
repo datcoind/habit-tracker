@@ -6,6 +6,13 @@ import com.ads.sdk.core.impl.AdmobManager
 object AdsEligibility {
     private var remoteEnabled = false
     private var consentAllowed = false
+    private var premium = false
+
+    @Synchronized
+    fun setPremiumActive(active: Boolean) {
+        premium = active
+        publish()
+    }
 
     @Synchronized
     fun setRemoteEnabled(enabled: Boolean) {
@@ -19,7 +26,10 @@ object AdsEligibility {
         publish()
     }
 
+    val enabled: Boolean
+        @Synchronized get() = remoteEnabled && consentAllowed && !premium
+
     private fun publish() {
-        AdmobManager.enableAds = remoteEnabled && consentAllowed
+        AdmobManager.enableAds = remoteEnabled && consentAllowed && !premium
     }
 }

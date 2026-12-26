@@ -34,7 +34,7 @@ import com.ads.network.adapter.format.UnifiedNativeAdRender
 class NetworkAds(
     private val consent: ConsentGate,
     private val adapters: AdapterFactory = AdapterFactory.INSTALLED,
-    private val timeoutMs: Long = 30_000L
+    private val timeoutMs: Long = 30_000L,
 ) : AutoCloseable {
     private val handler = Handler(Looper.getMainLooper())
     private val state = SwitchState()
@@ -49,7 +49,9 @@ class NetworkAds(
     private val overlays = mutableSetOf<LoadedAd>()
     var enabled = true
         private set
-    val selectedNetwork get() = state.network
+
+    val selectedNetwork
+        get() = state.network
 
     init {
         require(timeoutMs > 0)
@@ -62,24 +64,30 @@ class NetworkAds(
         settings[network] = configuration
     }
 
-    /** Null means success. Missing SDK/config and a displayed fullscreen ad keep the current selection. */
+    /**
+     * Null means success. Missing SDK/config and a displayed fullscreen ad keep the current
+     * selection.
+     */
     fun select(network: AdNetwork): AdFailure? {
         checkMain()
-        if (state.busy || overlays.isNotEmpty()) return failure(
-            FailureCode.BUSY,
-            network,
-            "An ad is being displayed"
-        )
-        if (network !in settings) return failure(
-            FailureCode.NOT_CONFIGURED,
-            network,
-            "Network settings missing"
-        )
-        if (provider(network) == null) return failure(
-            FailureCode.MISSING_ADAPTER,
-            network,
-            "Network module is not installed"
-        )
+        if (state.busy || overlays.isNotEmpty())
+            return failure(
+                FailureCode.BUSY,
+                network,
+                "An ad is being displayed",
+            )
+        if (network !in settings)
+            return failure(
+                FailureCode.NOT_CONFIGURED,
+                network,
+                "Network settings missing",
+            )
+        if (provider(network) == null)
+            return failure(
+                FailureCode.MISSING_ADAPTER,
+                network,
+                "Network module is not installed",
+            )
         if (state.network == network) return null
         state.select(network)
         invalidate()
@@ -90,7 +98,8 @@ class NetworkAds(
         checkMain()
         enabled = value
         if (!value) {
-            state.invalidate(); invalidate()
+            state.invalidate()
+            invalidate()
         }
     }
 
@@ -98,7 +107,7 @@ class NetworkAds(
     fun updatePrivacy(
         context: android.content.Context,
         network: AdNetwork,
-        privacy: PrivacySignals
+        privacy: PrivacySignals,
     ) {
         checkMain()
         val old = settings[network] ?: error("Configure network before updating privacy")
@@ -114,7 +123,7 @@ class NetworkAds(
         settings.forEach { (network, config) ->
             providers[network]?.updatePrivacy(
                 context.applicationContext,
-                MediationConfiguration(config.bundle())
+                MediationConfiguration(config.bundle()),
             )
         }
     }
@@ -124,7 +133,7 @@ class NetworkAds(
         owner: LifecycleOwner,
         placement: AdPlacement,
         events: AdEvents = object : AdEvents {},
-        listener: AdLoadListener
+        listener: AdLoadListener,
     ): AdRequestCancellation {
         checkMain()
         val request =
@@ -135,7 +144,7 @@ class NetworkAds(
             main {
                 request.fail(
                     FailureCode.CANCELLED,
-                    "Request cancelled"
+                    "Request cancelled",
                 )
             }
         }
@@ -143,9 +152,13 @@ class NetworkAds(
 
     internal fun isUsable(ad: LoadedAd): Boolean {
         checkMain()
-        return !ad.disposed && !ad.expired && state.accepts(ad.generation) &&
-                ad.network == state.network && enabled && consent.canRequestAds(ad.network) &&
-                ad.owner?.lifecycle?.currentState != Lifecycle.State.DESTROYED
+        return !ad.disposed &&
+            !ad.expired &&
+            state.accepts(ad.generation) &&
+            ad.network == state.network &&
+            enabled &&
+            consent.canRequestAds(ad.network) &&
+            ad.owner?.lifecycle?.currentState != Lifecycle.State.DESTROYED
     }
 
     internal fun show(ad: LoadedAd, activity: Activity): Boolean {
@@ -155,12 +168,16 @@ class NetworkAds(
         if (ad.placement.format !in FULLSCREEN) {
             relay.showFailure(
                 FailureCode.UNSUPPORTED_FORMAT,
-                "Use bannerView/render for this format"
+                "Use bannerView/render for this format",
             )
             return false
         }
-        if (!isUsable(ad) || ad.consumed || activity.isFinishing || activity.isDestroyed ||
-            ad.owner?.lifecycle?.currentState?.isAtLeast(Lifecycle.State.RESUMED) != true
+        if (
+            !isUsable(ad) ||
+                ad.consumed ||
+                activity.isFinishing ||
+                activity.isDestroyed ||
+                ad.owner?.lifecycle?.currentState?.isAtLeast(Lifecycle.State.RESUMED) != true
         ) {
             relay.showFailure(FailureCode.STALE, "Ad or host is no longer eligible")
             return false
@@ -185,6 +202,7 @@ class NetworkAds(
     }
 
     private val relays = mutableMapOf<LoadedAd, Events>()
+
     internal fun dispose(ad: LoadedAd) {
         checkMain()
         // Once displayed, the SDK terminal callback owns the fullscreen reservation.
@@ -207,8 +225,9 @@ class NetworkAds(
     }
 
     private fun invalidate() {
-        requests.toList()
-            .forEach { it.fail(FailureCode.CANCELLED, "Network or eligibility changed") }
+        requests.toList().forEach {
+            it.fail(FailureCode.CANCELLED, "Network or eligibility changed")
+        }
         loaded.toList().forEach(::dispose)
     }
 
@@ -218,12 +237,16 @@ class NetworkAds(
     private fun initialize(
         activity: Activity,
         network: AdNetwork,
-        completion: (AdFailure?) -> Unit
+        completion: (AdFailure?) -> Unit,
     ) {
         if (network in initialized) {
-            completion(null); return
+            completion(null)
+            return
         }
-        initializing[network]?.let { it += completion; return }
+        initializing[network]?.let {
+            it += completion
+            return
+        }
         val config = settings.getValue(network)
         val sdk = provider(network)!!
         locked += network
@@ -243,7 +266,7 @@ class NetworkAds(
                 failure(
                     FailureCode.TIMEOUT,
                     network,
-                    "SDK initialization timed out"
+                    "SDK initialization timed out",
                 )
             )
         }
@@ -256,14 +279,17 @@ class NetworkAds(
                 MediationConfiguration(config.bundle()),
                 object : InitializationCompleteCallback {
                     override fun onInitializationSucceeded() = finish(null)
-                    override fun onInitializationFailed(message: String) = finish(
-                        failure(
-                            FailureCode.INIT_FAILED,
-                            network,
-                            "SDK initialization failed"
+
+                    override fun onInitializationFailed(message: String) =
+                        finish(
+                            failure(
+                                FailureCode.INIT_FAILED,
+                                network,
+                                "SDK initialization failed",
+                            )
                         )
-                    )
-                })
+                },
+            )
         } catch (_: Exception) {
             finish(failure(FailureCode.INIT_FAILED, network, "SDK initialization failed"))
         }
@@ -276,37 +302,42 @@ class NetworkAds(
         val events: AdEvents,
         val listener: AdLoadListener,
         val network: AdNetwork?,
-        val generation: Long
+        val generation: Long,
     ) : DefaultLifecycleObserver {
         var finished = false
         var attempt = 0
         val timeout = Runnable { fail(FailureCode.TIMEOUT, "Ad request timed out") }
-        val ids get() = placement.units[network].orEmpty()
+        val ids
+            get() = placement.units[network].orEmpty()
 
         fun start() {
             val network = network
             when {
                 !enabled -> fail(FailureCode.DISABLED, "Ads disabled")
                 network == null -> fail(FailureCode.NOT_CONFIGURED, "Select a network first")
-                !consent.canRequestAds(network) -> fail(
-                    FailureCode.CONSENT,
-                    "Consent does not permit this network"
-                )
+                !consent.canRequestAds(network) ->
+                    fail(
+                        FailureCode.CONSENT,
+                        "Consent does not permit this network",
+                    )
 
-                placement.format !in network.formats -> fail(
-                    FailureCode.UNSUPPORTED_FORMAT,
-                    "Format is not supported by selected network"
-                )
+                placement.format !in network.formats ->
+                    fail(
+                        FailureCode.UNSUPPORTED_FORMAT,
+                        "Format is not supported by selected network",
+                    )
 
-                ids.isEmpty() -> fail(
-                    FailureCode.INVALID_ID,
-                    "No ad unit configured for this placement/network"
-                )
+                ids.isEmpty() ->
+                    fail(
+                        FailureCode.INVALID_ID,
+                        "No ad unit configured for this placement/network",
+                    )
 
-                network == AdNetwork.META && placement.bidPayload.isNullOrBlank() -> fail(
-                    FailureCode.INVALID_ID,
-                    "Meta requires an auction bid payload"
-                )
+                network == AdNetwork.META && placement.bidPayload.isNullOrBlank() ->
+                    fail(
+                        FailureCode.INVALID_ID,
+                        "Meta requires an auction bid payload",
+                    )
 
                 !hostAlive() -> fail(FailureCode.HOST_DESTROYED, "Ad host destroyed")
                 else -> {
@@ -321,12 +352,17 @@ class NetworkAds(
         }
 
         fun hostAlive() =
-            !activity.isFinishing && !activity.isDestroyed && owner.lifecycle.currentState != Lifecycle.State.DESTROYED
+            !activity.isFinishing &&
+                !activity.isDestroyed &&
+                owner.lifecycle.currentState != Lifecycle.State.DESTROYED
 
         fun eligible() =
-            !finished && enabled && network != null && consent.canRequestAds(network) && state.accepts(
-                generation
-            ) && hostAlive()
+            !finished &&
+                enabled &&
+                network != null &&
+                consent.canRequestAds(network) &&
+                state.accepts(generation) &&
+                hostAlive()
 
         override fun onDestroy(owner: LifecycleOwner) =
             fail(FailureCode.HOST_DESTROYED, "Ad host destroyed")
@@ -346,17 +382,20 @@ class NetworkAds(
 
         fun loadNext() {
             if (!eligible()) {
-                fail(FailureCode.CANCELLED, "Ad request no longer eligible"); return
+                fail(FailureCode.CANCELLED, "Ad request no longer eligible")
+                return
             }
             if (attempt >= ids.size) {
-                fail(FailureCode.LOAD_FAILED, "All configured ad units failed"); return
+                fail(FailureCode.LOAD_FAILED, "All configured ad units failed")
+                return
             }
             val id = ids[attempt++]
             val currentAttempt = attempt
             var responded = false
             fun failed() = main {
                 if (!finished && !responded && currentAttempt == attempt) {
-                    responded = true; loadNext()
+                    responded = true
+                    loadNext()
                 }
             }
 
@@ -373,11 +412,13 @@ class NetworkAds(
                     val ad =
                         LoadedAd(this@NetworkAds, network!!, placement, generation, id, payload)
                     ad.owner = owner
-                    ad.observer = object : DefaultLifecycleObserver {
-                        override fun onDestroy(owner: LifecycleOwner) {
-                            dispose(ad)
-                        }
-                    }.also { owner.lifecycle.addObserver(it) }
+                    ad.observer =
+                        object : DefaultLifecycleObserver {
+                                override fun onDestroy(owner: LifecycleOwner) {
+                                    dispose(ad)
+                                }
+                            }
+                            .also { owner.lifecycle.addObserver(it) }
                     relay.ad = ad
                     relays[ad] = relay
                     loaded += ad
@@ -389,76 +430,83 @@ class NetworkAds(
             val request = placement.request
             // Meta's bid payload belongs to this request, never to global Remote Config.
             val bid = placement.bidPayload
-            val effectiveRequest = if (network == AdNetwork.META) {
-                com.ads.network.adapter.AdRequest.Builder()
-                    .addNetworkExtrasBundle(
-                        sdk.javaClass,
-                        android.os.Bundle().apply { putString("bidPayload", bid) })
-                    .build()
-            } else request
+            val effectiveRequest =
+                if (network == AdNetwork.META) {
+                    com.ads.network.adapter.AdRequest.Builder()
+                        .addNetworkExtrasBundle(
+                            sdk.javaClass,
+                            android.os.Bundle().apply { putString("bidPayload", bid) },
+                        )
+                        .build()
+                } else request
             try {
                 when (placement.format) {
-                    AdFormat.BANNER -> sdk.loadBannerAd(
-                        MediationBannerAdConfiguration(
-                            activity,
-                            id,
-                            effectiveRequest,
-                            placement.bannerSize
-                        ),
-                        callback<MediationBannerAd, MediationBannerAdCallback>(
-                            relay,
-                            ::success,
-                            ::failed
+                    AdFormat.BANNER ->
+                        sdk.loadBannerAd(
+                            MediationBannerAdConfiguration(
+                                activity,
+                                id,
+                                effectiveRequest,
+                                placement.bannerSize,
+                            ),
+                            callback<MediationBannerAd, MediationBannerAdCallback>(
+                                relay,
+                                ::success,
+                                ::failed,
+                            ),
                         )
-                    )
 
-                    AdFormat.INTERSTITIAL -> sdk.loadInterstitialAd(
-                        MediationInterstitialAdConfiguration(activity, id, effectiveRequest),
-                        callback<MediationInterstitialAd, MediationInterstitialAdCallback>(
-                            relay,
-                            ::success,
-                            ::failed
+                    AdFormat.INTERSTITIAL ->
+                        sdk.loadInterstitialAd(
+                            MediationInterstitialAdConfiguration(activity, id, effectiveRequest),
+                            callback<MediationInterstitialAd, MediationInterstitialAdCallback>(
+                                relay,
+                                ::success,
+                                ::failed,
+                            ),
                         )
-                    )
 
-                    AdFormat.REWARDED -> sdk.loadRewardedAd(
-                        MediationRewardedAdConfiguration(
-                            activity,
-                            id,
-                            effectiveRequest
-                        ),
-                        callback<MediationRewardedAd, MediationRewardedAdCallback>(
-                            relay,
-                            ::success,
-                            ::failed
+                    AdFormat.REWARDED ->
+                        sdk.loadRewardedAd(
+                            MediationRewardedAdConfiguration(
+                                activity,
+                                id,
+                                effectiveRequest,
+                            ),
+                            callback<MediationRewardedAd, MediationRewardedAdCallback>(
+                                relay,
+                                ::success,
+                                ::failed,
+                            ),
                         )
-                    )
 
-                    AdFormat.NATIVE -> sdk.loadNativeAd(
-                        MediationNativeAdConfiguration(
-                            activity,
-                            id,
-                            effectiveRequest
-                        ),
-                        callback<UnifiedNativeAdRender, MediationNativeAdCallback>(
-                            relay,
-                            ::success,
-                            ::failed
+                    AdFormat.NATIVE ->
+                        sdk.loadNativeAd(
+                            MediationNativeAdConfiguration(
+                                activity,
+                                id,
+                                effectiveRequest,
+                            ),
+                            callback<UnifiedNativeAdRender, MediationNativeAdCallback>(
+                                relay,
+                                ::success,
+                                ::failed,
+                            ),
                         )
-                    )
 
-                    AdFormat.APP_OPEN -> sdk.loadAppOpenAd(
-                        MediationAppOpenAdConfiguration(
-                            activity,
-                            id,
-                            effectiveRequest
-                        ),
-                        callback<MediationAppOpenAd, MediationAppOpenAdCallback>(
-                            relay,
-                            ::success,
-                            ::failed
+                    AdFormat.APP_OPEN ->
+                        sdk.loadAppOpenAd(
+                            MediationAppOpenAdConfiguration(
+                                activity,
+                                id,
+                                effectiveRequest,
+                            ),
+                            callback<MediationAppOpenAd, MediationAppOpenAdCallback>(
+                                relay,
+                                ::success,
+                                ::failed,
+                            ),
                         )
-                    )
                 }
             } catch (_: Exception) {
                 failed()
@@ -468,25 +516,36 @@ class NetworkAds(
 
     @Suppress("UNCHECKED_CAST")
     private fun <T : MediationBaseAd<*>, C : MediationAdCallback> callback(
-        relay: Events, success: (T) -> Unit, failed: () -> Unit
-    ) = object : MediationAdLoadCallback<T, C> {
-        override fun onSuccess(ad: T): C {
-            handler.post { success(ad) }; return relay as C
+        relay: Events,
+        success: (T) -> Unit,
+        failed: () -> Unit,
+    ) =
+        object : MediationAdLoadCallback<T, C> {
+            override fun onSuccess(ad: T): C {
+                handler.post { success(ad) }
+                return relay as C
+            }
+
+            override fun onFailure(error: AdError) = failed()
         }
 
-        override fun onFailure(error: AdError) = failed()
-    }
-
-    private inner class Events(val events: AdEvents) : MediationInterstitialAdCallback,
-        MediationRewardedAdCallback, MediationAppOpenAdCallback, MediationBannerAdCallback,
+    private inner class Events(val events: AdEvents) :
+        MediationInterstitialAdCallback,
+        MediationRewardedAdCallback,
+        MediationAppOpenAdCallback,
+        MediationBannerAdCallback,
         MediationNativeAdCallback {
         var ad: LoadedAd? = null
         var terminal = false
         var rewarded = false
-        fun alive() = ad?.let {
-            !it.disposed && enabled && state.accepts(it.generation) &&
+
+        fun alive() =
+            ad?.let {
+                !it.disposed &&
+                    enabled &&
+                    state.accepts(it.generation) &&
                     it.owner?.lifecycle?.currentState != Lifecycle.State.DESTROYED
-        } == true
+            } == true
 
         override fun onAdOpened() = main {
             if (!terminal && alive()) {
@@ -510,8 +569,9 @@ class NetworkAds(
             dispose(ad)
         }
 
-        override fun onAdFailedToShow(error: AdError) =
-            main { showFailure(FailureCode.SHOW_FAILED, "SDK could not display ad") }
+        override fun onAdFailedToShow(error: AdError) = main {
+            showFailure(FailureCode.SHOW_FAILED, "SDK could not display ad")
+        }
 
         fun showFailure(code: FailureCode, message: String) {
             val ad = ad ?: return
@@ -529,7 +589,9 @@ class NetworkAds(
         }
 
         override fun reportAdClicked() = main { if (!terminal && alive()) events.onClicked() }
+
         override fun reportAdImpression() = main { if (!terminal && alive()) events.onImpression() }
+
         override fun onPaidEvent(currencyCode: String, precisionType: Int, valueMicros: Long) =
             main {
                 events.onPaid(AdRevenue(currencyCode, precisionType, valueMicros))
@@ -538,16 +600,23 @@ class NetworkAds(
         override fun onUserEarnedReward(item: RewardItem) = main {
             // A real reward can arrive after dismissal; never award on close or load failure.
             if (!rewarded && ad?.consumed == true) {
-                rewarded = true; events.onReward(EarnedReward(item.amount, item.type))
+                rewarded = true
+                events.onReward(EarnedReward(item.amount, item.type))
             }
         }
 
         override fun onAdLeftApplication() = Unit
+
         override fun onVideoComplete() = Unit
+
         override fun onVideoStart() = Unit
+
         override fun onVideoMute() = Unit
+
         override fun onVideoPause() = Unit
+
         override fun onVideoPlay() = Unit
+
         override fun onVideoUnmute() = Unit
     }
 

@@ -17,61 +17,89 @@ import org.koin.androidx.viewmodel.ext.android.activityViewModel
 class HabitNoteDialog : BaseDialogFragment<DialogHabitNoteBinding>() {
     private val model: HabitViewModel by activityViewModel()
     private var mood = -1
-    private val id get() = requireArguments().getString("habitId")!!
-    private val date get() = requireArguments().getString("date")!!
+    private val id
+        get() = requireArguments().getString("habitId")!!
+
+    private val date
+        get() = requireArguments().getString("date")!!
+
     override fun getViewBinding(inflater: LayoutInflater, container: ViewGroup?) =
         DialogHabitNoteBinding.inflate(inflater, container, false)
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
-        isCancel = true; super.onViewCreated(view, savedInstanceState);
-        val note = model.habits.value.find { it.id == id }?.notes?.get(date) ?: HabitNote(); mood =
-            savedInstanceState?.getInt("mood") ?: note.mood; binding.note.setText(
-            savedInstanceState?.getString("text") ?: note.text
-        ); renderMoods(); binding.cancel.setOnClickListener { dismiss() }; binding.save.setOnClickListener {
+        isCancel = true
+        super.onViewCreated(view, savedInstanceState)
+        val note = model.habits.value.find { it.id == id }?.notes?.get(date) ?: HabitNote()
+        mood = savedInstanceState?.getInt("mood") ?: note.mood
+        binding.note.setText(savedInstanceState?.getString("text") ?: note.text)
+        renderMoods()
+        binding.cancel.setOnClickListener { dismiss() }
+        binding.save.setOnClickListener {
             model.note(
                 id,
                 date,
-                HabitNote(binding.note.text.toString(), mood)
-            ) { if (isAdded) dismiss() }
-        }; collect(model.busy) { binding.save.isEnabled = !it }; collect(model.failed) {
+                HabitNote(binding.note.text.toString(), mood),
+            ) {
+                if (isAdded) dismiss()
+            }
+        }
+        collect(model.busy) { binding.save.isEnabled = !it }
+        collect(model.failed) {
             if (it) {
-                binding.note.error = getString(R.string.habit_save_error); model.clearError()
+                binding.note.error = getString(R.string.habit_save_error)
+                model.clearError()
             }
         }
     }
 
     override fun onSaveInstanceState(outState: Bundle) {
-        super.onSaveInstanceState(outState); outState.putInt(
+        super.onSaveInstanceState(outState)
+        outState.putInt(
             "mood",
-            mood
-        ); outState.putString("text", binding.note.text.toString())
+            mood,
+        )
+        outState.putString("text", binding.note.text.toString())
     }
 
     private fun renderMoods() {
-        binding.moods.removeAllViews(); listOf(
-            "😢",
-            "🙁",
-            "😐",
-            "🙂",
-            "😄"
-        ).forEachIndexed { i, emoji ->
-            binding.moods.addView(TextView(requireContext()).apply {
-                text = emoji; textSize = 26f; gravity = android.view.Gravity.CENTER; layoutParams =
-                LinearLayout.LayoutParams(
-                    0,
-                    -1,
-                    1f
-                ); if (mood == i) setBackgroundResource(R.drawable.ch_pill_blue); isSelected =
-                mood == i; contentDescription = getString(
-                listOf(
-                    R.string.ch_mood_0,
-                    R.string.ch_mood_1,
-                    R.string.ch_mood_2,
-                    R.string.ch_mood_3,
-                    R.string.ch_mood_4
-                )[i]
-            ); setOnClickListener { mood = if (mood == i) -1 else i; renderMoods() }
-            })
-        }
+        binding.moods.removeAllViews()
+        listOf(
+                "😢",
+                "🙁",
+                "😐",
+                "🙂",
+                "😄",
+            )
+            .forEachIndexed { i, emoji ->
+                binding.moods.addView(
+                    TextView(requireContext()).apply {
+                        text = emoji
+                        textSize = 26f
+                        gravity = android.view.Gravity.CENTER
+                        layoutParams =
+                            LinearLayout.LayoutParams(
+                                0,
+                                -1,
+                                1f,
+                            )
+                        if (mood == i) setBackgroundResource(R.drawable.ch_pill_blue)
+                        isSelected = mood == i
+                        contentDescription =
+                            getString(
+                                listOf(
+                                    R.string.ch_mood_0,
+                                    R.string.ch_mood_1,
+                                    R.string.ch_mood_2,
+                                    R.string.ch_mood_3,
+                                    R.string.ch_mood_4,
+                                )[i]
+                            )
+                        setOnClickListener {
+                            mood = if (mood == i) -1 else i
+                            renderMoods()
+                        }
+                    }
+                )
+            }
     }
 }

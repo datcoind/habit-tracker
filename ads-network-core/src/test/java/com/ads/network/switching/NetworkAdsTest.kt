@@ -15,6 +15,7 @@ import com.ads.network.adapter.config.MediationInterstitialAdConfiguration
 import com.ads.network.adapter.config.MediationRewardedAdConfiguration
 import com.ads.network.adapter.format.MediationInterstitialAd
 import com.ads.network.adapter.format.MediationRewardedAd
+import java.time.Duration
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -28,7 +29,6 @@ import org.robolectric.RobolectricTestRunner
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.LooperMode
-import java.time.Duration
 
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [34], manifest = Config.NONE)
@@ -44,13 +44,15 @@ class NetworkAdsTest {
     private val result = Result()
     private val events = Events()
     private val placement
-        get() = AdPlacement(
-            "inter_home", AdFormat.INTERSTITIAL,
-            mapOf(
-                AdNetwork.APPLOVIN to listOf("max-id", "fallback-id"),
-                AdNetwork.UNITY to listOf("unity-id")
+        get() =
+            AdPlacement(
+                "inter_home",
+                AdFormat.INTERSTITIAL,
+                mapOf(
+                    AdNetwork.APPLOVIN to listOf("max-id", "fallback-id"),
+                    AdNetwork.UNITY to listOf("unity-id"),
+                ),
             )
-        )
 
     @Before
     fun setup() {
@@ -64,14 +66,15 @@ class NetworkAdsTest {
     @After
     fun cleanup() {
         router.close()
-        if (host.lifecycle.currentState != androidx.lifecycle.Lifecycle.State.DESTROYED) hostController.pause()
-            .stop().destroy()
+        if (host.lifecycle.currentState != androidx.lifecycle.Lifecycle.State.DESTROYED)
+            hostController.pause().stop().destroy()
     }
 
     private fun load(p: AdPlacement = placement, listener: Result = result) =
         router.load(host, host, p, events, listener)
 
     private fun idle() = shadowOf(Looper.getMainLooper()).idle()
+
     private fun complete(): FakeInterstitial {
         val ad = FakeInterstitial()
         ad.eventSink = fake.loads.last().onSuccess(ad)
@@ -121,7 +124,7 @@ class NetworkAdsTest {
             AdPlacement(
                 "meta_inter",
                 AdFormat.INTERSTITIAL,
-                mapOf(AdNetwork.META to listOf("id"))
+                mapOf(AdNetwork.META to listOf("id")),
             )
         )
         assertEquals(FailureCode.INVALID_ID, result.errors.single().code)
@@ -222,7 +225,7 @@ class NetworkAdsTest {
             AdPlacement(
                 "reward",
                 AdFormat.REWARDED,
-                mapOf(AdNetwork.APPLOVIN to listOf("reward-id"))
+                mapOf(AdNetwork.APPLOVIN to listOf("reward-id")),
             )
         )
         val sdkAd = FakeReward()
@@ -239,7 +242,11 @@ class NetworkAdsTest {
     @Test
     fun backgroundSdkCallbacksReachListenerOnMainThread() {
         load()
-        Thread { fake.loads.single().onSuccess(FakeInterstitial()) }.apply { start(); join() }
+        Thread { fake.loads.single().onSuccess(FakeInterstitial()) }
+            .apply {
+                start()
+                join()
+            }
         idle()
         assertEquals(Looper.getMainLooper(), result.callbackLooper)
         assertEquals(1, result.ads.size)
@@ -262,8 +269,10 @@ class NetworkAdsTest {
         val ads = mutableListOf<LoadedAd>()
         val errors = mutableListOf<AdFailure>()
         var callbackLooper: Looper? = null
+
         override fun onLoaded(ad: LoadedAd) {
-            callbackLooper = Looper.myLooper(); ads += ad
+            callbackLooper = Looper.myLooper()
+            ads += ad
         }
 
         override fun onFailure(failure: AdFailure) {
@@ -274,6 +283,7 @@ class NetworkAdsTest {
     private class Events : AdEvents {
         var closed = 0
         var rewards = 0
+
         override fun onClosed() {
             closed++
         }
@@ -287,12 +297,14 @@ class NetworkAdsTest {
         var eventSink: MediationInterstitialAdCallback? = null
         var shows = 0
         var destroyed = 0
+
         override fun setCallback(callback: MediationInterstitialAdCallback?) {
             this.eventSink = callback
         }
 
         override fun showAd(context: Context) {
-            shows++; eventSink?.onAdOpened()
+            shows++
+            eventSink?.onAdOpened()
         }
 
         override fun destroy() {
@@ -302,6 +314,7 @@ class NetworkAdsTest {
 
     private class FakeReward : MediationRewardedAd {
         var eventSink: MediationRewardedAdCallback? = null
+
         override fun setCallback(callback: MediationRewardedAdCallback?) {
             this.eventSink = callback
         }
@@ -317,14 +330,16 @@ class NetworkAdsTest {
         var initializer: InitializationCompleteCallback? = null
         val ids = mutableListOf<String>()
         val loads =
-            mutableListOf<MediationAdLoadCallback<MediationInterstitialAd, MediationInterstitialAdCallback>>()
+            mutableListOf<
+                MediationAdLoadCallback<MediationInterstitialAd, MediationInterstitialAdCallback>
+            >()
         var reward: MediationAdLoadCallback<MediationRewardedAd, MediationRewardedAdCallback>? =
             null
 
         override fun initialize(
             context: Context,
             configuration: MediationConfiguration,
-            callback: InitializationCompleteCallback
+            callback: InitializationCompleteCallback,
         ) {
             initCalls++
             initializer = callback
@@ -333,7 +348,8 @@ class NetworkAdsTest {
 
         override fun loadInterstitialAd(
             config: MediationInterstitialAdConfiguration,
-            callback: MediationAdLoadCallback<MediationInterstitialAd, MediationInterstitialAdCallback>
+            callback:
+                MediationAdLoadCallback<MediationInterstitialAd, MediationInterstitialAdCallback>,
         ) {
             ids += config.adUnit
             loads += callback
@@ -341,7 +357,7 @@ class NetworkAdsTest {
 
         override fun loadRewardedAd(
             config: MediationRewardedAdConfiguration,
-            callback: MediationAdLoadCallback<MediationRewardedAd, MediationRewardedAdCallback>
+            callback: MediationAdLoadCallback<MediationRewardedAd, MediationRewardedAdCallback>,
         ) {
             reward = callback
         }

@@ -1,11 +1,32 @@
 <navigation xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/habit_graph"
-    app:startDestination="@id/introFragment">
+    app:startDestination="@id/habitSplashFragment">
+
+    <fragment
+        android:id="@+id/habitSplashFragment"
+        android:name="com.example.base.ui.fragments.habit.splash.HabitSplashFragment"
+        android:label="Splash"
+        tools:layout="@layout/fragment_habit_splash" />
+
+    <fragment
+        android:id="@+id/languageFragment"
+        android:name="com.example.base.ui.fragments.language.LanguageFragment"
+        android:label="Language"
+        tools:layout="@layout/fragment_language" />
+
+    <fragment
+        android:id="@+id/languageDupFragment"
+        android:name="com.example.base.ui.fragments.language.LanguageDupFragment"
+        android:label="Language"
+        tools:layout="@layout/fragment_language" />
+
     <fragment
         android:id="@+id/introFragment"
         android:name="com.example.base.ui.fragments.habit.onboarding.IntroFragment"
-        android:label="IntroFragment" />
+        android:label="IntroFragment"
+        tools:layout="@layout/fragment_habit_guide" />
 
     <fragment
         android:id="@+id/wakeFragment"
@@ -131,4 +152,9 @@
         android:id="@+id/adNetworkFragment"
         android:name="com.example.base.ui.fragments.ads.AdNetworkFragment"
         android:label="Ad network" />
+    <fragment
+        android:id="@+id/premiumFragment"
+        android:name="com.example.base.ui.fragments.habit.premium.PremiumFragment"
+        android:label="Premium"
+        tools:layout="@layout/fragment_premium" />
 </navigation>

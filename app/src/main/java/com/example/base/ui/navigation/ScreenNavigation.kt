@@ -56,6 +56,11 @@ fun Fragment.navigateHome(recreateHost: Boolean = false, onNavigated: () -> Unit
 }
 
 fun Fragment.navigateBack() {
+    if (activity is com.example.base.ui.activities.MainActivity &&
+        findNavController().graph.id == R.id.habit_graph) {
+        habitBack()
+        return
+    }
     withCurrentScreen { controller ->
         if (!controller.popBackStack()) requireActivity().finish()
     }

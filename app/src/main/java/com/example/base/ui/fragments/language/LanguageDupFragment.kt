@@ -6,13 +6,16 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import androidx.recyclerview.widget.LinearLayoutManager
+import androidx.navigation.fragment.findNavController
 import com.example.base.R
 import com.example.base.ads.AdUnit
 import com.example.base.ads.preloadNative
 import com.example.base.ads.showNative
 import com.example.base.databinding.FragmentLanguageBinding
+import com.example.base.domain.habit.HabitRepository
 import com.example.base.firebase.RemoteConfigCache
 import com.example.base.firebase.TrackEvent
+import com.example.base.ui.activities.MainActivity
 import com.example.base.ui.base.extension.setColorById
 import com.example.base.ui.base.extension.visibleView
 import com.example.base.ui.base.storage.AppPrefers
@@ -22,9 +25,13 @@ import com.example.base.ui.navigation.navigateHome
 import com.example.base.ui.navigation.navigateTo
 import com.example.base.utils.LanguageUtils
 import kotlinx.coroutines.launch
+import org.koin.android.ext.android.inject
 import org.koin.androidx.viewmodel.ext.android.activityViewModel
 
 class LanguageDupFragment : BaseFragment<FragmentLanguageBinding>() {
+
+    private val habits: HabitRepository by inject()
+    private val isHabitFlow get() = findNavController().graph.id == R.id.habit_graph
 
     private val viewModel: LanguageViewModel by activityViewModel()
 
@@ -112,7 +119,13 @@ class LanguageDupFragment : BaseFragment<FragmentLanguageBinding>() {
                     host.recreate()
                 }
             }
-            if (RemoteConfigCache.isShowOnboardScreen) {
+            if (isHabitFlow) {
+                navigateTo(
+                    if (habits.profile.value.finished) R.id.habitHomeFragment else R.id.introFragment,
+                    replaceCurrent = true,
+                    onNavigated = applyLocale
+                )
+            } else if (RemoteConfigCache.isShowOnboardScreen) {
                 navigateTo(
                     R.id.onBoardingFragment,
                     replaceCurrent = true,
@@ -127,8 +140,9 @@ class LanguageDupFragment : BaseFragment<FragmentLanguageBinding>() {
     private fun initAds() {
         showNative(AdUnit.NATIVE_LANGUAGE_DUP, binding.flContainerAd, R.layout.layout_native_large)
 
-        // load native onboarding 1
-        if (RemoteConfigCache.isShowOnboardScreen) {
+        if (isHabitFlow) {
+            (activity as? MainActivity)?.preloadIntroNative(firstOpen = !habits.profile.value.finished)
+        } else if (RemoteConfigCache.isShowOnboardScreen) {
             preloadNative(AdUnit.NATIVE_OB_1, R.layout.layout_native_medium)
         }
     }

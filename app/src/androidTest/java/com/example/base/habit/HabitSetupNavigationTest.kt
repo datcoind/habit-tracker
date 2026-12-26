@@ -12,7 +12,8 @@ import org.junit.Test
 
 /** Run on a fresh test installation; does not clear existing user data. */
 class HabitSetupNavigationTest {
-    @Test fun completeFirstRoutineAndRecreateHome() {
+    @Test
+    fun completeFirstRoutineAndRecreateHome() {
         ActivityScenario.launch(MainActivity::class.java).use { scenario ->
             onView(withId(R.id.next)).perform(click())
             awaitTitle(R.string.habit_wake_title)
@@ -35,15 +36,21 @@ class HabitSetupNavigationTest {
             onView(withText("Read a book")).check(matches(isDisplayed()))
         }
     }
+
     private fun awaitTitle(text: Int) {
-        val until=System.currentTimeMillis()+8000
-        var last:Throwable?=null
-        while(System.currentTimeMillis()<until) {
-            try { onView(withId(R.id.title)).check(matches(withText(text))); return }
-            catch(e:AssertionError) {last=e}
-            catch(e:androidx.test.espresso.NoMatchingViewException) {last=e}
+        val until = System.currentTimeMillis() + 8000
+        var last: Throwable? = null
+        while (System.currentTimeMillis() < until) {
+            try {
+                onView(withId(R.id.title)).check(matches(withText(text)))
+                return
+            } catch (e: AssertionError) {
+                last = e
+            } catch (e: androidx.test.espresso.NoMatchingViewException) {
+                last = e
+            }
             Thread.sleep(100)
         }
-        throw AssertionError("Expected screen title $text",last)
+        throw AssertionError("Expected screen title $text", last)
     }
 }

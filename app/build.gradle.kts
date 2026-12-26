@@ -17,7 +17,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.base"
+        applicationId = "com.habittracker.todolist.daily"
         minSdk = 24
         targetSdk = 37
         versionCode = 100
@@ -32,7 +32,10 @@ android {
     flavorDimensions += "adsEngine"
     productFlavors {
         create("legacy") { dimension = "adsEngine" }
-        create("nextgen") { dimension = "adsEngine"; isDefault = true }
+        create("nextgen") {
+            dimension = "adsEngine";
+            isDefault = true
+        }
     }
 
     buildTypes {
@@ -51,7 +54,7 @@ android {
 
         release {
             manifestPlaceholders += mapOf(
-                "admob_app_id" to "ca-app-pub-1375357090516494~5332548846"
+                "admob_app_id" to "ca-app-pub-3940256099942544~3347511713"
             )
             buildConfigField("String", "config_id_ads", "\"config_id_ads_release\"")
             buildConfigField("String", "config_ads", "\"config_ads_release\"")
@@ -109,6 +112,7 @@ dependencies {
     implementation(libs.androidx.activity)
     implementation(libs.androidx.constraintlayout)
     testImplementation(libs.junit)
+    testImplementation(libs.kotlinx.coroutines.test)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
 

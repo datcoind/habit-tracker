@@ -38,7 +38,9 @@ Agents must start with `AGENTS.md`, then read:
 
 ## Startup, Ads And Artwork
 
-See [ads integration](docs/ADS_INTEGRATION.md) for placement configuration, consent, offline defaults, Native Full error handling, tracking, back and insets. First-install flow is Splash → Language → Language Dup → Onboarding 1/2/3 → Native Full (when eligible) → Main. Screens use Fragment Navigation Component.
+See [ads integration](docs/ADS_INTEGRATION.md) for placement configuration, consent, offline defaults, Native Full error handling, tracking, back and insets. The active Habit startup is Splash → Intro for new users, or Splash → Today after setup. Splash waits for Remote Config and UMP before requesting its interstitial; closing the ad continues navigation. See [Habit Splash](docs/HABIT_SPLASH.md). The retained base graph is separate. Screens use Fragment Navigation Component.
+
+Premium is available from **Me → Go Premium**. Continue performs a local simulated purchase, immediately removes ads and retains Premium after restarting the app. No charge or subscription is created. See [Premium simulation](docs/HABIT_PREMIUM.md).
 
 Debug defaults use Google demo ad units; release defaults have no placement IDs. Configure this app's own AdMob, Firebase and optional tracking credentials before distribution.
 

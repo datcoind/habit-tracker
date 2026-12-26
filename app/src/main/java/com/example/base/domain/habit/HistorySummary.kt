@@ -10,32 +10,36 @@ data class HistorySummary(
     val perfectDays: Int,
     val scheduledCount: Int = 0,
     val finishedScheduledCount: Int = 0,
-    val perfectDaysThisWeek: Int = 0
+    val perfectDaysThisWeek: Int = 0,
 )
 
-/** Reference Calendar: status 1 (finished) and 2 (day off) both settle a scheduled habit.
- * Streaks count consecutive calendar dates on which every scheduled habit is settled.
- * An unfinished today leaves yesterday's streak available until the day ends.
+/**
+ * Reference Calendar: status 1 (finished) and 2 (day off) both settle a scheduled habit. Streaks
+ * count consecutive calendar dates on which every scheduled habit is settled. An unfinished today
+ * leaves yesterday's streak available until the day ends.
  */
 class CalculateHistoryUseCase {
     operator fun invoke(habits: List<Habit>, today: LocalDate, firstDay: Int = 1): HistorySummary {
         require(firstDay in 1..7)
-        val first = habits.minOfOrNull { LocalDate.parse(it.created) } ?: return HistorySummary(
-            0,
-            0,
-            0,
-            0,
-            0
-        )
+        val first =
+            habits.minOfOrNull { LocalDate.parse(it.created) }
+                ?: return HistorySummary(
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                )
         val monday = today.minusDays(((today.dayOfWeek.value - firstDay + 7) % 7).toLong())
         val settled = habits.map { it.completedDates + it.skippedDates }
         // A check-in belongs to its chosen local calendar date permanently. Travel or a
         // manual clock correction must not relabel it, delete it, or count it twice.
         val recordedDays = settled.flatten().map(LocalDate::parse).toSortedSet()
-        val perfect = recordedDays.filterTo(sortedSetOf()) { date ->
-            val due = habits.indices.filter { habits[it].isRequiredOn(date, firstDay) }
-            due.isNotEmpty() && due.all { date.toString() in settled[it] }
-        }
+        val perfect =
+            recordedDays.filterTo(sortedSetOf()) { date ->
+                val due = habits.indices.filter { habits[it].isRequiredOn(date, firstDay) }
+                due.isNotEmpty() && due.all { date.toString() in settled[it] }
+            }
         var scheduled = 0
         var finished = 0
         var day = first
@@ -57,7 +61,8 @@ class CalculateHistoryUseCase {
         // Current streak ends at the current local day (or yesterday while today is open).
         day = if (today in perfect) today else today.minusDays(1)
         while (day in perfect) {
-            current++; day = day.minusDays(1)
+            current++
+            day = day.minusDays(1)
         }
         val records = settled.flatMap { dates -> dates.map(LocalDate::parse) }
         return HistorySummary(
@@ -68,26 +73,29 @@ class CalculateHistoryUseCase {
             perfect.size,
             scheduled,
             finished,
-            perfect.count { !it.isBefore(monday) && !it.isAfter(today) })
+            perfect.count { !it.isBefore(monday) && !it.isAfter(today) },
+        )
     }
 }
 
 /** Flexible habits stop blocking perfect days once their current period's quota is settled. */
 fun Habit.isRequiredOn(date: LocalDate, firstDay: Int = 1): Boolean {
     require(firstDay in 1..7)
-    if (scheduleHistory.isNotEmpty()) return forDate(date).copy(scheduleHistory = emptyList())
-        .isRequiredOn(date, firstDay)
+    if (scheduleHistory.isNotEmpty())
+        return forDate(date).copy(scheduleHistory = emptyList()).isRequiredOn(date, firstDay)
     if (!isScheduledOn(date)) return false
     if (period == HabitPeriod.DAYS) return true
-    val start = when (period) {
-        HabitPeriod.WEEK -> date.minusDays(((date.dayOfWeek.value - firstDay + 7) % 7).toLong())
-        HabitPeriod.MONTH -> date.withDayOfMonth(1)
-        HabitPeriod.YEAR -> date.withDayOfYear(1)
-        HabitPeriod.DAYS -> date
-    }
-    val before = (completedDates + skippedDates).count {
-        val d = LocalDate.parse(it)
-        !d.isBefore(start) && d.isBefore(date)
-    }
+    val start =
+        when (period) {
+            HabitPeriod.WEEK -> date.minusDays(((date.dayOfWeek.value - firstDay + 7) % 7).toLong())
+            HabitPeriod.MONTH -> date.withDayOfMonth(1)
+            HabitPeriod.YEAR -> date.withDayOfYear(1)
+            HabitPeriod.DAYS -> date
+        }
+    val before =
+        (completedDates + skippedDates).count {
+            val d = LocalDate.parse(it)
+            !d.isBefore(start) && d.isBefore(date)
+        }
     return before < frequency
 }

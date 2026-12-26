@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="splash_build_habits">Build lasting habits, one day at a time</string>
+    <string name="splash_preparing">Preparing your daily habits</string>
+    <string name="splash_loading_ad">Loading advertisement</string>
+    <plurals name="splash_streak">
+        <item quantity="one">Your %d-day streak</item>
+        <item quantity="other">Your %d-day streak</item>
+    </plurals>
+    <plurals name="splash_week_check_ins">
+        <item quantity="one">%d check-in this week</item>
+        <item quantity="other">%d check-ins this week</item>
+    </plurals>
+</resources>

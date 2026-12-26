@@ -37,7 +37,7 @@ media views và tracking registration thuộc SDK từng vendor.
 `AppNetworkAds` singleton là entry point runtime: đọc asset config, configure
 provider, lưu selection/enabled, cập nhật UMP, load và tracking. Koin đăng ký
 repository và ViewModel; màn **Me → General → Ad network** chọn network, format,
-bật/tắt, load ad và mở privacy options. Không tự chèn ads vào click Habit.
+bật/tắt, load ad và mở privacy options. Inter của luồng Habit được chèn tại các lần chuyển màn từ Home trở đi, bao gồm Back đã xác nhận. Tick/check, thay đổi filter và mở/hủy dialog không chuyển màn không chèn inter. Xem `HABIT_NAVIGATION_ADS.md`.
 
 `AdNetworkRepository` là interface domain; ViewModel không giữ Activity/View.
 Activity/View lifecycle nằm ở Fragment/provider. Bản Next-Gen dùng cùng router

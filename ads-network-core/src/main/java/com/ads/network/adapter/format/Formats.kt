@@ -11,7 +11,8 @@ import com.ads.network.adapter.callback.MediationRewardedAdCallback
 import com.ads.network.adapter.ui.UnifiedNativeAdViewBinder
 
 interface MediationBaseAd<C : MediationAdCallback> {
-    fun setCallback(callback: C?);
+    fun setCallback(callback: C?)
+
     fun destroy() {}
 }
 

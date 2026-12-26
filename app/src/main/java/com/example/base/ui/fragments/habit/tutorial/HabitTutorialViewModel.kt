@@ -7,8 +7,12 @@ import kotlinx.coroutines.launch
 
 class HabitTutorialViewModel(private val repository: HabitTutorialRepository) : ViewModel() {
     val step = repository.step
+
     fun begin(after: () -> Unit) {
-        viewModelScope.launch { repository.begin(); after() }
+        viewModelScope.launch {
+            repository.begin()
+            after()
+        }
     }
 
     fun next() {

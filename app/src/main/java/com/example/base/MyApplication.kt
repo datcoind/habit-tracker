@@ -5,15 +5,15 @@ import androidx.appcompat.app.AppCompatDelegate
 import com.example.base.di.appModule
 import com.example.base.di.networkModule
 import com.example.base.di.vmModule
-import com.example.base.firebase.RemoteConfigManager
 import com.example.base.ui.base.storage.AppPrefers
-import com.google.firebase.FirebaseApp
 import org.koin.android.ext.koin.androidContext
 import org.koin.android.ext.koin.androidLogger
 import org.koin.core.context.startKoin
 
 class MyApplication : Application() {
     var startupInitialized = false
+        internal set
+    var mainActivityCreatedInProcess = false
         internal set
 
 
@@ -32,10 +32,20 @@ class MyApplication : Application() {
         startKoin {
             androidLogger()
             androidContext(this@MyApplication)
-            modules(appModule, networkModule, vmModule, com.example.base.di.habitModule, com.example.base.di.adsNetworkModule)
+            modules(
+                appModule,
+                networkModule,
+                vmModule,
+                com.example.base.di.habitModule,
+                com.example.base.di.adsNetworkModule,
+                com.example.base.di.startupModule,
+                com.example.base.di.premiumModule
+            )
         }
 
+        org.koin.core.context.GlobalContext.get().get<com.example.base.ads.premium.PremiumAdsObserver>().start()
+
         com.example.base.data.habit.ReminderScheduler.reschedule(this)
-        // The habit flow is local and free; no advertising SDK is initialized.
+        // Splash owns Remote Config and consent; ad SDKs initialize only after both gates.
     }
 }

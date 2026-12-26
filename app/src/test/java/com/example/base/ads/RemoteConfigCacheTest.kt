@@ -83,15 +83,26 @@ class RemoteConfigCacheTest {
         assertTrue(RemoteConfigCache.isShowOnboardScreen)
     }
 
-    @Test fun baseLanguageKeyRemainsSupported() {
-        RemoteConfigCache.init(mapOf("is_show_language_reopen" to "true"))
-        assertTrue(RemoteConfigCache.isShowLanguageReopen)
+    @Test fun firstOpenLanguageFlagControlsLanguageScreen() {
+        RemoteConfigCache.init(mapOf("is_show_language_screen" to "true"))
+        assertTrue(RemoteConfigCache.isShowLanguageScreen)
+        RemoteConfigCache.init(mapOf("is_show_language_screen" to "false"))
+        assertFalse(RemoteConfigCache.isShowLanguageScreen)
     }
 
-    @Test fun referenceLanguageKeyOverridesLegacyBundledValue() {
-        RemoteConfigCache.init(mapOf("is_show_language_reopen" to "false"),
-            mapOf("is_show_language_screen_reopen" to "true"))
-        assertTrue(RemoteConfigCache.isShowLanguageReopen)
+    @Test fun firstOpenAndReopenLanguageFlagsAreIndependent() {
+        RemoteConfigCache.init(mapOf(
+            "is_show_language_screen" to "false",
+            "is_show_language_screen_reopen" to "true"
+        ))
+        assertFalse(RemoteConfigCache.isShowLanguageScreen)
+        assertTrue(RemoteConfigCache.isShowLanguageScreenReopen)
+        RemoteConfigCache.init(mapOf(
+            "is_show_language_screen" to "true",
+            "is_show_language_screen_reopen" to "false"
+        ))
+        assertTrue(RemoteConfigCache.isShowLanguageScreen)
+        assertFalse(RemoteConfigCache.isShowLanguageScreenReopen)
     }
 
     @Test fun remoteTimeoutHasUpperBound() {

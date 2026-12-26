@@ -4,6 +4,7 @@ The Habit XML/ViewBinding UI lives under `app/src/main/java/com/example/base/ui/
 
 | Package | Responsibility |
 | --- | --- |
+| `splash` | Startup UI, consent/config gate and interstitial handoff |
 | `today` | Today screen and habit rows |
 | `create`, `catalog` | Create flow, preset categories and habit catalog |
 | `editor` | Edit and repeat screens, editor ViewModel |

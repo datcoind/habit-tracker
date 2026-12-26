@@ -1,0 +1,15 @@
+<resources>
+<string name="premium_title">GO PREMIUM</string>
+<string name="premium_subtitle">Enjoy your journey of becoming a better you</string>
+<string name="premium_habits">Unlimited number of habits</string>
+<string name="premium_journeys">Join journeys well-designed by experts</string>
+<string name="premium_no_ads">Remove ads</string>
+<string name="premium_continue">CONTINUE</string>
+<string name="premium_price">%1$s/year · simulated price</string>
+<string name="premium_mock_notice">Simulated purchase · no payment is taken</string>
+<string name="premium_mock_details">Tap Continue to activate Premium immediately on this device and remove ads. This demo does not start a subscription or charge your account. Premium remains active after restarting the app.</string>
+<string name="premium_active">PREMIUM ACTIVE</string>
+<string name="premium_success">Premium activated. Enjoy your ad-free experience!</string>
+<string name="premium_failure">Could not save Premium. Please try again.</string>
+<string name="premium_close">Close Premium</string>
+</resources>

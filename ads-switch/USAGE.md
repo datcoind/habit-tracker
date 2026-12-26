@@ -26,7 +26,7 @@ bash gradlew :app:assembleLegacyDebug
 Vào **Me → General → Ad network**:
 
 1. Chọn `nextgen`, `applovin`, `inmobi`, `ironsource`, `liftoff`, `meta` hoặc `unity`.
-2. Bật **Enable network ads**; mặc định tắt.
+2. **Enable network ads** mặc định bật cho cài đặt mới để hỗ trợ Splash. Lựa chọn tắt đã lưu được giữ nguyên.
 3. Chọn format có hỗ trợ.
 4. Bấm **Load configured ad**. App cập nhật UMP và hiển thị form nếu cần trước khi
    request. Native/banner xuất hiện trong preview; fullscreen được show khi host hợp lệ.
@@ -168,3 +168,5 @@ bash gradlew :ads-switch:connectedDebugAndroidTest
 Bài instrumentation cuối kiểm tra provider discovery, không gửi request quảng cáo
 thật. Tests/build không thay thế nghiệm thu ad fill, CMP và revenue bằng tài khoản
 thực. Lint và số test thực chạy được ghi ở tài liệu kiến trúc.
+
+Native medium Intro dùng placement `native_intro`, preload từ Splash chỉ khi còn vào Intro. Inter điều hướng dùng `inter_in_app` cho mỗi chuyển màn từ Home trở đi, kể cả Back sau xác nhận. Xem [chi tiết luồng](../docs/HABIT_NAVIGATION_ADS.md).

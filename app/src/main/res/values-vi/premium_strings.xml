@@ -1,0 +1,15 @@
+<resources>
+<string name="premium_title">GO PREMIUM</string>
+<string name="premium_subtitle">Tận hưởng hành trình trở thành phiên bản tốt hơn của bạn</string>
+<string name="premium_habits">Không giới hạn số lượng thói quen</string>
+<string name="premium_journeys">Tham gia hành trình do chuyên gia thiết kế</string>
+<string name="premium_no_ads">Xóa quảng cáo</string>
+<string name="premium_continue">TIẾP TỤC</string>
+<string name="premium_price">%1$s/năm · giá giả lập</string>
+<string name="premium_mock_notice">Mua giả lập · không thu tiền</string>
+<string name="premium_mock_details">Nhấn Tiếp tục để kích hoạt Premium ngay trên thiết bị này và xóa quảng cáo. Bản thử nghiệm không tạo đăng ký hay trừ tiền tài khoản. Premium vẫn được giữ khi mở lại ứng dụng.</string>
+<string name="premium_active">PREMIUM ĐÃ KÍCH HOẠT</string>
+<string name="premium_success">Đã kích hoạt Premium và xóa quảng cáo!</string>
+<string name="premium_failure">Chưa thể lưu Premium. Vui lòng thử lại.</string>
+<string name="premium_close">Đóng Premium</string>
+</resources>

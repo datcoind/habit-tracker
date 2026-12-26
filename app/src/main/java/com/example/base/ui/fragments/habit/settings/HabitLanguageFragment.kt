@@ -26,21 +26,24 @@ class HabitLanguageFragment : ReferenceSettingsFragment(R.string.ref_languages) 
                     "",
                     "top"
                 )
-            ); languages.forEach { (code, name) ->
+            )
+            languages.forEach { (code, name) ->
+                add(
+                    ReferenceRow.Setting(
+                        "lang:$code",
+                        name,
+                        if (settings.settings.value.language == code) getString(R.string.habit_selected) else ""
+                    )
+                )
+            }
+            add(ReferenceRow.Heading("", "note"))
             add(
                 ReferenceRow.Setting(
-                    "lang:$code",
-                    name,
-                    if (settings.settings.value.language == code) getString(R.string.habit_selected) else ""
+                    "note",
+                    getString(R.string.ref_language_note),
+                    arrow = false
                 )
             )
-        }; add(ReferenceRow.Heading("", "note")); add(
-            ReferenceRow.Setting(
-                "note",
-                getString(R.string.ref_language_note),
-                arrow = false
-            )
-        )
         })
     }
 

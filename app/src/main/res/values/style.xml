@@ -38,7 +38,7 @@
         <item name="android:textSize">@dimen/_12ssp</item>
         <item name="android:includeFontPadding">false</item>
         <item name="android:gravity">center</item>
-        <item name="android:fontFamily">@font/urbanist_regular</item>
+        <item name="android:fontFamily">@font/ref_lato_regular</item>
     </style>
 
     <style name="TextViewMedium">
@@ -47,7 +47,7 @@
         <item name="android:textSize">@dimen/_12ssp</item>
         <item name="android:includeFontPadding">false</item>
         <item name="android:gravity">center</item>
-        <item name="android:fontFamily">@font/urbanist_medium</item>
+        <item name="android:fontFamily">@font/ref_montserrat_medium</item>
     </style>
 
     <style name="TextViewSemiBold">
@@ -56,7 +56,7 @@
         <item name="android:layout_height">wrap_content</item>
         <item name="android:textSize">@dimen/_12ssp</item>
         <item name="android:gravity">center</item>
-        <item name="android:fontFamily">@font/urbanist_semibold</item>
+        <item name="android:fontFamily">@font/ref_montserrat_extra_bold</item>
     </style>
 
     <style name="TextViewBold">

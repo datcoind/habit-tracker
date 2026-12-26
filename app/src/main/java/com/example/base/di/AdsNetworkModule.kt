@@ -8,7 +8,7 @@ import org.koin.core.module.dsl.viewModel
 import org.koin.dsl.module
 
 val adsNetworkModule = module {
-    single { AppNetworkAds(androidContext()) }
+    single { AppNetworkAds(androidContext(), get()) }
     single<AdNetworkRepository> { get<AppNetworkAds>() }
     viewModel { AdNetworkViewModel(get()) }
 }

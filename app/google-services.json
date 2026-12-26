@@ -1,21 +1,21 @@
 {
   "project_info": {
-    "project_number": "977522221802",
-    "project_id": "base-code-xml",
-    "storage_bucket": "base-code-xml.firebasestorage.app"
+    "project_number": "1042450895813",
+    "project_id": "habit-tracker-115fe",
+    "storage_bucket": "habit-tracker-115fe.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:977522221802:android:b7e77f45d775b0e41b6d93",
+        "mobilesdk_app_id": "1:1042450895813:android:0b597743ccf384954bb1ac",
         "android_client_info": {
-          "package_name": "com.example.base"
+          "package_name": "com.habittracker.todolist.daily"
         }
       },
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyAMwCsFAFAOBXsvi9hSjXd6af9wvS-xEkU"
+          "current_key": "AIzaSyBsFqPlRELCQFSQnza7LFKAQw8ekoizZMo"
         }
       ],
       "services": {

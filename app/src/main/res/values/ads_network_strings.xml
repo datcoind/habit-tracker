@@ -15,4 +15,5 @@
     <string name="ads_closed">Ad closed.</string>
     <string name="ads_reward">Reward received: %1$d %2$s</string>
     <string name="ads_meta_bidding">Meta requires a valid auction result. Configure the bidding integration before loading.</string>
+    <string name="ads_switch_network">Switch ads</string>
 </resources>

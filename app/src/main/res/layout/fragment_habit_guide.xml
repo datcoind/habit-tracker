@@ -320,7 +320,7 @@
         android:paddingHorizontal="@dimen/ref_dp_50"
         android:paddingTop="@dimen/ig_space_small"
         android:paddingBottom="@dimen/ig_space_large"
-        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/introNativeAdContainer"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent">
 
@@ -367,4 +367,23 @@
             android:text="@string/flow_restore"
             android:visibility="gone" />
     </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/introNativeAdContainer"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <FrameLayout
+            android:id="@+id/introNativeContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <include
+            android:id="@+id/introNativeShimmer"
+            layout="@layout/shimmer_native_medium" />
+    </FrameLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>

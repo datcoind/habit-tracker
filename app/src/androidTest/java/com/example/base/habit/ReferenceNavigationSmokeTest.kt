@@ -11,7 +11,8 @@ import org.junit.Test
 
 /** Read-only smoke test; setup is completed manually before running on the real phone. */
 class ReferenceNavigationSmokeTest {
-    @Test fun journeysHistoryAndMeKeepTheirOwnNavigation() {
+    @Test
+    fun journeysHistoryAndMeKeepTheirOwnNavigation() {
         ActivityScenario.launch(MainActivity::class.java).use { scenario ->
             onView(withId(R.id.habit_tab_journey)).perform(click())
             awaitText(R.string.ref_recommended)
@@ -27,7 +28,8 @@ class ReferenceNavigationSmokeTest {
             onView(withText(R.string.ref_general)).perform(click())
             onView(withText(R.string.ref_periods)).perform(click())
             awaitText(R.string.ref_end_day)
-            pressBack();pressBack()
+            pressBack()
+            pressBack()
             onView(withText(R.string.ref_backup)).perform(click())
             awaitText(R.string.ref_backup_export)
             pressBack()
@@ -36,15 +38,21 @@ class ReferenceNavigationSmokeTest {
             onView(withText("GO PREMIUM")).check(doesNotExist())
         }
     }
-    private fun awaitText(text:Int) {
-        val end=System.currentTimeMillis()+8000
-        var last:Throwable?=null
-        while(System.currentTimeMillis()<end){
-            try {onView(withText(text)).check(matches(isDisplayed()));return}
-            catch(e:AssertionError){last=e}
-            catch(e:androidx.test.espresso.NoMatchingViewException){last=e}
+
+    private fun awaitText(text: Int) {
+        val end = System.currentTimeMillis() + 8000
+        var last: Throwable? = null
+        while (System.currentTimeMillis() < end) {
+            try {
+                onView(withText(text)).check(matches(isDisplayed()))
+                return
+            } catch (e: AssertionError) {
+                last = e
+            } catch (e: androidx.test.espresso.NoMatchingViewException) {
+                last = e
+            }
             Thread.sleep(100)
         }
-        throw AssertionError("Expected screen text $text",last)
+        throw AssertionError("Expected screen text $text", last)
     }
 }

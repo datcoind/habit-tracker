@@ -33,7 +33,7 @@ android {
     productFlavors {
         create("legacy") { dimension = "adsEngine" }
         create("nextgen") {
-            dimension = "adsEngine";
+            dimension = "adsEngine"
             isDefault = true
         }
     }

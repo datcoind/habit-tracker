@@ -102,4 +102,4 @@ Habit UI package map: [HABIT_PACKAGES.md](docs/HABIT_PACKAGES.md).
 ## Product & Market Analysis
 
 - [PRODUCT_MARKET_ANALYSIS.md](PRODUCT_MARKET_ANALYSIS.md)
-- Build APK/XAPK: [Habit-Tracker-Habit-Diary-1.4.0-arm64-v8a.xapk](apk/Habit-Tracker-Habit-Diary-1.4.0-arm64-v8a.xapk)
+- Build APK: [habit-tracker_v1.0.0-nextgen-debug.apk](app/build/outputs/apk/nextgen/debug/habit-tracker_v1.0.0-nextgen-debug.apk)

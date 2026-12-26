@@ -22,6 +22,7 @@ import com.example.base.domain.habit.Habit
 import com.example.base.domain.habit.HabitGoal
 import com.example.base.domain.habit.normalizeHabitTargets
 import com.example.base.domain.habit.toggleHabitTarget
+import com.example.base.firebase.TrackEvent
 import com.example.base.ui.activities.MainActivity
 import com.example.base.ui.base.extension.collect
 import com.example.base.ui.base.ui.BaseFragment
@@ -78,6 +79,14 @@ abstract class HabitGuideFragment(private val page: Int) :
         super.onCreate(state)
         restored = state
         generated = state?.getBoolean("generated") ?: false
+    }
+
+    override fun onResume() {
+        super.onResume()
+        if (!model.profile.value.finished) {
+            // IntroFragment (page 0) and WakeTimeFragment (page 1) show the same first step.
+            TrackEvent.logEventOncePerSession("intro_${actual - 1}")
+        }
     }
 
     override fun onSaveInstanceState(state: Bundle) {

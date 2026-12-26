@@ -8,7 +8,6 @@ import androidx.fragment.app.FragmentActivity
 import androidx.lifecycle.DefaultLifecycleObserver
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleOwner
-import com.ads.network.adapter.ui.UnifiedNativeAdViewBinder
 import com.ads.network.switching.AdEvents
 import com.ads.network.switching.AdFailure
 import com.ads.network.switching.AdFormat
@@ -196,7 +195,7 @@ fun Fragment.loadAndShowNative(
             ad.close()
             return
         }
-        val rendered = runCatching { ad.render(UnifiedNativeAdViewBinder(host)) }.getOrNull()
+        val rendered = runCatching { ad.render(nativeAdBinder(host, idLayout)) }.getOrNull()
         shimmer?.stopShimmer()
         container.removeAllViews()
         if (rendered == null) {
@@ -206,7 +205,7 @@ fun Fragment.loadAndShowNative(
             return
         }
         container.visibility = View.VISIBLE
-        container.addView(rendered)
+        container.addView(rendered, FrameLayout.LayoutParams(-1, -2))
         owner.lifecycle.addObserver(
             object : DefaultLifecycleObserver {
                 override fun onDestroy(owner: LifecycleOwner) {

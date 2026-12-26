@@ -1,6 +1,6 @@
 # Ads and startup integration
 
-Approved scope: port the ads SDK and startup ads/tracking from datu-text-on-photo into this XML/ViewBinding base. Keep the base package, Firebase project and preference keys. Use Fragment Navigation Component.
+Approved scope: port the ads SDK and startup ads/tracking into this XML/ViewBinding base. Keep the base package, Firebase project and preference keys. Use Fragment Navigation Component.
 
 ## Implementation
 - [x] Copy ads module (source, resources and tests only); wire Gradle and mediation dependencies. Keep provider credentials empty until configured for the new app.

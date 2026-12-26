@@ -1,5 +1,6 @@
 package com.example.base.ui.navigation
 
+import android.os.SystemClock
 import androidx.activity.OnBackPressedCallback
 import androidx.fragment.app.FragmentActivity
 import androidx.lifecycle.DefaultLifecycleObserver
@@ -11,7 +12,8 @@ import androidx.navigation.NavController
 import com.example.base.ads.habit.HabitAdGateway
 import com.example.base.ads.startup.SplashAds
 import com.example.base.domain.ads.NavigationAdGate
-import com.example.base.ui.dialog.ads.AdLoadingDialog
+import com.example.base.firebase.RemoteConfigCache
+import com.example.base.ui.dialogs.AdLoadingDialog
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
@@ -21,6 +23,8 @@ class HabitAdsController(
     private val activity: FragmentActivity,
     private val gateway: HabitAdGateway,
     private val loadingTimeoutMillis: Long = 8_000,
+    private val timeIntervalMillis: () -> Long = { RemoteConfigCache.interTimeInterval },
+    private val elapsedRealtime: () -> Long = { SystemClock.elapsedRealtime() },
 ) : DefaultLifecycleObserver {
     private val transitionGate = NavigationAdGate()
     private var destroyed = false
@@ -38,6 +42,7 @@ class HabitAdsController(
     private var watchdog: Job? = null
     private var showJob: Job? = null
     private var blockedBack: OnBackPressedCallback? = null
+    private var lastInterShownAtElapsedMs: Long = 0L
 
     init {
         activity.lifecycle.addObserver(this)
@@ -91,6 +96,7 @@ class HabitAdsController(
 
                         override fun onClosed() {
                             if (generation != interGeneration || destroyed) return
+                            lastInterShownAtElapsedMs = elapsedRealtime()
                             showingInter?.close()
                             showingInter = null
                             finish()
@@ -118,7 +124,7 @@ class HabitAdsController(
     fun navigate(nav: NavController, action: () -> Unit) {
         if (destroyed || transitionGate.busy) return
         refreshInterCache()
-        if (!gateway.interstitialEnabled) {
+        if (!gateway.interstitialEnabled || isWithinTimeInterval()) {
             action()
             return
         }
@@ -220,6 +226,12 @@ class HabitAdsController(
                 action?.invoke()
             }
         }
+    }
+
+    private fun isWithinTimeInterval(): Boolean {
+        val interval = timeIntervalMillis()
+        if (interval <= 0L || lastInterShownAtElapsedMs <= 0L) return false
+        return (elapsedRealtime() - lastInterShownAtElapsedMs) < interval
     }
 
     private fun showLoading() {

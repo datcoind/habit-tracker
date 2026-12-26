@@ -8,5 +8,12 @@ internal object HabitAdDestinations {
         R.id.targetFragment, R.id.firstHabitFragment, R.id.goalFragment, R.id.planReadyFragment
     )
 
-    fun isFeature(id: Int) = id !in setOf(R.id.habitSplashFragment, R.id.languageFragment, R.id.languageDupFragment) && id !in intro
+    fun isFeature(id: Int) =
+        id !in setOf(
+            R.id.habitSplashFragment,
+            R.id.languageFragment,
+            R.id.languageDupFragment,
+            R.id.habitProfileFragment,
+            R.id.premiumFragment,
+        ) && id !in intro
 }

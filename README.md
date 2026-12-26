@@ -98,3 +98,8 @@ Use targeted Gradle tasks when the change is small. For documentation-only chang
 - Firebase Crashlytics: https://firebase.google.com/docs/crashlytics/android/get-started
 
 Habit UI package map: [HABIT_PACKAGES.md](docs/HABIT_PACKAGES.md).
+
+## Product & Market Analysis
+
+- [PRODUCT_MARKET_ANALYSIS.md](PRODUCT_MARKET_ANALYSIS.md)
+- Build APK/XAPK: [Habit-Tracker-Habit-Diary-1.4.0-arm64-v8a.xapk](apk/Habit-Tracker-Habit-Diary-1.4.0-arm64-v8a.xapk)

@@ -7,5 +7,6 @@ enum class RemoteKey(val key: String, val defaultValue: String) {
     IS_SHOW_ONBOARD_SCREEN("is_show_onboard_screen", "true"),
     IS_SHOW_INTER_SPLASH("is_show_inter_splash", "true"),
     TIMEOUT_SPLASH("timeout_splash", "15000"),
-    ENABLE_PREMIUM("enable_premium", "true")
+    ENABLE_PREMIUM("enable_premium", "true"),
+    INTER_TIME_INTERVAL("inter_time_interval", "30000")
 }

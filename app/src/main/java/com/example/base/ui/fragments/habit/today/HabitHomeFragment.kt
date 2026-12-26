@@ -3,6 +3,7 @@ package com.example.base.ui.fragments.habit.today
 import android.content.res.ColorStateList
 import android.os.Bundle
 import android.view.LayoutInflater
+import android.view.View
 import android.view.ViewGroup
 import android.widget.LinearLayout
 import android.widget.TextView
@@ -12,6 +13,9 @@ import androidx.recyclerview.widget.DiffUtil
 import androidx.recyclerview.widget.ListAdapter
 import androidx.recyclerview.widget.RecyclerView
 import com.example.base.R
+import com.example.base.ads.AdUnit
+import com.example.base.ads.AdsConfigManager
+import com.example.base.ads.habit.HabitAdGateway
 import com.example.base.databinding.FragmentHabitHomeBinding
 import com.example.base.databinding.ItemHabitBinding
 import com.example.base.domain.habit.Habit
@@ -29,6 +33,8 @@ import com.example.base.domain.habit.itemStatus
 import com.example.base.domain.habit.matchesDayPart
 import com.example.base.domain.habit.periodTotalSettled
 import com.example.base.domain.habit.todayActions
+import com.example.base.domain.premium.PremiumRepository
+import com.example.base.firebase.RemoteConfigCache
 import com.example.base.ui.base.extension.collect
 import com.example.base.ui.base.ui.BaseFragment
 import com.example.base.ui.fragments.habit.appearance.HabitArtwork
@@ -51,13 +57,17 @@ import com.example.base.ui.fragments.habit.tutorial.HabitTutorialViewModel
 import com.example.base.ui.navigation.habitNavigate
 import com.google.android.material.chip.Chip
 import com.google.android.material.snackbar.Snackbar
+import org.koin.android.ext.android.inject
+import org.koin.androidx.viewmodel.ext.android.activityViewModel
 import java.time.LocalDate
 import java.time.format.DateTimeFormatter
 import java.util.Locale
-import org.koin.androidx.viewmodel.ext.android.activityViewModel
 
 class HabitHomeFragment : BaseFragment<FragmentHabitHomeBinding>(), HabitDialogHost {
     private val tutorial: HabitTutorialViewModel by activityViewModel()
+    private val premium: PremiumRepository by inject()
+    private val adGateway: HabitAdGateway by inject()
+    private var bannerRequest: AutoCloseable? = null
     private var tutorialOverlay: HabitTutorialOverlay? = null
     private val settings: HabitSettingsViewModel by activityViewModel()
     private val model: HabitViewModel by activityViewModel()
@@ -112,6 +122,17 @@ class HabitHomeFragment : BaseFragment<FragmentHabitHomeBinding>(), HabitDialogH
             if (tutorialOverlay == null) showTutorial()
         }
         bindHabitTabs(binding.root.findViewById(R.id.bottomNavigation), R.id.habit_tab_today)
+        setupBottomBanner(adGateway, premium, bannerRequest) { bannerRequest = it }
+        collect(premium.active) { active ->
+            if (active) {
+                bannerRequest?.close()
+                bannerRequest = null
+                binding.bannerContainer.removeAllViews()
+                binding.bannerContainer.visibility = View.GONE
+            } else {
+                setupBottomBanner(adGateway, premium, bannerRequest) { bannerRequest = it }
+            }
+        }
         parentFragmentManager.setFragmentResultListener(
             "habitSelectedDate",
             viewLifecycleOwner,
@@ -129,13 +150,13 @@ class HabitHomeFragment : BaseFragment<FragmentHabitHomeBinding>(), HabitDialogH
         binding.week.setCurrentItem(calendar.page(browsedWeek ?: date), false)
         weekCallback =
             object : androidx.viewpager2.widget.ViewPager2.OnPageChangeCallback() {
-                    override fun onPageSelected(position: Int) {
-                        val c = weekAdapter?.calendar ?: return
-                        browsedWeek = c.start(position)
-                        binding.backToToday.isVisible =
-                            date != model.now().date || position != c.page(model.now().date)
-                    }
+                override fun onPageSelected(position: Int) {
+                    val c = weekAdapter?.calendar ?: return
+                    browsedWeek = c.start(position)
+                    binding.backToToday.isVisible =
+                        date != model.now().date || position != c.page(model.now().date)
                 }
+            }
                 .also { binding.week.registerOnPageChangeCallback(it) }
         render()
     }
@@ -301,11 +322,11 @@ class HabitHomeFragment : BaseFragment<FragmentHabitHomeBinding>(), HabitDialogH
         val a = weekAdapter ?: return
         if (
             a.calendar.firstDay != settings.settings.value.firstDay ||
-                a.calendar.page(date) in
-                    listOf(
-                        0,
-                        a.calendar.pageCount - 1,
-                    )
+            a.calendar.page(date) in
+            listOf(
+                0,
+                a.calendar.pageCount - 1,
+            )
         ) {
             a.calendar = WeekCalendar(date, settings.settings.value.firstDay)
         }
@@ -322,7 +343,7 @@ class HabitHomeFragment : BaseFragment<FragmentHabitHomeBinding>(), HabitDialogH
         }
         binding.backToToday.isVisible =
             date != model.now().date ||
-                binding.week.currentItem !=
+                    binding.week.currentItem !=
                     (weekAdapter?.calendar?.page(model.now().date) ?: binding.week.currentItem)
         binding.date.text = date.format(DateTimeFormatter.ofPattern("d MMM", Locale.getDefault()))
         val items =
@@ -334,11 +355,11 @@ class HabitHomeFragment : BaseFragment<FragmentHabitHomeBinding>(), HabitDialogH
                 .sortedBy {
                     if (
                         date.toString() in it.completedDates ||
-                            date.toString() in it.skippedDates ||
-                            !it.isRequiredOn(
-                                date,
-                                settings.settings.value.firstDay,
-                            )
+                        date.toString() in it.skippedDates ||
+                        !it.isRequiredOn(
+                            date,
+                            settings.settings.value.firstDay,
+                        )
                     )
                         1
                     else 0
@@ -361,12 +382,12 @@ class HabitHomeFragment : BaseFragment<FragmentHabitHomeBinding>(), HabitDialogH
             else
                 buildList {
                     listOf(
-                            0 to R.string.ch_anytime,
-                            1 to R.string.habit_morning,
-                            2 to R.string.habit_afternoon,
-                            3 to R.string.habit_evening,
-                            4 to R.string.ch_long_term,
-                        )
+                        0 to R.string.ch_anytime,
+                        1 to R.string.habit_morning,
+                        2 to R.string.habit_afternoon,
+                        3 to R.string.habit_evening,
+                        4 to R.string.ch_long_term,
+                    )
                         .forEach { (part, title) ->
                             val group = items.filter { it.displayDayPart == part }
                             if (group.isNotEmpty()) {
@@ -405,10 +426,10 @@ class HabitHomeFragment : BaseFragment<FragmentHabitHomeBinding>(), HabitDialogH
     private fun canRecord(): Boolean {
         if (!date.isAfter(model.now().date)) return true
         Snackbar.make(
-                binding.root,
-                R.string.ch_future,
-                Snackbar.LENGTH_SHORT,
-            )
+            binding.root,
+            R.string.ch_future,
+            Snackbar.LENGTH_SHORT,
+        )
             .show()
         return false
     }
@@ -590,13 +611,13 @@ class HabitHomeFragment : BaseFragment<FragmentHabitHomeBinding>(), HabitDialogH
         val host = requireActivity().findViewById<android.view.ViewGroup>(android.R.id.content)
         tutorialOverlay =
             HabitTutorialOverlay(
-                    requireContext(),
-                    anchor,
-                    title,
-                    description,
-                    { tutorial.next() },
-                    { tutorial.finish() },
-                )
+                requireContext(),
+                anchor,
+                title,
+                description,
+                { tutorial.next() },
+                { tutorial.finish() },
+            )
                 .also {
                     host.addView(
                         it,
@@ -661,10 +682,10 @@ private class HabitAdapter(
         if (type == 0)
             Holder(
                 ItemHabitBinding.inflate(
-                        LayoutInflater.from(parent.context),
-                        parent,
-                        false,
-                    )
+                    LayoutInflater.from(parent.context),
+                    parent,
+                    false,
+                )
                     .also { b ->
                         // CompoundButton positions its drawable at the leading edge; inset it in
                         // the full hit column.
@@ -719,12 +740,12 @@ private class HabitAdapter(
         val skipped = status == HabitItemStatus.SKIPPED
         val dimmed =
             status in
-                setOf(
-                    HabitItemStatus.FINISHED,
-                    HabitItemStatus.SKIPPED,
-                    HabitItemStatus.QUOTA_MET,
-                    HabitItemStatus.PERIOD_REMAINING,
-                )
+                    setOf(
+                        HabitItemStatus.FINISHED,
+                        HabitItemStatus.SKIPPED,
+                        HabitItemStatus.QUOTA_MET,
+                        HabitItemStatus.PERIOD_REMAINING,
+                    )
         val amount = item.progress[row.date] ?: 0
         val progress =
             when (item.goalType) {
@@ -780,6 +801,7 @@ private class HabitAdapter(
                                         java.time.format.FormatStyle.MEDIUM
                                     )
                                 )
+
                         else -> ""
                     }
             }
@@ -790,9 +812,9 @@ private class HabitAdapter(
             if (statusIcon == 0) null
             else
                 androidx.appcompat.content.res.AppCompatResources.getDrawable(
-                        c,
-                        statusIcon,
-                    )
+                    c,
+                    statusIcon,
+                )
                     ?.mutate()
                     ?.apply {
                         setBounds(
@@ -898,4 +920,21 @@ private class HabitAdapter(
         b.goal.alpha = if (dimmed) 0.6f else 1f
         b.icon.alpha = if (dimmed) 0.6f else 1f
     }
+}
+
+private fun HabitHomeFragment.setupBottomBanner(
+    adGateway: HabitAdGateway,
+    premium: PremiumRepository,
+    currentRequest: AutoCloseable?,
+    onRequest: (AutoCloseable) -> Unit,
+) {
+    val bannerConfig = AdsConfigManager.getBanner(AdUnit.BANNER_HOME)
+    val canShow = RemoteConfigCache.enableAds && !premium.active.value && bannerConfig.isShow
+    val container = view?.findViewById<android.widget.FrameLayout>(R.id.bannerContainer) ?: return
+    if (!canShow) {
+        container.visibility = View.GONE
+        return
+    }
+    if (currentRequest != null) return
+    onRequest(adGateway.loadHomeBanner(requireActivity(), viewLifecycleOwner, container))
 }

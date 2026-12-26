@@ -2,6 +2,7 @@ package com.example.base.ui.fragments.habit.profile
 
 import com.example.base.BuildConfig
 import com.example.base.R
+import com.example.base.firebase.RemoteConfigCache
 import com.example.base.ui.base.extension.collect
 import com.example.base.ui.fragments.habit.shared.dialog.HabitDialogs
 import com.example.base.ui.fragments.habit.shared.list.ReferenceRow
@@ -18,63 +19,83 @@ class HabitProfileFragment : ReferenceSettingsFragment(R.string.ref_profile_titl
 
     override fun renderRows() {
         submit(
-            listOf(
-                ReferenceRow.Heading("", "top"),
-                ReferenceRow.Setting(
-                    "backup",
-                    getString(R.string.ref_backup),
-                    getString(R.string.ref_backup_sub),
-                ),
-                ReferenceRow.Premium(premium.active.value),
-                ReferenceRow.Heading("", "group1"),
-                ReferenceRow.Setting(
-                    "notification",
-                    getString(R.string.ref_notification),
-                    icon = R.drawable.ref_ic_icon_me_notification,
-                    group = 1,
-                ),
-                ReferenceRow.Setting(
-                    "general",
-                    getString(R.string.ref_general),
-                    icon = R.drawable.ref_ic_icon_me_general,
-                    group = 2,
-                ),
-                ReferenceRow.Setting(
-                    "language",
-                    getString(R.string.ref_languages),
-                    icon = R.drawable.ref_ic_icon_me_language,
-                    group = 3,
-                ),
-                ReferenceRow.Heading("", "group2"),
-                ReferenceRow.Setting(
-                    "share",
-                    getString(R.string.ref_share),
-                    icon = R.drawable.ref_ic_icon_me_share,
-                    group = 1,
-                ),
-                ReferenceRow.Setting(
-                    "rate",
-                    getString(R.string.ref_rate),
-                    icon = R.drawable.ref_ic_icon_me_rate,
-                    group = 2,
-                ),
-                ReferenceRow.Setting(
-                    "feedback",
-                    getString(R.string.ref_feedback),
-                    icon = R.drawable.ref_ic_icon_me_feedback,
-                    group = 3,
-                ),
-                ReferenceRow.Heading("", "ads"),
-                ReferenceRow.Setting(
-                    "switch_ads",
-                    getString(R.string.ads_switch_network),
-                    icon = R.drawable.ref_ic_icon_me_general,
-                ),
-                ReferenceRow.Heading(
-                    getString(R.string.ref_version, BuildConfig.VERSION_NAME),
-                    "version",
-                ),
-            )
+            buildList {
+                add(ReferenceRow.Heading("", "top"))
+                add(
+                    ReferenceRow.Setting(
+                        "backup",
+                        getString(R.string.ref_backup),
+                        getString(R.string.ref_backup_sub),
+                    )
+                )
+                if (RemoteConfigCache.isShowPremium) {
+                    add(ReferenceRow.Premium(premium.active.value))
+                }
+                add(ReferenceRow.Heading("", "group1"))
+                add(
+                    ReferenceRow.Setting(
+                        "notification",
+                        getString(R.string.ref_notification),
+                        icon = R.drawable.ref_ic_icon_me_notification,
+                        group = 1,
+                    )
+                )
+                add(
+                    ReferenceRow.Setting(
+                        "general",
+                        getString(R.string.ref_general),
+                        icon = R.drawable.ref_ic_icon_me_general,
+                        group = 2,
+                    )
+                )
+                add(
+                    ReferenceRow.Setting(
+                        "language",
+                        getString(R.string.ref_languages),
+                        icon = R.drawable.ref_ic_icon_me_language,
+                        group = 3,
+                    )
+                )
+                add(ReferenceRow.Heading("", "group2"))
+                add(
+                    ReferenceRow.Setting(
+                        "share",
+                        getString(R.string.ref_share),
+                        icon = R.drawable.ref_ic_icon_me_share,
+                        group = 1,
+                    )
+                )
+                add(
+                    ReferenceRow.Setting(
+                        "rate",
+                        getString(R.string.ref_rate),
+                        icon = R.drawable.ref_ic_icon_me_rate,
+                        group = 2,
+                    )
+                )
+                add(
+                    ReferenceRow.Setting(
+                        "feedback",
+                        getString(R.string.ref_feedback),
+                        icon = R.drawable.ref_ic_icon_me_feedback,
+                        group = 3,
+                    )
+                )
+                add(ReferenceRow.Heading("", "ads"))
+                add(
+                    ReferenceRow.Setting(
+                        "switch_ads",
+                        getString(R.string.ads_switch_network),
+                        icon = R.drawable.ref_ic_icon_me_general,
+                    )
+                )
+                add(
+                    ReferenceRow.Heading(
+                        getString(R.string.ref_version, BuildConfig.VERSION_NAME),
+                        "version",
+                    )
+                )
+            }
         )
     }
 

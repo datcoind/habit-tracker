@@ -29,6 +29,49 @@ class HabitAdsProvider(private val ads: AppNetworkAds) : HabitAdGateway {
     override val interstitialEnabled
         get() = eligible && AdsConfigManager.getInterstitial(AdUnit.INTER_IN_APP).isShow
 
+    override fun loadHomeBanner(
+        activity: Activity,
+        owner: LifecycleOwner,
+        container: FrameLayout,
+    ): AutoCloseable {
+        val bannerConfig = AdsConfigManager.getBanner(AdUnit.BANNER_HOME)
+        if (!eligible || !bannerConfig.isShow) {
+            container.visibility = View.GONE
+            return AutoCloseable {}
+        }
+        val request =
+            ads.load(
+                activity,
+                owner,
+                ads.placement(
+                    AdUnit.BANNER_HOME.unitName,
+                    AdFormat.BANNER,
+                    bannerConfig.adIds,
+                ),
+                object : AdEvents {},
+                object : AdLoadListener {
+                    override fun onLoaded(ad: LoadedAd) {
+                        val view = ad.bannerView()
+                        if (view != null) {
+                            (view.parent as? ViewGroup)?.removeView(view)
+                            container.removeAllViews()
+                            container.addView(view, FrameLayout.LayoutParams(-1, -2))
+                            container.visibility = View.VISIBLE
+                        } else {
+                            container.visibility = View.GONE
+                        }
+                    }
+
+                    override fun onFailure(failure: AdFailure) {
+                        container.visibility = View.GONE
+                    }
+                },
+            )
+        return AutoCloseable {
+            request.cancel()
+        }
+    }
+
     override fun loadIntroNative(
         activity: Activity,
         owner: LifecycleOwner,

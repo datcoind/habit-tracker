@@ -45,4 +45,5 @@ object RemoteConfigCache {
     val isShowOnboardScreen get() = bool(RemoteKey.IS_SHOW_ONBOARD_SCREEN)
     val timeoutSplash get() = long(RemoteKey.TIMEOUT_SPLASH).coerceAtMost(90_000L)
     val isShowPremium get() = bool(RemoteKey.ENABLE_PREMIUM)
+    val interTimeInterval get() = long(RemoteKey.INTER_TIME_INTERVAL)
 }

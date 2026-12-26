@@ -1,4 +1,4 @@
-package com.example.base.ui.dialog.ads
+package com.example.base.ui.dialogs
 
 import android.content.Context
 import android.view.ViewGroup

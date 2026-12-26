@@ -120,3 +120,7 @@ Before finishing observability work:
 Deduplication resets with each process foreground session. First-open completion changes only on successful navigation to Main. Base screen tracking records `screen_view` with class name, a lowercase class event once per session, and `screen_time` (`screen_name`, `screen_class`, `duration_ms`) on pause. The onboarding shell is excluded from screen time; only the RESUMED pager child is counted. Duration covers the resumed UI interval, not background time. Firebase automatic Activity screen reporting is disabled to avoid duplicate host screen events.
 
 SDK paid-event listeners route banner, native, interstitial, reward, App Open and App Resume revenue to `TrackingUtils`/Firebase (`paid_ad_impression`), with optional Adjust/Meta when configured. Page view is separate from ad impression; never emit paid events just for opening a screen.
+
+## Habit Intro positions
+
+Habit Intro logs `intro_0` (wake time), `intro_1` (sleep time), `intro_2` (personal targets), `intro_3` (first habit), `intro_4` (time goal), and `intro_5` (plan generation/result). Events use `TrackEvent.logEventOncePerSession` when the Fragment is RESUMED; Back, rotation, and locale recreation do not duplicate a position within the same foreground session. `IntroFragment` and the retained `WakeTimeFragment` represent the same first position (`intro_0`). Skipped positions emit no event; a finished profile redirected to Home emits no Intro event. Existing base screen/time tracking remains unchanged.

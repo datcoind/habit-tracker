@@ -23,6 +23,12 @@ interface HabitAdGateway {
         events: SplashAds.Events
     ): AutoCloseable
 
+    fun loadHomeBanner(
+        activity: Activity,
+        owner: LifecycleOwner,
+        container: FrameLayout,
+    ): AutoCloseable = AutoCloseable {}
+
     interface Native : AutoCloseable {
         fun render(activity: Activity, container: FrameLayout): Boolean
     }

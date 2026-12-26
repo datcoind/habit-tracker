@@ -2,7 +2,7 @@
 
 ## Modules and ownership
 
-- `ads/`: reusable SDK (`com.ads.sdk`), per-placement banner/native/interstitial/reward controls, App Open, App Resume, UMP and paid-event tracking. Ported from `datu-text-on-photo`; no reference app credentials or signing files are copied.
+- `ads/`: reusable SDK (`com.ads.sdk`), per-placement banner/native/interstitial/reward controls, App Open, App Resume, UMP and paid-event tracking.; no reference app credentials or signing files are copied.
 - `app/.../ads/`: placement names, Remote Config models/mappers and Fragment wrappers. Place new placements in `AdUnit` and the corresponding config map. Separate reward/interstitial positions must have separate placement names even if they share an ad ID.
 - `app/.../firebase/`: bundled and activated Remote Config, session events and screen tracking.
 - `ui/navigation/ScreenNavigation.kt`: lifecycle-aware Navigation Component helpers. Navigation waits for RESUMED, ignores stale callbacks, and clears startup destinations when entering Main.
